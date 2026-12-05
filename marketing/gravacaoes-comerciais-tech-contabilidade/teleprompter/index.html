@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleprompter | Cerrado</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; --text-size: 54px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0a101f; color: #f5f7fc; height: 100dvh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1rem; padding: .75rem 1rem; background: #131d34; border-bottom: 1px solid #36425e; }
+  label { display: inline-flex; align-items: center; gap: .45rem; }
+  input[type=number] { width: 4.5rem; }
+  select, button, input { font: inherit; }
+  select, button, input[type=number] { padding: .4rem .6rem; background: #0a101f; border: 1px solid #53617f; border-radius: .35rem; color: inherit; }
+  button { cursor: pointer; }
+  #play { background: #fecb00; border-color: #fecb00; color: #101525; font-weight: 700; }
+  #reader { flex: 1; min-height: 0; overflow: auto; position: relative; }
+  #reader::after { content: ""; position: fixed; top: var(--guide-top, 34vh); left: 0; border-left: 12px solid #fecb00; border-top: 9px solid transparent; border-bottom: 9px solid transparent; pointer-events: none; }
+  #copy { margin: auto; max-width: 25em; padding: 20vh 6vw 42vh; font-size: var(--text-size); line-height: 1.65; }
+  #copy.mirror { transform: scaleX(-1); }
+  article { margin-bottom: 2.2em; }
+  p { margin: .7em 0; }
+  .pause { display: block; font-size: .3em; color: #9fb0d6; margin-top: 1.5em; letter-spacing: .08em; }
+  small { display: block; font-size: clamp(15px, .36em, 26px); font-weight: 650; color: #f4d965; }
+  .camila small { color: #9be3ad; }
+  footer { padding: .3rem 1rem; font-size: .85rem; color: #bcc9e3; }
+  .word { color: #94a3b8; }
+  .word.spoken { color: #f5f7fc; }
+  .word.active { color: #101525; background: #fecb00; border-radius: .12em; }
+  .gesto { display: inline-block; margin-left: .55em; padding: .08em .45em; border-radius: .25em; background: #1d3557; color: #7dd3fc; border: 1px solid #38bdf8; font-size: .82em; letter-spacing: .04em; vertical-align: middle; }
+  #copy.hide-gestos .gesto { display: none; }
+</style>
+</head>
+<body>
+<header id="controls" aria-label="Controles de leitura">
+  <label>Peça <select id="piece">
+<option value="T1">T1 · Fábrica de software</option>
+<option value="T2">T2 · ERP sob medida</option>
+<option value="T3">T3 · CRM inteligente</option>
+<option value="T4">T4 · IA offline</option>
+<option value="T5">T5 · E-commerce e vendas</option>
+<option value="T6">T6 · Compliance e auditoria</option>
+<option value="T7">T7 · Painéis e BI</option>
+<option value="T8">T8 · Segurança de software</option>
+<option value="C1">C1 · Contabilidade consultiva</option>
+<option value="C2">C2 · Abertura de CNPJ</option>
+<option value="C3">C3 · Gestão tributária</option>
+<option value="C4">C4 · Fator R</option>
+<option value="C5">C5 · Folha e eSocial</option>
+<option value="C6">C6 · Troca de contador</option>
+<option value="C7">C7 · BPO e controladoria</option>
+<option value="C8">C8 · Reforma tributária</option>
+  <option value="TB1">TB1 / Apresentação da tabellia</option><option value="TB2">TB2 / CartorioForms</option><option value="TB3">TB3 / Cerra.AI no acervo da serventia</option><option value="TB4">TB4 / ChatCartório</option><option value="TB5">TB5 / Digitalização de acervos</option><option value="TB6">TB6 / Implantação e capacitação</option>
+<option value="CC1">CC1 · IA na Gestão</option>
+<option value="CC2">CC2 · Excel com IA</option>
+<option value="CC3">CC3 · Consultoria Contábil com IA</option>
+<option value="CC4">CC4 · Consultoria Financeira com IA</option>
+<option value="CC5">CC5 · Introdução à Análise de Dados</option>
+<option value="CC6">CC6 · Processos Empresariais BPMN com IA</option>
+<option value="CC7">CC7 · Introdução à Automação com IA</option>
+<option value="CC8">CC8 · Ciência de Dados Aplicada</option>
+<option value="CC9">CC9 · IA na Farma</option>
+<option value="CC10">CC10 · BI e Dashboards com IA</option>
+<option value="CC11">CC11 · Prototipação de Apps com IA</option></select></label>
+  <label>Corte <select id="cut"><option value="story">Story · 40 s</option><option value="reel">Reel · 2 min</option></select></label>
+  <button id="play" type="button">Iniciar</button>
+  <button id="reset" type="button">Reiniciar</button>
+  <label>Fonte <input id="size" type="number" min="24" max="120" value="54"></label>
+  <label>Ritmo (%) <input id="speed" type="number" min="50" max="150" value="100"></label>
+  <label><input id="mirror" type="checkbox"> Espelhar</label>
+  <label><input id="show-gestos" type="checkbox" checked> Gestos</label>
+  <button id="fullscreen" type="button" hidden>Tela cheia</button>
+  <button id="record" type="button">Gravar áudio</button>
+  <a id="download" hidden>Baixar áudio</a>
+  <span id="audio-status" role="status"></span>
+</header>
+<main id="reader" tabindex="0" aria-label="Texto para leitura">
+<div id="copy">
+<section data-cut="CC1-story" hidden>
+<article><small>00:00–00:05 · Renato</small><p>A reunião acabou.</p><p>Quem faz o quê até quando?</p></article>
+<article><small>00:05–00:21 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>No IA na Gestão da CerraClass, você pratica planejamento, indicadores e comunicação com apoio de IA.</p><p>A pauta vira encaminhamento.</p><p>A tarefa ganha responsável.</p><p>E o plano ganha prazo.</p></article>
+<article><small>00:21–00:28 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:28–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer usar IA na sua rotina de gestão?</p><p>Consulte a próxima turma de IA na Gestão na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC1-reel" hidden>
+<article><small>00:00–00:26 · Renato</small><p>A reunião acabou.</p><p>Quem faz o quê até quando?</p><p>Você saiu com várias ideias, mas a equipe ainda precisa transformar a conversa em ação.</p><p>É nessa passagem, entre discutir e acompanhar, que um pedido bem feito à IA pode ajudar a organizar o trabalho.</p></article>
+<article><small>00:26–00:48 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Abra uma pauta de reunião fictícia.</p><p>Destaque a decisão que ficou solta.</p><p>Agora transforme essa decisão em uma tarefa, com responsável, prazo e critério de conclusão.</p><p>É um exercício para enxergar o que faltava no combinado.</p></article>
+<article><small>00:48–01:09 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Na aula, você aprende a dar contexto, definir a tarefa e pedir o formato de resposta que precisa.</p><p>Depois revisa o resultado, compara prioridades e trabalha com indicadores para preparar a próxima conversa com a equipe.</p></article>
+<article><small>01:09–01:30 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>O programa inclui plano de ação trimestral, modelo de relatório executivo e uma biblioteca de prompts de gestão.</p><p>Você pratica com situações que reconhece e leva modelos para adaptar à rotina da sua área.</p></article>
+<article><small>01:30–01:47 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:47–01:58 · Renato</small><p>Quer usar IA na sua rotina de gestão?</p><p>Consulte a próxima turma de IA na Gestão na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC2-story" hidden>
+<article><small>00:00–00:05 · Renato</small><p>A fórmula deu erro.</p><p>Você sabe onde conferir?</p></article>
+<article><small>00:05–00:22 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>No Excel com IA da CerraClass, você aprende a pedir fórmulas, entender o resultado e organizar a base.</p><p>Depois transforma a planilha em análise e monta um mini dashboard.</p></article>
+<article><small>00:22–00:30 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:30–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Leve seu notebook para aprender Excel com IA na CerraClass.</p><p>Consulte a próxima turma.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC2-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>A fórmula deu erro.</p><p>Você sabe onde conferir?</p><p>A planilha está aberta, o relatório precisa sair e você tenta descobrir se o problema está na fórmula ou nos dados.</p><p>Aprender a fazer essa conferência muda o jeito de trabalhar com o assistente.</p></article>
+<article><small>00:27–00:47 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Vamos usar uma base fictícia de vendas.</p><p>A pergunta é quanto cada região vendeu.</p><p>Pedimos uma fórmula, aplicamos na planilha e conferimos uma amostra.</p><p>Depois abrimos a tabela dinâmica para comparar o resultado.</p></article>
+<article><small>00:47–01:09 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>O curso passa por limpeza de dados, buscas, tabelas dinâmicas e gráficos.</p><p>A IA ajuda a escrever e explicar as fórmulas.</p><p>Você acompanha o raciocínio e verifica se o cálculo responde à pergunta que fez.</p></article>
+<article><small>01:09–01:31 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>O projeto inclui um mini dashboard de vendas, exercícios resolvidos e um guia de fórmulas com exemplos.</p><p>O ponto de partida é saber abrir, salvar e digitar em uma planilha.</p><p>A prática começa daí.</p></article>
+<article><small>01:31–01:49 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:49–01:58 · Renato</small><p>Leve seu notebook para aprender Excel com IA na CerraClass.</p><p>Consulte a próxima turma.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC3-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>O cliente recebeu a DRE.</p><p>E agora, o que ele entendeu?</p></article>
+<article><small>00:06–00:23 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na Consultoria Contábil com IA da CerraClass, você pratica leitura de demonstrativos, indicadores e relatórios para o cliente.</p><p>Confere os números.</p><p>Explica a conclusão.</p><p>Estrutura a entrega consultiva.</p></article>
+<article><small>00:23–00:30 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:30–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer desenvolver sua entrega consultiva?</p><p>Conheça a Consultoria Contábil com IA da CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC3-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>O cliente recebeu a DRE.</p><p>E agora, o que ele entendeu?</p><p>O relatório foi enviado, mas a conversa ainda precisa acontecer.</p><p>Que número merece atenção?</p><p>Como explicar a mudança?</p><p>E como transformar essa análise em uma entrega que faça parte da relação com o cliente?</p></article>
+<article><small>00:27–00:48 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na demonstração, abrimos uma DRE fictícia e marcamos uma variação.</p><p>A IA ajuda a organizar uma explicação.</p><p>O participante volta aos dados, confere a conclusão e prepara a pergunta que levaria para a reunião.</p></article>
+<article><small>00:48–01:11 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A aula trabalha análise de demonstrativos e produção de relatórios gerenciais.</p><p>Você também pratica a estrutura de um serviço consultivo, com escopo, entregas e proposta comercial.</p><p>O material é desenvolvido com atenção à revisão e ao sigilo.</p></article>
+<article><small>01:11–01:32 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Entre as entregas estão um modelo de relatório para clientes, uma planilha de indicadores e uma proposta de consultoria.</p><p>O curso parte de conhecimentos básicos de contabilidade e do uso de planilhas para avançar na aplicação.</p></article>
+<article><small>01:32–01:50 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:50–01:58 · Renato</small><p>Quer desenvolver sua entrega consultiva?</p><p>Conheça a Consultoria Contábil com IA da CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC4-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>O saldo de hoje paga as contas da próxima semana?</p></article>
+<article><small>00:06–00:23 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na Consultoria Financeira com IA da CerraClass, você pratica diagnóstico, fluxo de caixa e cenários.</p><p>Organiza os dados.</p><p>Enxerga as datas.</p><p>Prepara uma recomendação com base na análise.</p></article>
+<article><small>00:23–00:31 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:31–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Consulte a próxima turma de Consultoria Financeira com IA na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC4-reel" hidden>
+<article><small>00:00–00:28 · Renato</small><p>O saldo de hoje paga as contas da próxima semana?</p><p>Olhar o extrato responde quanto há na conta agora.</p><p>Para conversar sobre as próximas semanas, você precisa organizar o que vai entrar, o que vai sair e quais premissas estão por trás dessa previsão.</p></article>
+<article><small>00:28–00:49 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Aqui temos uma empresa fictícia.</p><p>Colocamos recebimentos e pagamentos no calendário.</p><p>Uma mudança na data de entrada altera a projeção.</p><p>Agora o participante precisa explicar o efeito e quais dados ainda precisam ser confirmados.</p></article>
+<article><small>00:49–01:11 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>O curso percorre diagnóstico, fluxo de caixa e indicadores.</p><p>A IA apoia a organização e a construção dos cenários, enquanto você confere os dados e prepara uma leitura que o empresário consiga acompanhar na reunião.</p></article>
+<article><small>01:11–01:33 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Você trabalha com uma planilha de caixa projetado, indicadores, roteiro de diagnóstico e modelo de apresentação.</p><p>A proposta é praticar a passagem dos dados para uma análise organizada, com premissas e próximos pontos de investigação.</p></article>
+<article><small>01:33–01:51 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:51–01:58 · Renato</small><p>Consulte a próxima turma de Consultoria Financeira com IA na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC5-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>Você tem a planilha.</p><p>Qual pergunta ela precisa responder?</p></article>
+<article><small>00:06–00:20 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na Introdução à Análise de Dados da CerraClass, você começa pela pergunta.</p><p>Organiza a base, escolhe a visualização e pratica como comunicar a conclusão.</p></article>
+<article><small>00:20–00:28 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:28–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Comece sua prática em dados na CerraClass.</p><p>Consulte a turma de Introdução à Análise de Dados.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC5-reel" hidden>
+<article><small>00:00–00:26 · Renato</small><p>Você tem a planilha.</p><p>Qual pergunta ela precisa responder?</p><p>Uma tabela pode ter milhares de linhas e ainda deixar a decisão em aberto.</p><p>Antes de desenhar um gráfico, é preciso escolher o que investigar e conferir se os dados permitem fazer essa comparação.</p></article>
+<article><small>00:26–00:47 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Pegue uma base fictícia de vendas.</p><p>Vamos comparar períodos.</p><p>Primeiro padronizamos as datas e conferimos os registros.</p><p>Depois construímos um gráfico.</p><p>O participante precisa explicar o que mudou e qual recorte usou para chegar ali.</p></article>
+<article><small>00:47–01:09 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A aula trabalha qualidade dos dados, organização de bases e estatística descritiva.</p><p>Você aprende a escolher uma visualização de acordo com a pergunta e a usar a IA como apoio na análise e na explicação.</p></article>
+<article><small>01:09–01:31 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>As entregas incluem uma base limpa e documentada, um painel e uma apresentação das conclusões.</p><p>O curso começa com uso básico de computador e planilhas.</p><p>A proposta é construir o caminho da pergunta até a comunicação.</p></article>
+<article><small>01:31–01:48 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:48–01:58 · Renato</small><p>Comece sua prática em dados na CerraClass.</p><p>Consulte a turma de Introdução à Análise de Dados.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC6-story" hidden>
+<article><small>00:00–00:05 · Renato</small><p>O pedido parou.</p><p>Em qual etapa?</p><p>Com quem?</p></article>
+<article><small>00:05–00:22 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>No curso de Processos Empresariais BPMN com IA da CerraClass, você aprende a desenhar o caminho do trabalho.</p><p>Identifica a espera, organiza responsabilidades e propõe um fluxo melhorado.</p></article>
+<article><small>00:22–00:31 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:31–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer enxergar onde o trabalho trava?</p><p>Conheça BPMN com IA na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC6-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>O pedido parou.</p><p>Em qual etapa?</p><p>Com quem?</p><p>O cliente cobra, a equipe procura e o processo depende de alguém lembrar o que aconteceu.</p><p>Colocar esse caminho no papel ajuda a localizar a passagem que precisa de uma decisão ou de uma informação.</p></article>
+<article><small>00:27–00:49 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na mesa, um pedido passa por três pessoas.</p><p>Vamos desenhar o fluxo atual.</p><p>A aprovação está sem responsável definido.</p><p>Marcamos esse ponto e construímos uma versão melhorada para discutir com quem executa a rotina.</p></article>
+<article><small>00:49–01:11 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Você pratica eventos, tarefas, decisões e raias do BPMN.</p><p>A IA ajuda a preparar perguntas de levantamento e a organizar documentação.</p><p>A equipe revisa o desenho para conferir se ele representa o processo que acontece.</p></article>
+<article><small>01:11–01:32 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>O curso prevê diagramas do processo atual e melhorado, um procedimento operacional e uma matriz de responsabilidades.</p><p>Você começa sem precisar conhecer BPMN e trabalha a leitura do fluxo antes de detalhar a melhoria.</p></article>
+<article><small>01:32–01:50 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:50–01:58 · Renato</small><p>Quer enxergar onde o trabalho trava?</p><p>Conheça BPMN com IA na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC7-story" hidden>
+<article><small>00:00–00:07 · Renato</small><p>Abriu o formulário.</p><p>Copiou para a planilha.</p><p>Mandou o e-mail.</p><p>De novo?</p></article>
+<article><small>00:07–00:23 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na Introdução à Automação com IA da CerraClass, você aprende a conectar tarefas.</p><p>Um gatilho inicia o fluxo, as ações executam a sequência e você confere o resultado.</p></article>
+<article><small>00:23–00:31 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:31–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma tarefa repetitiva e venha aprender automação com IA na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC7-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>Abriu o formulário.</p><p>Copiou para a planilha.</p><p>Mandou o e-mail.</p><p>De novo?</p><p>A sequência é conhecida e se repete toda semana.</p><p>Antes de automatizar, vale escrever o que inicia a tarefa, quais dados ela usa e o que deve acontecer quando alguma informação chega incompleta.</p></article>
+<article><small>00:27–00:49 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Neste exercício, um formulário recebe um pedido fictício.</p><p>O fluxo registra a informação na planilha e prepara uma mensagem.</p><p>Abrimos o histórico de execução para conferir o que passou por cada etapa e testar uma nova entrada.</p></article>
+<article><small>00:49–01:11 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A aula apresenta gatilhos, ações, filtros e integrações em ferramentas de automação.</p><p>A IA pode entrar para classificar ou resumir conteúdo.</p><p>Você pratica a montagem, o teste e os cuidados com limites e custos do fluxo.</p></article>
+<article><small>01:11–01:33 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>O catálogo prevê três automações na conta do participante, modelos para importar e um mapa de tarefas priorizadas.</p><p>A entrada é uma conta Google ativa.</p><p>O exercício parte da lógica do processo e da configuração das etapas.</p></article>
+<article><small>01:33–01:51 · Renato</small><p>O curso é presencial em Cuiabá, em um sábado, com turma de até dez alunos.</p><p>Você pratica no notebook, acompanha os exercícios e leva os arquivos usados na aula.</p></article>
+<article><small>01:51–01:58 · Renato</small><p>Escolha uma tarefa repetitiva e venha aprender automação com IA na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC8-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>O modelo previu um número.</p><p>Como você sabe se ele funciona?</p></article>
+<article><small>00:06–00:22 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na imersão de Ciência de Dados Aplicada da CerraClass, você percorre dados, código, modelo e avaliação.</p><p>A IA apoia a programação, e você aprende a interpretar os resultados.</p></article>
+<article><small>00:22–00:30 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:30–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer construir e explicar seu primeiro projeto de dados?</p><p>Consulte a imersão da CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC8-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>O modelo previu um número.</p><p>Como você sabe se ele funciona?</p><p>Executar o código é uma etapa do projeto.</p><p>Para apresentar um resultado, você também precisa entender os dados, separar o teste e explicar onde o modelo acertou ou errou na avaliação que fez.</p></article>
+<article><small>00:27–00:48 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Vamos abrir um notebook de exercício.</p><p>Primeiro olhamos a base.</p><p>Depois treinamos um modelo e comparamos previsões com valores de teste.</p><p>O gráfico ajuda a enxergar erros que um número isolado poderia esconder.</p></article>
+<article><small>00:48–01:10 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A imersão passa por Python, preparação de dados, análise exploratória e modelos de regressão e classificação.</p><p>Você usa a IA para apoiar o código e trabalha a avaliação antes de preparar a apresentação do projeto.</p></article>
+<article><small>01:10–01:31 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>As entregas incluem um notebook completo, modelo treinado e avaliado e apresentação para portfólio.</p><p>O curso parte de análise básica em planilhas e ensina Python desde o início, com exercícios e acompanhamento durante a imersão.</p></article>
+<article><small>01:31–01:49 · Renato</small><p>A imersão é presencial em Cuiabá, com quatro encontros e turma de até dez alunos.</p><p>Você desenvolve o projeto por etapas, pratica no notebook e apresenta o que construiu.</p></article>
+<article><small>01:49–01:58 · Renato</small><p>Quer construir e explicar seu primeiro projeto de dados?</p><p>Consulte a imersão da CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC9-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>Faltou um item.</p><p>Sobrou outro.</p><p>O estoque contou essa história antes?</p></article>
+<article><small>00:06–00:22 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na imersão IA na Farma da CerraClass, você trabalha dados da operação, giro, demanda e indicadores.</p><p>A prática ajuda a organizar perguntas de gestão para a farmácia.</p></article>
+<article><small>00:22–00:29 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:29–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer aplicar IA à gestão da farmácia?</p><p>Conheça a imersão IA na Farma da CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC9-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>Faltou um item.</p><p>Sobrou outro.</p><p>O estoque contou essa história antes?</p><p>A rotina envolve compras, estoque e atendimento.</p><p>Para investigar excesso ou falta, vale olhar o histórico, as datas e o movimento por categoria.</p><p>É essa informação que orienta o exercício de gestão no curso.</p></article>
+<article><small>00:27–00:48 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Usamos uma base fictícia de estoque.</p><p>O participante organiza os itens, observa giro e vencimentos e prepara uma leitura por categoria.</p><p>Depois compara períodos e registra as hipóteses que precisam ser conferidas na operação.</p></article>
+<article><small>00:48–01:09 · Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A imersão trabalha aplicações de IA na gestão da farmácia, análise de demanda e organização das informações.</p><p>O programa também aborda atendimento, documentação e critérios para escolher uma iniciativa de IA no contexto do negócio.</p></article>
+<article><small>01:09–01:31 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Entre os materiais previstos estão um painel de indicadores, planilha de curva ABC e plano de implantação de IA.</p><p>Os exercícios partem da experiência do participante no setor e usam situações de gestão para desenvolver a análise.</p></article>
+<article><small>01:31–01:49 · Renato</small><p>A imersão é presencial em Cuiabá, com quatro encontros e turma de até dez alunos.</p><p>Você desenvolve o projeto por etapas, pratica no notebook e apresenta o que construiu.</p></article>
+<article><small>01:49–01:58 · Renato</small><p>Quer aplicar IA à gestão da farmácia?</p><p>Conheça a imersão IA na Farma da CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC10-story" hidden>
+<article><small>00:00–00:05 · Renato</small><p>Seu dashboard está bonito.</p><p>Ele responde à reunião?</p></article>
+<article><small>00:05–00:21 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na imersão BI e Dashboards com IA da CerraClass, você conecta dados, constrói medidas e desenha o painel.</p><p>O filtro muda, a análise acompanha e a pergunta ganha contexto.</p></article>
+<article><small>00:21–00:29 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:29–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer construir um painel que você consiga explicar?</p><p>Consulte BI e Dashboards com IA na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC10-reel" hidden>
+<article><small>00:00–00:26 · Renato</small><p>Seu dashboard está bonito.</p><p>Ele responde à reunião?</p><p>Um gráfico chama atenção, mas a gestão precisa localizar o período, conferir o indicador e abrir o recorte certo.</p><p>O projeto de BI começa na base que alimenta essa tela e segue até a apresentação.</p></article>
+<article><small>00:26–00:47 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Vamos abrir um painel de vendas fictícias.</p><p>Selecionamos o período e filtramos uma unidade.</p><p>Antes de explicar o resultado, voltamos à medida e à base usada.</p><p>O participante acompanha a informação da origem até o gráfico.</p></article>
+<article><small>00:47–01:08 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>O percurso inclui Power Query, modelo de dados, medidas DAX e desenho do dashboard.</p><p>A IA apoia a escrita e a explicação das medidas.</p><p>Você testa os filtros e confere a resposta antes de apresentar.</p></article>
+<article><small>01:08–01:31 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>O catálogo prevê um dashboard, modelo reutilizável e medidas comentadas.</p><p>É uma imersão para quem já usa Excel em nível intermediário.</p><p>O trabalho com Power BI Desktop pede notebook Windows; outras configurações devem ser combinadas com a equipe.</p></article>
+<article><small>01:31–01:48 · Renato</small><p>A imersão é presencial em Cuiabá, com quatro encontros e turma de até dez alunos.</p><p>Você desenvolve o projeto por etapas, pratica no notebook e apresenta o que construiu.</p></article>
+<article><small>01:48–01:58 · Renato</small><p>Quer construir um painel que você consiga explicar?</p><p>Consulte BI e Dashboards com IA na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="CC11-story" hidden>
+<article><small>00:00–00:06 · Renato</small><p>Sua ideia cabe em uma tela que alguém consiga testar?</p></article>
+<article><small>00:06–00:23 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Na imersão Prototipação de Apps com IA da CerraClass, você define o problema, desenha o fluxo e constrói uma versão para testar.</p><p>O usuário toca.</p><p>Você observa.</p><p>O protótipo evolui.</p></article>
+<article><small>00:23–00:31 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Presencial em Cuiabá, com turma de até dez alunos e prática no notebook.</p></article>
+<article><small>00:31–00:38 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Tem uma ideia para testar?</p><p>Conheça Prototipação de Apps com IA na CerraClass.</p></article>
+<article><small>00:38–00:40 · Cartela</small></article>
+</section>
+<section data-cut="CC11-reel" hidden>
+<article><small>00:00–00:27 · Renato</small><p>Sua ideia cabe em uma tela que alguém consiga testar?</p><p>A ideia tem várias funções, mas o primeiro teste precisa de um caminho claro.</p><p>Quem vai usar?</p><p>Qual tarefa essa pessoa quer concluir?</p><p>Essa escolha ajuda a decidir o que entra na primeira versão.</p></article>
+<article><small>00:27–00:49 · Renato <span class="gesto">[APONTAR ↗ POP]</span></small><p>Neste exemplo, vamos prototipar um agendamento.</p><p>A pessoa escolhe um horário e confirma.</p><p>Durante o teste, ela hesita em um botão.</p><p>Anotamos a dificuldade, ajustamos o texto e repetimos o percurso para observar a mudança.</p></article>
+<article><small>00:49–01:09 · Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A imersão percorre problema, público, escopo mínimo e telas.</p><p>A IA apoia a construção do protótipo.</p><p>Você também trabalha dados, login e teste com usuários, até preparar a publicação e a apresentação da ideia.</p></article>
+<article><small>01:09–01:32 · Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>A entrega prevista inclui protótipo funcional, documento de produto e pitch.</p><p>O objetivo é colocar a ideia em teste e aprender com o uso.</p><p>O curso recebe participantes sem programação e discute os próximos passos de desenvolvimento.</p></article>
+<article><small>01:32–01:50 · Renato</small><p>A imersão é presencial em Cuiabá, com quatro encontros e turma de até dez alunos.</p><p>Você desenvolve o projeto por etapas, pratica no notebook e apresenta o que construiu.</p></article>
+<article><small>01:50–01:58 · Renato</small><p>Tem uma ideia para testar?</p><p>Conheça Prototipação de Apps com IA na CerraClass.</p></article>
+<article><small>01:58–02:00 · Cartela</small></article>
+</section>
+<section data-cut="TB1-story" hidden>
+<article><small>00:00 - 00:07 / Renato</small><p>Balcão cheio.</p><p>Telefone tocando.</p><p>O mesmo dado sendo digitado outra vez.</p></article>
+<article><small>00:07 - 00:15 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>Sua equipe precisa atender e ainda encontrar tempo para organizar a operação.</p></article>
+<article><small>00:15 - 00:23 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A tabellia reúne software e consultoria para a rotina dos cartórios.</p></article>
+<article><small>00:23 - 00:31 / Renato</small><p>Formulários, consulta ao acervo, atendimento e automação entram conforme a necessidade da serventia.</p></article>
+<article><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Qual tarefa mais interrompe seu dia?</p><p>Conte para a tabellia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB1-reel" hidden>
+<article><small>00:00 - 00:17 / Renato</small><p>O atendimento começou.</p><p>Chegou uma ligação.</p><p>Falta localizar um documento.</p><p>Enquanto isso, alguém digita de novo um dado que o cliente já informou.</p><p>Você reconhece essa sequência na sua serventia?</p></article>
+<article><small>00:17 - 00:38 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>A tabellia foi criada pela Cerrado Tech para trabalhar com a rotina dos cartórios.</p><p>A conversa começa pelo processo que a equipe executa todos os dias e pelo ponto em que o trabalho fica esperando.</p></article>
+<article><small>00:38 - 01:00 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Veja este pedido fictício.</p><p>O cliente envia uma informação, a equipe recebe os documentos e acompanha o andamento.</p><p>Ao lado, uma dúvida frequente pode ser atendida com o conteúdo da serventia.</p><p>Cada recurso tem um lugar no fluxo.</p></article>
+<article><small>01:00 - 01:20 / Renato</small><p>Para uma equipe, a prioridade pode estar nos formulários.</p><p>Para outra, na busca dentro do acervo ou no acompanhamento das demandas.</p><p>O diagnóstico ajuda a escolher por onde começar e quais informações precisam estar disponíveis.</p></article>
+<article><small>01:20 - 01:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>A adoção também passa pela equipe.</p><p>É preciso entender quem recebe o pedido, quem confere e quem acompanha a próxima etapa.</p><p>Implantação, capacitação e suporte fazem parte da proposta apresentada no projeto.</p></article>
+<article><small>01:38 - 01:58 / Renato</small><p>Pense na tarefa que mais interrompe o atendimento do seu cartório.</p><p>Traga esse exemplo para uma conversa com a tabellia.</p><p>Vamos entender a rotina e desenhar um caminho de implantação para a sua serventia.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="TB2-story" hidden>
+<article><small>00:00 - 00:07 / Renato</small><p>O cliente preencheu.</p><p>A equipe digitou tudo de novo.</p><p>Por quê?</p></article>
+<article><small>00:07 - 00:14 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>Quando o pedido chega espalhado, o atendimento começa juntando informação.</p></article>
+<article><small>00:14 - 00:22 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>O CartorioForms reúne formulário e documentos no fluxo de entrada do pedido.</p></article>
+<article><small>00:22 - 00:31 / Renato</small><p>O cliente informa os dados.</p><p>Anexa os arquivos.</p><p>A equipe recebe o conjunto para conferir.</p></article>
+<article><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer organizar essa entrada?</p><p>Conheça o CartorioForms com a tabellia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB2-reel" hidden>
+<article><small>00:00 - 00:19 / Renato</small><p>O cliente já escreveu o nome e os dados do pedido.</p><p>A equipe recebe o papel e começa a digitar tudo outra vez.</p><p>Depois precisa localizar os documentos que chegaram por outro caminho.</p></article>
+<article><small>00:19 - 00:40 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>É nessa entrada que o CartorioForms atua.</p><p>A proposta é organizar formulários digitais conforme o tipo de ato e reunir os anexos do pedido.</p><p>O cliente acompanha o preenchimento e a equipe recebe as informações para conferência.</p></article>
+<article><small>00:40 - 01:00 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Vamos seguir um exemplo fictício.</p><p>O cliente abre o formulário, informa os dados solicitados e anexa os documentos.</p><p>Na tela da equipe, o pedido aparece com as informações e os arquivos ligados ao mesmo atendimento.</p></article>
+<article><small>01:00 - 01:20 / Renato</small><p>Agora o escrevente abre os anexos e confere o que recebeu.</p><p>A cena mostra a passagem entre o preenchimento e a análise da equipe.</p><p>O desenho do formulário precisa considerar quais informações fazem parte dessa entrada.</p></article>
+<article><small>01:20 - 01:39 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Cada serventia tem sua rotina.</p><p>Por isso, vale escolher um tipo de pedido para a demonstração.</p><p>Quais campos a equipe pede hoje?</p><p>Quais arquivos costumam chegar separados?</p><p>Quem recebe e confere esse material?</p></article>
+<article><small>01:39 - 01:58 / Renato</small><p>Traga esse percurso para uma conversa com a tabellia.</p><p>Podemos apresentar o CartorioForms a partir de uma entrada que sua equipe conhece.</p><p>O primeiro passo é entender como o pedido chega ao seu cartório.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="TB3-story" hidden>
+<article><small>00:00 - 00:07 / Renato</small><p>A dúvida surgiu no balcão.</p><p>Em qual documento está a orientação?</p></article>
+<article><small>00:07 - 00:15 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>O acervo existe.</p><p>A equipe precisa encontrar o trecho certo para consultar.</p></article>
+<article><small>00:15 - 00:22 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>O Cerra.AI trabalha com o conteúdo da serventia em ambiente local.</p></article>
+<article><small>00:22 - 00:31 / Renato</small><p>Faça a pergunta.</p><p>Abra a referência.</p><p>Leia o trecho e confira o contexto.</p></article>
+<article><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer ver uma consulta ao acervo?</p><p>Peça uma demonstração à tabellia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB3-reel" hidden>
+<article><small>00:00 - 00:21 / Renato</small><p>Uma dúvida aparece durante o atendimento.</p><p>Alguém lembra que a orientação está em um manual.</p><p>Outra pessoa procura em uma pasta.</p><p>O documento existe, mas a equipe precisa encontrar o trecho para seguir a consulta.</p></article>
+<article><small>00:21 - 00:39 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>O Cerra.AI propõe essa consulta ao conteúdo da própria serventia.</p><p>A solução é apresentada pela tabellia para uso local e offline, com uma base formada pelos documentos disponibilizados para a equipe.</p></article>
+<article><small>00:39 - 01:00 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Na demonstração, usamos um manual fictício.</p><p>A pergunta aparece na tela.</p><p>Em seguida, abrimos a resposta e a referência indicada.</p><p>A câmera vai até o trecho do documento, que permanece legível enquanto a leitura continua.</p></article>
+<article><small>01:00 - 01:20 / Renato</small><p>Encontrar o trecho é parte do trabalho.</p><p>A equipe também precisa conferir o contexto e saber qual documento está consultando.</p><p>Por isso, a demonstração acompanha o caminho inteiro, da pergunta até a fonte usada.</p></article>
+<article><small>01:20 - 01:39 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Antes de implantar, precisamos conversar sobre o acervo disponível.</p><p>Quais manuais a equipe utiliza?</p><p>Quem acompanha as atualizações?</p><p>Em quais dúvidas a consulta é mais frequente?</p><p>Essas respostas ajudam a preparar a base.</p></article>
+<article><small>01:39 - 01:58 / Renato</small><p>Escolha uma pergunta recorrente da sua equipe e um documento de exemplo.</p><p>Leve os dois para uma conversa com a tabellia.</p><p>Vamos mostrar como seria consultar esse conteúdo e conferir a referência.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="TB4-story" hidden>
+<article><small>00:00 - 00:07 / Renato</small><p>Quais documentos preciso?</p><p>Essa pergunta acabou de chegar de novo.</p></article>
+<article><small>00:07 - 00:15 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>Ela aparece no site, no telefone e nas mensagens enquanto a equipe atende.</p></article>
+<article><small>00:15 - 00:23 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>O ChatCartório responde dúvidas frequentes com o conteúdo da sua serventia.</p></article>
+<article><small>00:23 - 00:32 / Renato</small><p>O cliente pergunta.</p><p>A orientação aparece.</p><p>A informação fica disponível também fora do expediente.</p></article>
+<article><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer conhecer o atendimento?</p><p>Peça uma demonstração à tabellia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB4-reel" hidden>
+<article><small>00:00 - 00:18 / Renato</small><p>Quais documentos eu preciso levar?</p><p>Essa pergunta pode chegar várias vezes no mesmo dia.</p><p>Enquanto um escrevente atende no balcão, outra pessoa procura a informação nas mensagens do cartório.</p></article>
+<article><small>00:18 - 00:36 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>O ChatCartório é apresentado pela tabellia para responder dúvidas frequentes usando o conteúdo da serventia.</p><p>O atendimento pode estar no site e no WhatsApp, inclusive fora do horário de expediente.</p></article>
+<article><small>00:36 - 00:59 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Vamos abrir uma conversa fictícia.</p><p>O cliente faz a pergunta, recebe a orientação preparada com o conteúdo do cartório e consegue consultar a informação na tela.</p><p>A demonstração mostra o caminho que ele percorre antes de chegar ao balcão.</p></article>
+<article><small>00:59 - 01:17 / Renato</small><p>Para preparar esse atendimento, começamos pelas perguntas que a equipe já responde.</p><p>Quais documentos são mais consultados?</p><p>Quais orientações precisam de revisão?</p><p>Quem acompanha a atualização do conteúdo disponibilizado?</p></article>
+<article><small>01:17 - 01:37 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>A informação apresentada precisa conversar com a rotina real da serventia.</p><p>Por isso, a implantação deve considerar o que o cliente pergunta e o conteúdo que a equipe utiliza para orientar o atendimento.</p></article>
+<article><small>01:37 - 01:58 / Renato</small><p>Separe três perguntas que chegam todos os dias.</p><p>Esse é um ponto de partida para conhecer o ChatCartório.</p><p>Fale com a tabellia e veja uma demonstração do atendimento com conteúdo preparado para a sua serventia.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="TB5-story" hidden>
+<article><small>00:00 - 00:07 / Renato</small><p>Um nome.</p><p>Uma data.</p><p>Em qual página está o registro?</p></article>
+<article><small>00:07 - 00:15 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>A busca no acervo começa localizando o documento que precisa ser consultado.</p></article>
+<article><small>00:15 - 00:23 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A tabellia oferece digitalização e reconhecimento de texto para organizar a pesquisa.</p></article>
+<article><small>00:23 - 00:32 / Renato</small><p>Capture a página.</p><p>Confira o texto.</p><p>Pesquise o nome.</p><p>Abra a imagem correspondente.</p></article>
+<article><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer conversar sobre seu acervo?</p><p>Fale com a tabellia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB5-reel" hidden>
+<article><small>00:00 - 00:20 / Renato</small><p>Você tem um nome e uma data.</p><p>Agora precisa localizar a página para consultar o registro.</p><p>Quando a busca depende de percorrer arquivos manualmente, encontrar o documento já ocupa uma parte do atendimento.</p></article>
+<article><small>00:20 - 00:38 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>A tabellia oferece digitalização de acervos com reconhecimento de texto e organização para pesquisa.</p><p>O trabalho começa pelo material disponível e pelo modo como a equipe precisa localizar a informação.</p></article>
+<article><small>00:38 - 00:59 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Neste exemplo, usamos uma página fictícia.</p><p>A imagem é capturada e o texto reconhecido aparece ao lado.</p><p>Depois, pesquisamos um nome e abrimos a página correspondente.</p><p>A câmera acompanha cada etapa até a imagem de origem.</p></article>
+<article><small>00:59 - 01:19 / Renato</small><p>A qualidade da imagem influencia o resultado do reconhecimento.</p><p>Por isso, a conferência entra no fluxo.</p><p>O teste com uma amostra ajuda a observar a legibilidade e os campos que a equipe precisa consultar.</p></article>
+<article><small>01:19 - 01:40 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Antes de dimensionar o projeto, vale entender o volume, o estado do material e as prioridades de pesquisa.</p><p>Uma série de documentos pode ter mais procura, enquanto outra exige um cuidado diferente na preparação.</p></article>
+<article><small>01:40 - 01:58 / Renato</small><p>Qual parte do acervo sua equipe consulta com mais frequência?</p><p>Conte para a tabellia.</p><p>Podemos começar a conversa por essa demanda e avaliar uma amostra para desenhar o projeto de digitalização.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="TB6-story" hidden>
+<article><small>00:00 - 00:06 / Renato</small><p>A ferramenta chegou.</p><p>A equipe sabe usar no atendimento?</p></article>
+<article><small>00:06 - 00:14 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>Implantar também exige preparar quem vai trabalhar com ela todos os dias.</p></article>
+<article><small>00:14 - 00:20 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Na tabellia, o projeto passa por diagnóstico, configuração e capacitação.</p></article>
+<article><small>00:20 - 00:31 / Renato</small><p>A equipe pratica o fluxo.</p><p>Repete a tarefa.</p><p>Confere a próxima etapa.</p><p>O suporte acompanha a operação.</p></article>
+<article><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Converse com a tabellia sobre a implantação na sua serventia.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="TB6-reel" hidden>
+<article><small>00:00 - 00:19 / Renato</small><p>A ferramenta foi instalada.</p><p>Agora chegou o primeiro atendimento.</p><p>A equipe sabe onde começar, o que conferir e como seguir para a próxima etapa?</p><p>A implantação precisa chegar até essa situação.</p></article>
+<article><small>00:19 - 00:38 / Renato <span class="gesto">[PINÇA → PASTA]</span></small><p>Na tabellia, a jornada começa pelo diagnóstico da rotina e da infraestrutura.</p><p>A proposta define o escopo, os componentes da implantação e os recursos que fazem sentido para a realidade da serventia.</p></article>
+<article><small>00:38 - 00:55 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Depois vêm instalação, migração quando prevista e configurações do ambiente.</p><p>A demonstração acompanha um fluxo fictício, desde a entrada do pedido até a etapa que a equipe precisa executar.</p></article>
+<article><small>00:55 - 01:18 / Renato</small><p>A capacitação usa situações da rotina para praticar.</p><p>A equipe abre o pedido, confere a informação e repete o percurso.</p><p>A Sala de Formação da Cerrado Tech, em Cuiabá, faz parte da proposta de treinamento apresentada pela marca.</p></article>
+<article><small>01:18 - 01:39 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Após a entrada em operação, o suporte acompanha o uso e as necessidades de manutenção previstas na contratação.</p><p>Se surgir uma demanda específica, o escopo pode ser discutido para avaliar uma evolução do projeto.</p></article>
+<article><small>01:39 - 01:58 / Renato</small><p>Conte como sua equipe trabalha hoje e qual processo você quer melhorar primeiro.</p><p>Fale com a tabellia sobre diagnóstico, implantação e capacitação.</p><p>Vamos preparar uma proposta para a realidade da sua serventia.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T1-story" hidden>
+<article class=""><small>00:00 - 00:07 / Renato</small><p>Copiou.</p><p>Colou.</p><p>Conferiu.</p><p>De novo?</p><p>Sua equipe faz esse caminho todos os dias?</p></article>
+<article class=""><small>00:07 - 00:17 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>O pedido foi aprovado, mas alguém ainda precisa avisar a produção.</p><p>O trabalho para esperando uma mensagem.</p></article>
+<article class=""><small>00:17 - 00:27 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Com a Cerrado Tech, você pode desenhar essa passagem dentro do sistema.</p><p>Pedido, tarefa e responsável no mesmo fluxo.</p></article>
+<article class=""><small>00:27 - 00:32 / Renato</small><p>Aprovar.</p><p>Encaminhar.</p><p>Acompanhar.</p><p>É esse caminho que vamos mostrar funcionando.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Qual etapa trava sua operação?</p><p>Conte para a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T1-reel" hidden>
+<article class=""><small>00:00 - 00:18 / Renato</small><p>Copiou.</p><p>Colou.</p><p>Conferiu.</p><p>De novo?</p><p>Sua equipe faz esse caminho todos os dias?</p><p>O pedido foi aprovado, mas alguém ainda precisa avisar a produção.</p><p>O trabalho para esperando uma mensagem.</p></article>
+<article class=""><small>00:18 - 00:45 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Com a Cerrado Tech, você pode desenhar essa passagem dentro do sistema.</p><p>Pedido, tarefa e responsável no mesmo fluxo.</p><p>Pense em uma planilha paralela que seu time atualiza toda semana.</p><p>Quem espera pelo que está nela?</p><p>Essa resposta já dá um ponto de partida para a conversa.</p></article>
+<article class=""><small>00:45 - 01:16 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Aprovar.</p><p>Encaminhar.</p><p>Acompanhar.</p><p>É esse caminho que vamos mostrar funcionando.</p><p>Você pode começar com uma etapa e avaliar os resultados antes de ampliar o projeto.</p><p>Se já existe um sistema no meio do caminho, vale mapear o que precisa conversar com ele.</p><p>Isso também ajuda a decidir o que entra na primeira entrega.</p></article>
+<article class=""><small>01:16 - 01:35 / Renato</small><p>Já existe um sistema na empresa?</p><p>Vamos mapear onde ele entra nessa passagem e quais dados precisa receber.</p><p>O desenho da primeira entrega deve considerar essa integração e quem vai operar cada etapa.</p></article>
+<article class=""><small>01:35 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Qual etapa trava sua operação?</p><p>Conte para a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T2-story" hidden>
+<article class=""><small>00:00 - 00:05 / Renato</small><p>Vendeu.</p><p>Mas o estoque sabe?</p><p>E o financeiro?</p></article>
+<article class=""><small>00:05 - 00:13 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Quando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações.</p></article>
+<article class=""><small>00:13 - 00:22 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Um ERP sob medida pode conectar venda, estoque e financeiro ao processo da sua empresa.</p></article>
+<article class=""><small>00:22 - 00:33 / Renato</small><p>O pedido entra.</p><p>A reserva aparece.</p><p>O recebimento fica ligado à venda.</p><p>Cada área encontra sua parte.</p></article>
+<article class=""><small>00:33 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer conectar sua operação?</p><p>Fale com a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T2-reel" hidden>
+<article class=""><small>00:00 - 00:13 / Renato</small><p>Vendeu.</p><p>Mas o estoque sabe?</p><p>E o financeiro?</p><p>Quando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações.</p></article>
+<article class=""><small>00:13 - 00:40 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Um ERP sob medida pode conectar venda, estoque e financeiro ao processo da sua empresa.</p><p>Para conversar sobre um ERP sob medida, traga o percurso de um pedido.</p><p>Onde nasce, por quais áreas passa e onde alguém precisa lançar a informação de novo?</p></article>
+<article class=""><small>00:40 - 01:16 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>O pedido entra.</p><p>A reserva aparece.</p><p>O recebimento fica ligado à venda.</p><p>Cada área encontra sua parte.</p><p>Se você tem filiais ou já usa outro sistema, esses detalhes entram no desenho.</p><p>Pode ser que cada unidade tenha seu próprio estoque e que a gestão precise de uma visão consolidada.</p><p>A integração depende de como os sistemas envolvidos disponibilizam os dados.</p></article>
+<article class=""><small>01:16 - 01:35 / Renato</small><p>Uma filial precisa enxergar só seu estoque?</p><p>A gestão precisa consolidar todas?</p><p>Essas perguntas entram no desenho do ERP.</p><p>A demonstração precisa representar a operação que sua equipe vai usar.</p></article>
+<article class=""><small>01:35 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Quer conectar sua operação?</p><p>Fale com a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T3-story" hidden>
+<article class=""><small>00:00 - 00:07 / Renato</small><p>A proposta saiu.</p><p>O retorno ficou para depois.</p><p>O cliente esperou?</p></article>
+<article class=""><small>00:07 - 00:16 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Você investe para atrair interessados.</p><p>Mas quem acompanha a conversa até a próxima decisão?</p></article>
+<article class=""><small>00:16 - 00:25 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>O CRM organiza o histórico e mostra quem precisa retornar, quando e com qual informação.</p></article>
+<article class=""><small>00:25 - 00:34 / Renato</small><p>Abra a fila.</p><p>Encontre a proposta.</p><p>Confira o combinado.</p><p>Faça o próximo contato.</p></article>
+<article class=""><small>00:34 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Organize seu comercial com a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T3-reel" hidden>
+<article class=""><small>00:00 - 00:16 / Renato</small><p>A proposta saiu.</p><p>O retorno ficou para depois.</p><p>O cliente esperou?</p><p>Você investe para atrair interessados.</p><p>Mas quem acompanha a conversa até a próxima decisão?</p></article>
+<article class=""><small>00:16 - 00:41 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>O CRM organiza o histórico e mostra quem precisa retornar, quando e com qual informação.</p><p>Pegue uma proposta recente e tente descobrir quem retorna, quando e com qual informação.</p><p>Esses três pontos dão material para desenhar a primeira demonstração.</p></article>
+<article class=""><small>00:41 - 01:15 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Abra a fila.</p><p>Encontre a proposta.</p><p>Confira o combinado.</p><p>Faça o próximo contato.</p><p>Automatizar um aviso pode ajudar quando a equipe já sabe o que quer acompanhar.</p><p>Vale decidir antes quais ações precisam de lembrete e quais já acontecem naturalmente.</p><p>Assim o time consegue identificar o que precisa de atenção quando abre a fila.</p></article>
+<article class=""><small>01:15 - 01:35 / Renato</small><p>A equipe troca de responsável por uma oportunidade?</p><p>O histórico precisa acompanhar essa troca.</p><p>Quem assume deve encontrar o combinado com o cliente e a próxima ação sem reconstruir a conversa inteira.</p></article>
+<article class=""><small>01:35 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Organize seu comercial com a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T4-story" hidden>
+<article class=""><small>00:00 - 00:06 / Renato</small><p>Este contrato.</p><p>Esta pergunta.</p><p>Internet desligada.</p><p>A IA responde?</p></article>
+<article class=""><small>00:06 - 00:14 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Sua equipe precisa encontrar informações em documentos que fazem parte do negócio.</p></article>
+<article class=""><small>00:14 - 00:22 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A IA local da Cerrado Tech consulta arquivos disponíveis na infraestrutura da empresa.</p></article>
+<article class=""><small>00:22 - 00:32 / Renato</small><p>Pergunte sobre o prazo.</p><p>Abra a resposta.</p><p>Confira a cláusula.</p><p>Veja a informação no documento.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer ver isso funcionando?</p><p>Peça uma demonstração à Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T4-reel" hidden>
+<article class=""><small>00:00 - 00:13 / Renato</small><p>Este contrato.</p><p>Esta pergunta.</p><p>Internet desligada.</p><p>A IA responde?</p><p>Sua equipe precisa encontrar informações em documentos que fazem parte do negócio.</p></article>
+<article class=""><small>00:13 - 00:43 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>A IA local da Cerrado Tech consulta arquivos disponíveis na infraestrutura da empresa.</p><p>Se fosse para começar na sua operação, qual pergunta sua equipe responde toda semana?</p><p>Um modelo de contrato ou uma proposta de exemplo já ajuda a mostrar como seria localizar e conferir o trecho.</p></article>
+<article class=""><small>00:43 - 01:13 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Pergunte sobre o prazo.</p><p>Abra a resposta.</p><p>Confira a cláusula.</p><p>Veja a informação no documento.</p><p>Essa consulta funciona na infraestrutura da empresa, com um arquivo já disponível no ambiente local.</p><p>Na demonstração, o processamento acontece sem internet e sem chamar uma API externa para analisar esse documento.</p></article>
+<article class=""><small>01:13 - 01:33 / Renato</small><p>O prazo sozinho ainda exige conferência.</p><p>Leia também a condição que aparece na cláusula.</p><p>Na demonstração, o documento já está disponível no ambiente local e a consulta acontece com a rede desligada.</p></article>
+<article class=""><small>01:33 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Quer ver isso funcionando?</p><p>Peça uma demonstração à Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T5-story" hidden>
+<article class=""><small>00:00 - 00:05 / Renato</small><p>Última unidade.</p><p>Vendida no balcão.</p><p>Ainda disponível no site?</p></article>
+<article class=""><small>00:05 - 00:16 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Quando os canais perdem a conexão, a equipe precisa correr atrás do pedido e explicar a falta ao cliente.</p></article>
+<article class=""><small>00:16 - 00:24 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A Cerrado Tech integra os canais ao seu fluxo de estoque e vendas.</p></article>
+<article class=""><small>00:24 - 00:32 / Renato</small><p>Acompanhe a venda no caixa.</p><p>Confira a movimentação.</p><p>Veja a disponibilidade da loja virtual.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Por onde chegam seus pedidos?</p><p>Converse com a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T5-reel" hidden>
+<article class=""><small>00:00 - 00:17 / Renato</small><p>Última unidade.</p><p>Vendida no balcão.</p><p>Ainda disponível no site?</p><p>Quando os canais perdem a conexão, a equipe precisa correr atrás do pedido e explicar a falta ao cliente.</p></article>
+<article class=""><small>00:17 - 00:42 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>A Cerrado Tech integra os canais ao seu fluxo de estoque e vendas.</p><p>Comece pelo canal onde as divergências mais aparecem.</p><p>Com a origem do pedido e uma referência do produto, dá para conversar sobre a integração entre loja, caixa e marketplace.</p></article>
+<article class=""><small>00:42 - 01:15 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Acompanhe a venda no caixa.</p><p>Confira a movimentação.</p><p>Veja a disponibilidade da loja virtual.</p><p>Na operação real, é importante decidir quando a unidade sai da disponibilidade.</p><p>Pode ser no pedido ou em outro ponto do fluxo, conforme a configuração.</p><p>Também vale desenhar o que acontece quando uma compra é cancelada ou um produto retorna.</p></article>
+<article class=""><small>01:15 - 01:34 / Renato</small><p>E quando há cancelamento?</p><p>O retorno do item também precisa estar no desenho.</p><p>Vale acompanhar uma venda completa, da entrada do pedido até a atualização de disponibilidade, incluindo o caminho de volta.</p></article>
+<article class=""><small>01:34 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Por onde chegam seus pedidos?</p><p>Converse com a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T6-story" hidden>
+<article class=""><small>00:00 - 00:04 / Renato</small><p>Quem aprovou?</p><p>Quando?</p><p>Cadê o registro?</p></article>
+<article class=""><small>00:04 - 00:15 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Se a resposta depende de procurar mensagens, recuperar uma decisão vira trabalho para toda a equipe.</p></article>
+<article class=""><small>00:15 - 00:23 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Tech desenha registros e trilhas de consulta dentro do processo.</p></article>
+<article class=""><small>00:23 - 00:30 / Renato</small><p>Abra a solicitação.</p><p>Encontre a aprovação.</p><p>Confira responsável e horário.</p></article>
+<article class=""><small>00:30 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Qual histórico sua empresa precisa recuperar?</p><p>Fale com a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T6-reel" hidden>
+<article class=""><small>00:00 - 00:14 / Renato</small><p>Quem aprovou?</p><p>Quando?</p><p>Cadê o registro?</p><p>Se a resposta depende de procurar mensagens, recuperar uma decisão vira trabalho para toda a equipe.</p></article>
+<article class=""><small>00:14 - 00:40 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>A Cerrado Tech desenha registros e trilhas de consulta dentro do processo.</p><p>Pense em uma aprovação que sua equipe já teve dificuldade de localizar.</p><p>Traga esse exemplo para conversar sobre como registrar e recuperar o histórico dentro do processo.</p></article>
+<article class=""><small>00:40 - 01:11 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Abra a solicitação.</p><p>Encontre a aprovação.</p><p>Confira responsável e horário.</p><p>O desenho começa pelo que o seu processo precisa registrar.</p><p>Que ações merecem histórico?</p><p>Quem pode consultar?</p><p>Por quanto tempo o registro precisa estar acessível?</p><p>Essas perguntas ajudam a definir a trilha e os acessos desde o começo.</p></article>
+<article class=""><small>01:11 - 01:32 / Renato</small><p>Quem pode abrir esse histórico?</p><p>Quais ações precisam ser registradas?</p><p>Essas definições fazem parte do projeto.</p><p>A equipe precisa conseguir consultar a informação certa quando surgir uma dúvida sobre a decisão.</p></article>
+<article class=""><small>01:32 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Qual histórico sua empresa precisa recuperar?</p><p>Fale com a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T7-story" hidden>
+<article class=""><small>00:00 - 00:05 / Renato</small><p>Reunião começou.</p><p>Três planilhas.</p><p>Três números.</p><p>Qual vale?</p></article>
+<article class=""><small>00:05 - 00:12 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Enquanto a equipe confere versões, a decisão fica esperando.</p></article>
+<article class=""><small>00:12 - 00:22 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A Cerrado Tech cria painéis para responder às perguntas da gestão, com fonte e período definidos.</p></article>
+<article class=""><small>00:22 - 00:31 / Renato</small><p>Abra o resultado.</p><p>Compare com a meta.</p><p>Filtre por unidade.</p><p>Localize onde investigar.</p></article>
+<article class=""><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Qual pergunta trava sua reunião?</p><p>Leve para a Cerrado Tech.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T7-reel" hidden>
+<article class=""><small>00:00 - 00:11 / Renato</small><p>Reunião começou.</p><p>Três planilhas.</p><p>Três números.</p><p>Qual vale?</p><p>Enquanto a equipe confere versões, a decisão fica esperando.</p></article>
+<article class=""><small>00:11 - 00:40 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>A Cerrado Tech cria painéis para responder às perguntas da gestão, com fonte e período definidos.</p><p>Escolha uma pergunta recorrente de gestão.</p><p>Se a primeira tela ajudar você a ir do número geral ao ponto que precisa de investigação, já existe um critério para avaliar o painel.</p></article>
+<article class=""><small>00:40 - 01:13 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Abra o resultado.</p><p>Compare com a meta.</p><p>Filtre por unidade.</p><p>Localize onde investigar.</p><p>A atualização do painel depende das fontes e da rotina combinada para os dados.</p><p>Antes de construir a tela, vale definir o que cada número significa, quem confere a origem e com que frequência a gestão precisa ver a atualização.</p></article>
+<article class=""><small>01:13 - 01:34 / Renato</small><p>O painel mostrou onde a diferença aparece.</p><p>Agora a equipe pode investigar a operação.</p><p>A atualização também precisa ser combinada com as fontes para você saber qual período está vendo na reunião.</p></article>
+<article class=""><small>01:34 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Qual pergunta trava sua reunião?</p><p>Leve para a Cerrado Tech.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="T8-story" hidden>
+<article class=""><small>00:00 - 00:06 / Renato</small><p>O sistema está no ar.</p><p>E a revisão de segurança?</p></article>
+<article class=""><small>00:06 - 00:15 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>Novas funções entram.</p><p>Dependências mudam.</p><p>A equipe precisa saber o que merece atenção primeiro.</p></article>
+<article class=""><small>00:15 - 00:24 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Tech organiza a revisão com escopo definido e recomendações para tratamento.</p></article>
+<article class=""><small>00:24 - 00:31 / Renato</small><p>Impacto.</p><p>Prioridade.</p><p>Correção.</p><p>Conferência.</p><p>Acompanhe o que aconteceu com cada ponto.</p></article>
+<article class=""><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Converse com a Cerrado Tech sobre a revisão do seu software.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="T8-reel" hidden>
+<article class=""><small>00:00 - 00:16 / Renato</small><p>O sistema está no ar.</p><p>E a revisão de segurança?</p><p>Novas funções entram.</p><p>Dependências mudam.</p><p>A equipe precisa saber o que merece atenção primeiro.</p></article>
+<article class=""><small>00:16 - 00:41 / Renato <span class="gesto">[PALMA ↑ 1 s]</span></small><p>A Cerrado Tech organiza a revisão com escopo definido e recomendações para tratamento.</p><p>Traga um resumo do produto, do time que mantém o código e do motivo da revisão.</p><p>Dá para começar a definir o escopo com essas informações.</p></article>
+<article class=""><small>00:41 - 01:12 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Impacto.</p><p>Prioridade.</p><p>Correção.</p><p>Conferência.</p><p>Acompanhe o que aconteceu com cada ponto.</p><p>Após a entrega, a equipe pode registrar o que foi corrigido e verificar de novo o item dentro do escopo acordado.</p><p>Esse acompanhamento dá visibilidade sobre quais pontos foram tratados e quais ainda precisam de atenção.</p></article>
+<article class=""><small>01:12 - 01:32 / Renato</small><p>Depois da entrega, quem acompanha as recomendações?</p><p>Defina com a equipe como registrar as correções e conferir os itens tratados.</p><p>Esse acompanhamento ajuda a gestão a enxergar o andamento do trabalho.</p></article>
+<article class=""><small>01:32 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Escolha uma situação que acontece na sua empresa.</p><p>Onde a equipe precisa parar, conferir ou pedir uma informação de novo?</p><p>Essa ?</p><p>uma boa pergunta para começar nossa conversa.</p><p>Converse com a Cerrado Tech sobre a revisão do seu software.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C1-story" hidden>
+<article class=""><small>00:00 - 00:06 / Renato</small><p>Vendeu bem.</p><p>O caixa apertou.</p><p>Para onde foi o dinheiro?</p></article>
+<article class=""><small>00:06 - 00:11 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>Essa pergunta precisa entrar na conversa do fechamento.</p></article>
+<article class=""><small>00:11 - 00:22 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Contabilidade ajuda você a ler resultado, caixa e prazos para entender o que merece atenção.</p></article>
+<article class=""><small>00:22 - 00:32 / Renato</small><p>A venda aparece aqui.</p><p>O recebimento vem depois.</p><p>O pagamento já saiu.</p><p>Agora olhe as datas.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer entender seus números?</p><p>Fale com a Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C1-reel" hidden>
+<article class=""><small>00:00 - 00:12 / Renato</small><p>Vendeu bem.</p><p>O caixa apertou.</p><p>Para onde foi o dinheiro?</p><p>Essa pergunta precisa entrar na conversa do fechamento.</p></article>
+<article class=""><small>00:12 - 00:40 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade ajuda você a ler resultado, caixa e prazos para entender o que merece atenção.</p><p>Se você vier conversar sobre seu mês, traga a pergunta que ficou sem resposta.</p><p>Ela ajuda a orientar quais relatórios vale revisar primeiro com a equipe contábil.</p></article>
+<article class=""><small>00:40 - 01:16 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A venda aparece aqui.</p><p>O recebimento vem depois.</p><p>O pagamento já saiu.</p><p>Agora olhe as datas.</p><p>A conversa consultiva começa a partir dessa leitura.</p><p>Pode fazer sentido conferir prazos, olhar despesas recorrentes ou separar uma dúvida para o próximo fechamento.</p><p>A decisão depende de como a empresa opera e do que os dados mostram.</p></article>
+<article class=""><small>01:16 - 01:37 / Renato</small><p>Esse intervalo entre vender, receber e pagar merece atenção.</p><p>A leitura conjunta ajuda a formular a próxima pergunta.</p><p>Pode ser sobre os prazos, uma despesa recorrente ou uma diferença que precisa ser conferida.</p></article>
+<article class=""><small>01:37 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Quer entender seus números?</p><p>Fale com a Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C2-story" hidden>
+<article class=""><small>00:00 - 00:06 / Renato</small><p>Primeiro cliente chegando.</p><p>E a empresa, pronta para começar?</p></article>
+<article class=""><small>00:06 - 00:15 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>Antes da abertura, precisamos entender o que você vende, onde atende e como vai operar.</p></article>
+<article class=""><small>00:15 - 00:24 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A Cerrado Contabilidade acompanha as etapas e organiza os documentos conforme o seu caso.</p></article>
+<article class=""><small>00:24 - 00:31 / Renato</small><p>Atividade.</p><p>Endereço.</p><p>Sócios.</p><p>Enquadramento.</p><p>Cada escolha entra na preparação do negócio.</p></article>
+<article class=""><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Conte sua ideia à Cerrado Contabilidade.</p><p>Vamos conversar sobre a abertura.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C2-reel" hidden>
+<article class=""><small>00:00 - 00:16 / Renato</small><p>Primeiro cliente chegando.</p><p>E a empresa, pronta para começar?</p><p>Antes da abertura, precisamos entender o que você vende, onde atende e como vai operar.</p></article>
+<article class=""><small>00:16 - 00:44 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade acompanha as etapas e organiza os documentos conforme o seu caso.</p><p>Se a ideia já está no papel, descreva seu negócio em duas frases.</p><p>Com isso, a Cerrado Contabilidade pode conversar com você sobre a abertura e os próximos documentos.</p></article>
+<article class=""><small>00:44 - 01:15 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Atividade.</p><p>Endereço.</p><p>Sócios.</p><p>Enquadramento.</p><p>Cada escolha entra na preparação do negócio.</p><p>Depois da abertura, vale saber o que precisa ser feito para começar a operar.</p><p>Emissão de notas, rotina contábil e outras obrigações dependem do seu caso.</p><p>Esses pontos podem entrar na conversa desde o início.</p></article>
+<article class=""><small>01:15 - 01:35 / Renato</small><p>E depois de abrir?</p><p>A empresa precisa entender como começa a emitir notas e organizar sua rotina contábil.</p><p>Esses pontos dependem da atividade e podem entrar na conversa desde o início.</p></article>
+<article class=""><small>01:35 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Conte sua ideia à Cerrado Contabilidade.</p><p>Vamos conversar sobre a abertura.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C3-story" hidden>
+<article class=""><small>00:00 - 00:05 / Renato</small><p>A empresa mudou.</p><p>A análise tributária acompanhou?</p></article>
+<article class=""><small>00:05 - 00:14 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>Receita nova.</p><p>Equipe maior.</p><p>Outro serviço.</p><p>Essas mudanças entram na revisão do cenário.</p></article>
+<article class=""><small>00:14 - 00:21 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Contabilidade compara os dados da operação com premissas claras.</p></article>
+<article class=""><small>00:21 - 00:32 / Renato</small><p>Confira atividade, receita e folha.</p><p>Use a mesma base.</p><p>Entenda o que muda em cada cenário.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Peça uma revisão do seu caso à Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C3-reel" hidden>
+<article class=""><small>00:00 - 00:14 / Renato</small><p>A empresa mudou.</p><p>A análise tributária acompanhou?</p><p>Receita nova.</p><p>Equipe maior.</p><p>Outro serviço.</p><p>Essas mudanças entram na revisão do cenário.</p></article>
+<article class=""><small>00:14 - 00:41 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade compara os dados da operação com premissas claras.</p><p>Pense no que mudou na sua operação desde a última revisão.</p><p>Essa informação ajuda a Cerrado Contabilidade a entender quais perguntas precisam ser feitas antes de avaliar o cenário.</p></article>
+<article class=""><small>00:41 - 01:15 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Confira atividade, receita e folha.</p><p>Use a mesma base.</p><p>Entenda o que muda em cada cenário.</p><p>Uma comparação também precisa levar em conta a rotina de apuração e as obrigações que se aplicam à empresa.</p><p>A conclusão depende dos dados, do enquadramento e das regras aplicáveis ao caso analisado.</p></article>
+<article class=""><small>01:15 - 01:36 / Renato</small><p>A conclusão depende dos dados e das regras aplicáveis ao caso.</p><p>Por isso, as premissas precisam ficar visíveis.</p><p>Quem acompanha a análise deve entender quais mudanças da operação foram consideradas.</p></article>
+<article class=""><small>01:36 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Peça uma revisão do seu caso à Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C4-story" hidden>
+<article class=""><small>00:00 - 00:07 / Renato</small><p>A folha mudou.</p><p>O faturamento também.</p><p>E o Fator R?</p></article>
+<article class="camila"><small>00:07 - 00:16 / Camila <span class="gesto">[DEDOS 1-2-3]</span></small><p>Primeiro, verificamos se a análise se aplica à atividade e ao enquadramento da empresa.</p></article>
+<article class=""><small>00:16 - 00:24 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Depois, conferimos os registros de folha e receita que entram no cálculo.</p></article>
+<article class="camila"><small>00:24 - 00:32 / Camila</small><p>Mesmo período.</p><p>Valores conferidos.</p><p>Mudanças identificadas.</p><p>A avaliação começa por uma base consistente.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer entender seu caso?</p><p>Converse com a Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C4-reel" hidden>
+<article class=""><small>00:00 - 00:16 / Renato</small><p>A folha mudou.</p><p>O faturamento também.</p><p>E o Fator R?</p><p>Primeiro, verificamos se a análise se aplica à atividade e ao enquadramento da empresa.</p></article>
+<article class="camila"><small>00:16 - 00:42 / Camila <span class="gesto">[DEDOS 1-2-3]</span></small><p>Depois, conferimos os registros de folha e receita que entram no cálculo.</p><p>Se você tem uma dúvida sobre uma mudança recente na equipe ou no faturamento, conte o que aconteceu.</p><p>É um ponto de partida para conversar sobre a análise.</p></article>
+<article class=""><small>00:42 - 01:16 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Mesmo período.</p><p>Valores conferidos.</p><p>Mudanças identificadas.</p><p>A avaliação começa por uma base consistente.</p><p>O cuidado é conferir a composição dos valores.</p><p>Se a empresa passou por mudanças, vale entender quando aconteceram e o que aparece nos registros.</p><p>É com essa conferência que conseguimos avaliar como o cálculo se aplica àquele caso.</p></article>
+<article class="camila"><small>01:16 - 01:37 / Camila</small><p>Se houve mudança de equipe ou pró-labore, precisamos conferir quando aconteceu e como aparece nos registros.</p><p>A análise depende da atividade, do enquadramento e da composição dos valores usados no cálculo.</p></article>
+<article class=""><small>01:37 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Quer entender seu caso?</p><p>Converse com a Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C5-story" hidden>
+<article class=""><small>00:00 - 00:04 / Renato</small><p>Contratação marcada.</p><p>Falta documento.</p><p>Quem resolve?</p></article>
+<article class="camila"><small>00:04 - 00:15 / Camila <span class="gesto">[DEDOS 1-2-3]</span></small><p>Quando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar.</p></article>
+<article class=""><small>00:15 - 00:25 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A Cerrado Contabilidade organiza admissões e rotina de folha com conferência e acompanhamento.</p></article>
+<article class="camila"><small>00:25 - 00:31 / Camila</small><p>Dado recebido.</p><p>Pendência identificada.</p><p>Informação conferida.</p><p>Próxima etapa visível.</p></article>
+<article class=""><small>00:31 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Organize a rotina de folha com a Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C5-reel" hidden>
+<article class=""><small>00:00 - 00:14 / Renato</small><p>Contratação marcada.</p><p>Falta documento.</p><p>Quem resolve?</p><p>Quando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar.</p></article>
+<article class="camila"><small>00:14 - 00:41 / Camila <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade organiza admissões e rotina de folha com conferência e acompanhamento.</p><p>Qual parte da folha gera mais troca de mensagens aí?</p><p>Pode ser admissão, férias ou conferência no fechamento.</p><p>Traga essa situação para a primeira conversa.</p></article>
+<article class=""><small>00:41 - 01:14 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Dado recebido.</p><p>Pendência identificada.</p><p>Informação conferida.</p><p>Próxima etapa visível.</p><p>Depois da conferência, acompanhamos a transmissão aplicável e registramos o status.</p><p>A mesma organização ajuda quando chegam outras demandas de folha.</p><p>Cada evento tem dados, prazos e responsáveis que precisam ser confirmados na rotina da empresa.</p></article>
+<article class="camila"><small>01:14 - 01:35 / Camila</small><p>Quando falta informação, o próximo passo precisa ficar claro.</p><p>Quem vai complementar?</p><p>Quem vai conferir?</p><p>O calendário ajuda a coordenar essa entrega e a acompanhar o status de cada demanda.</p></article>
+<article class=""><small>01:35 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Organize a rotina de folha com a Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C6-story" hidden>
+<article class=""><small>00:00 - 00:08 / Renato</small><p>Quer trocar de contador?</p><p>Tem um prazo chegando?</p><p>Comece por ele.</p></article>
+<article class=""><small>00:08 - 00:16 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A transição precisa de documentos, conferência e alguém acompanhando cada etapa.</p></article>
+<article class=""><small>00:16 - 00:22 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>A Cerrado Contabilidade conduz a migração de forma digital.</p></article>
+<article class=""><small>00:22 - 00:32 / Renato</small><p>Marque o vencimento.</p><p>Defina quem acompanha.</p><p>Confira o recebido.</p><p>Identifique o que falta.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Vamos organizar sua troca?</p><p>Fale com a Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C6-reel" hidden>
+<article class=""><small>00:00 - 00:15 / Renato</small><p>Quer trocar de contador?</p><p>Tem um prazo chegando?</p><p>Comece por ele.</p><p>A transição precisa de documentos, conferência e alguém acompanhando cada etapa.</p></article>
+<article class=""><small>00:15 - 00:41 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade conduz a migração de forma digital.</p><p>A Cerrado Contabilidade conduz a migração de forma digital.</p><p>Para começar a conversa, conte em que ponto você está e se existe algum prazo próximo que precisa entrar no planejamento.</p></article>
+<article class=""><small>00:41 - 01:16 / Renato <span class="gesto">[MÃO → WIPE]</span></small><p>Marque o vencimento.</p><p>Defina quem acompanha.</p><p>Confira o recebido.</p><p>Identifique o que falta.</p><p>E se você ainda não tiver todos os arquivos?</p><p>A conversa pode começar com o que você tem em mãos.</p><p>A primeira conferência ajuda a organizar o que pedir e em que ordem, considerando os prazos da empresa.</p></article>
+<article class=""><small>01:16 - 01:36 / Renato</small><p>Ainda faltam arquivos?</p><p>A primeira conversa pode começar pelo que você tem em mãos.</p><p>A conferência ajuda a organizar o que pedir e quais prazos precisam receber atenção durante a transição.</p></article>
+<article class=""><small>01:36 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Vamos organizar sua troca?</p><p>Fale com a Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C7-story" hidden>
+<article class=""><small>00:00 - 00:05 / Renato</small><p>Saiu do banco.</p><p>Entrou no controle?</p><p>Foi conferido?</p></article>
+<article class=""><small>00:05 - 00:14 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>Enquanto o lançamento espera, o financeiro perde a visão do que já aconteceu.</p></article>
+<article class=""><small>00:14 - 00:25 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Contabilidade organiza a rotina de BPO e controladoria para apoiar a leitura da gestão.</p></article>
+<article class=""><small>00:25 - 00:32 / Renato</small><p>Localize o pagamento.</p><p>Confira data e valor.</p><p>Classifique.</p><p>Acompanhe o relatório.</p></article>
+<article class=""><small>00:32 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Quer organizar seu financeiro?</p><p>Converse com a Cerrado Contabilidade.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C7-reel" hidden>
+<article class=""><small>00:00 - 00:14 / Renato</small><p>Saiu do banco.</p><p>Entrou no controle?</p><p>Foi conferido?</p><p>Enquanto o lançamento espera, o financeiro perde a visão do que já aconteceu.</p></article>
+<article class=""><small>00:14 - 00:43 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade organiza a rotina de BPO e controladoria para apoiar a leitura da gestão.</p><p>Traga um exemplo do fechamento atual.</p><p>Em que ponto a equipe precisa esperar por outra pessoa para conferir um número?</p><p>Essa pergunta ajuda a definir por onde começar.</p></article>
+<article class=""><small>00:43 - 01:16 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Localize o pagamento.</p><p>Confira data e valor.</p><p>Classifique.</p><p>Acompanhe o relatório.</p><p>Numa conversa sobre BPO e controladoria, é importante combinar quais informações chegam, quem aprova e qual relatório a empresa precisa receber.</p><p>A frequência faz parte do desenho, porque a gestão precisa saber quando pode contar com os dados atualizados.</p></article>
+<article class=""><small>01:16 - 01:37 / Renato</small><p>Quem envia as informações e quem aprova os pagamentos?</p><p>Essas responsabilidades precisam entrar no desenho da rotina.</p><p>Também combinamos quando a gestão precisa receber os relatórios para acompanhar caixa e despesas.</p></article>
+<article class=""><small>01:37 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Quer organizar seu financeiro?</p><p>Converse com a Cerrado Contabilidade.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+<section data-cut="C8-story" hidden>
+<article class=""><small>00:00 - 00:06 / Renato</small><p>Reforma tributária na pauta.</p><p>Por onde sua empresa começa?</p></article>
+<article class=""><small>00:06 - 00:13 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>Pelo caminho que a informação percorre dentro da operação.</p></article>
+<article class=""><small>00:13 - 00:21 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência.</p></article>
+<article class=""><small>00:21 - 00:30 / Renato</small><p>Siga uma nota.</p><p>Identifique cada etapa.</p><p>Registre as dúvidas.</p><p>Defina quem precisa responder.</p></article>
+<article class=""><small>00:30 - 00:38 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Converse com a Cerrado Contabilidade sobre a preparação da sua empresa.</p></article>
+<article><small>00:38 - 00:40 / Cartela</small></article>
+</section>
+<section data-cut="C8-reel" hidden>
+<article class=""><small>00:00 - 00:13 / Renato</small><p>Reforma tributária na pauta.</p><p>Por onde sua empresa começa?</p><p>Pelo caminho que a informação percorre dentro da operação.</p></article>
+<article class=""><small>00:13 - 00:37 / Renato <span class="gesto">[DEDOS 1-2-3]</span></small><p>A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência.</p><p>Para começar, traga um exemplo do seu fluxo de emissão e diga qual sistema a equipe usa.</p><p>A conversa pode partir desses dois pontos.</p></article>
+<article class=""><small>00:37 - 01:14 / Renato <span class="gesto">[CABEÇA ↗ PARALAXE]</span></small><p>Siga uma nota.</p><p>Identifique cada etapa.</p><p>Registre as dúvidas.</p><p>Defina quem precisa responder.</p><p>As mudanças aplicáveis dependem das regras vigentes e da operação.</p><p>Depois do mapa inicial, a revisão técnica ajuda a entender o que precisa ser conferido e em que momento cada conversa com a equipe ou com o fornecedor deve acontecer.</p></article>
+<article class=""><small>01:14 - 01:34 / Renato</small><p>As mudanças aplicáveis dependem das regras vigentes e da operação.</p><p>O mapa ajuda a organizar a revisão técnica e a conversa com os responsáveis pelos sistemas, cadastros e conferências.</p></article>
+<article class=""><small>01:34 - 01:58 / Renato <span class="gesto">[ROSTO · MOLDURA]</span></small><p>Traga a dúvida que aparece na rotina da sua empresa.</p><p>Vamos entender o contexto, organizar as informações e conversar sobre o próximo passo.</p><p>Converse com a Cerrado Contabilidade sobre a preparação da sua empresa.</p></article>
+<article><small>01:58 - 02:00 / Cartela</small></article>
+</section>
+</div>
+</main>
+<footer><output id="clock">00:00</output> <span id="cue"></span> Espaço inicia ou pausa. As setas ajustam a posição da leitura.</footer>
+<script>
+  const byId = id => document.getElementById(id);
+  const reader = byId('reader');
+  const piece = byId('piece');
+  const cut = byId('cut');
+  const play = byId('play');
+  let running = false;
+  let frame;
+
+  let seconds = 0;
+  let previousTime;
+  let timeline = [];
+  let duration = 40;
+  let activeWord;
+
+  function pause() {
+    running = false;
+    cancelAnimationFrame(frame);
+    play.textContent = 'Iniciar';
+  }
+
+  function buildTimeline() {
+    timeline = [];
+    const section = document.querySelector('section:not([hidden])');
+    duration = cut.value === 'story' ? 40 : 120;
+    for (const article of section.querySelectorAll('article')) {
+      const times = article.querySelector('small').textContent.match(/\d{2}:\d{2}/g);
+      if (!times || times.length < 2) continue;
+      const toSeconds = value => Number(value.slice(0, 2)) * 60 + Number(value.slice(3));
+      const start = toSeconds(times[0]);
+      const end = toSeconds(times[1]);
+      const words = [];
+      for (const paragraph of article.querySelectorAll('p')) {
+        const text = paragraph.textContent.trim();
+        if (text === String.fromCharCode(8212)) {
+          paragraph.hidden = true;
+          continue;
+        }
+        paragraph.replaceChildren();
+        for (const word of text.split(/\s+/)) {
+          const span = document.createElement('span');
+          span.className = 'word';
+          span.textContent = word;
+          paragraph.append(span, document.createTextNode(' '));
+          words.push(span);
+        }
+      }
+      const weights = words.map(word => 1 + (/[.!?]$/.test(word.textContent) ? 1 : /[,;:]$/.test(word.textContent) ? .4 : 0));
+      const total = weights.reduce((sum, weight) => sum + weight, 0);
+      const speechEnd = Math.max(start, end - .7);
+      let cursor = start;
+      words.forEach((element, index) => {
+        const next = cursor + (speechEnd - start) * weights[index] / total;
+        timeline.push({element, start: cursor, end: next});
+        cursor = next;
+      });
+    }
+  }
+
+  function render() {
+    let current;
+    for (const word of timeline) {
+      const active = seconds >= word.start && seconds < word.end;
+      word.element.classList.toggle('active', active);
+      word.element.classList.toggle('spoken', seconds >= word.end);
+      if (active) current = word.element;
+    }
+    if (current && current !== activeWord) {
+      const bounds = current.getBoundingClientRect();
+      const viewport = reader.getBoundingClientRect();
+      reader.scrollTop += bounds.top - viewport.top - viewport.height * .25;
+      activeWord = current;
+    }
+    const whole = Math.floor(seconds);
+    byId('clock').textContent = String(Math.floor(whole / 60)).padStart(2, '0') + ':' + String(whole % 60).padStart(2, '0');
+    byId('cue').textContent = current ? '' : seconds >= duration ? 'Fim do corte' : seconds >= duration - (duration === 40 ? 4 : 5) ? 'Cartela' : 'Respirar';
+  }
+
+  function scroll(timestamp) {
+    if (!running) return;
+    const elapsed = previousTime === undefined ? 0 : (timestamp - previousTime) / 1000;
+    previousTime = timestamp;
+    const rate = Math.min(150, Math.max(50, Number(byId('speed').value) || 100)) / 100;
+    seconds = Math.min(duration, seconds + elapsed * rate);
+    render();
+    if (seconds >= duration) {
+      pause();
+      return;
+    }
+    frame = requestAnimationFrame(scroll);
+  }
+
+  function toggle() {
+    if (running) {
+      pause();
+      return;
+    }
+    if (seconds >= duration) seconds = 0;
+    previousTime = undefined;
+    running = true;
+    play.textContent = 'Pausar';
+    frame = requestAnimationFrame(scroll);
+  }
+
+  function reset() {
+    pause();
+    seconds = 0;
+    activeWord = undefined;
+    reader.scrollTop = 0;
+    buildTimeline();
+    render();
+  }
+
+  function selectCut() {
+    const selected = piece.value + '-' + cut.value;
+    for (const section of document.querySelectorAll('[data-cut]')) {
+      section.hidden = section.dataset.cut !== selected;
+    }
+    reset();
+  }
+
+  piece.addEventListener('change', selectCut);
+  cut.addEventListener('change', selectCut);
+  play.addEventListener('click', toggle);
+  byId('reset').addEventListener('click', reset);
+  reader.addEventListener('wheel', pause, { passive: true });
+  reader.addEventListener('touchstart', pause, { passive: true });
+  byId('size').addEventListener('input', event => {
+    const size = Number(event.target.value);
+    if (size >= 24 && size <= 120) document.documentElement.style.setProperty('--text-size', size + 'px');
+  });
+  byId('mirror').addEventListener('change', event => {
+    byId('copy').classList.toggle('mirror', event.target.checked);
+  });
+  byId('show-gestos').addEventListener('change', event => {
+    byId('copy').classList.toggle('hide-gestos', !event.target.checked);
+  });
+  const fullscreen = byId('fullscreen');
+  if (document.fullscreenEnabled) {
+    fullscreen.hidden = false;
+    fullscreen.addEventListener('click', async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await document.documentElement.requestFullscreen();
+      } catch {
+        fullscreen.hidden = true;
+      }
+    });
+    document.addEventListener('fullscreenchange', () => {
+      fullscreen.textContent = document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia';
+    });
+  }
+  document.addEventListener('keydown', event => {
+    if (event.target.matches('button, input, select') || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.code === 'Space') {
+      event.preventDefault();
+      if (!event.repeat) toggle();
+    }
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      pause();
+      seconds = Math.max(0, Math.min(duration, seconds + (event.key === 'ArrowDown' ? 3 : -3)));
+      render();
+    }
+  });
+  new ResizeObserver(() => {
+    const bounds = reader.getBoundingClientRect();
+    document.documentElement.style.setProperty('--guide-top', bounds.top + bounds.height * .25 + 'px');
+  }).observe(reader);
+  const record = byId('record');
+  const download = byId('download');
+  const audioStatus = byId('audio-status');
+  let recorder;
+  let audioUrl;
+
+  record.addEventListener('click', async () => {
+    if (recorder?.state === 'recording') {
+      record.disabled = true;
+      recorder.stop();
+      return;
+    }
+    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+      audioStatus.textContent = 'Microfone indisponível. Abra em um navegador compatível via localhost ou HTTPS.';
+      return;
+    }
+
+    const takeName = piece.value + '-' + cut.value + '-' + new Date().toISOString().replace(/[:.]/g, '-');
+    const chunks = [];
+    let stream;
+    let failed = false;
+    record.disabled = true;
+    audioStatus.textContent = 'Aguardando permissão do microfone…';
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      recorder = new MediaRecorder(stream);
+      recorder.addEventListener('dataavailable', event => {
+        if (event.data.size) chunks.push(event.data);
+      });
+      recorder.addEventListener('error', () => {
+        failed = true;
+        audioStatus.textContent = 'A gravação foi interrompida por um erro do microfone.';
+        stream.getTracks().forEach(track => track.stop());
+      });
+      recorder.addEventListener('stop', () => {
+        stream.getTracks().forEach(track => track.stop());
+        record.disabled = false;
+        record.textContent = 'Gravar áudio';
+        if (failed) return;
+        if (!chunks.length) {
+          audioStatus.textContent = 'Nenhum áudio capturado.';
+          return;
+        }
+        const type = chunks[0].type || recorder.mimeType;
+        const extensions = { webm: 'webm', mp4: 'm4a', ogg: 'ogg', wav: 'wav' };
+        const extension = extensions[type.split(';')[0].split('/')[1]] || 'audio';
+        if (audioUrl) URL.revokeObjectURL(audioUrl);
+        audioUrl = URL.createObjectURL(new Blob(chunks, { type }));
+        download.href = audioUrl;
+        download.download = takeName + '.' + extension;
+        download.hidden = false;
+        audioStatus.textContent = 'Take pronto para baixar.';
+      });
+      recorder.start();
+      record.textContent = 'Parar gravação';
+      audioStatus.textContent = 'Gravando áudio…';
+    } catch {
+      stream?.getTracks().forEach(track => track.stop());
+      audioStatus.textContent = 'Não foi possível abrir o microfone. Confira a permissão e a entrada de áudio.';
+    } finally {
+      record.disabled = false;
+    }
+  });
+  selectCut();
+</script>
+</body>
+</html>
