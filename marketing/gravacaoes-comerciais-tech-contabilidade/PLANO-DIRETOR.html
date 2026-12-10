@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plano diretor de vídeos · Comerciais Cerrado</title>
+<style>
+:root {
+  --azul: #001f5c; --ouro: #fecb00; --verde: #006430; --papel: #f6f8fc; --branco: #fff;
+  --tinta: #14213d; --cinza: #5b6478; --fio: #dfe4ee; --verm: #c8321e; --laranja: #d97706;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--tinta); background: var(--papel); }
+a { color: var(--azul); }
+.pagina { max-width: 1180px; margin: 0 auto; padding: 40px 28px 80px; }
+
+header { display: flex; align-items: center; gap: 20px; padding-bottom: 24px; border-bottom: 4px solid var(--ouro); }
+header img { width: 84px; height: 84px; object-fit: contain; }
+header h1 { font-size: 30px; line-height: 1.1; color: var(--azul); letter-spacing: -.5px; }
+header p { color: var(--cinza); margin-top: 4px; }
+header .data { margin-left: auto; text-align: right; font-size: 13px; color: var(--cinza); }
+header .data b { display: block; font-size: 15px; color: var(--azul); }
+
+h2 { font-size: 20px; color: var(--azul); margin: 44px 0 6px; }
+h2 + .sub { color: var(--cinza); margin-bottom: 16px; }
+
+.numeros { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; margin-top: 28px; }
+.num { background: var(--branco); border: 1px solid var(--fio); border-radius: 12px; padding: 14px 16px; }
+.num b { display: block; font-size: 30px; line-height: 1.1; color: var(--azul); }
+.num span { font-size: 13px; color: var(--cinza); }
+.num.ok b { color: var(--verde); } .num.alerta b { color: var(--laranja); } .num.ruim b { color: var(--verm); }
+
+.gravados-card { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: end; margin-top: 14px; padding: 18px 22px; background: linear-gradient(135deg, #fff 0%, #edf3ff 100%); border: 1px solid #c7d6ee; border-left: 6px solid #00458b; border-radius: 14px; }
+.gravados-card .rot { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--cinza); }
+.gravados-card .nr { display: flex; align-items: baseline; gap: 10px; margin-top: 2px; }
+.gravados-card .nr b { font-size: 42px; line-height: 1; color: #00458b; }
+.gravados-card .nr span { font-size: 14px; color: var(--cinza); }
+.gravados-card .pct { text-align: right; }
+.gravados-card .pct b { display: block; font-size: 30px; line-height: 1; color: #00458b; }
+.gravados-card .pct span { font-size: 12px; color: var(--cinza); }
+.gravados-card .barra { grid-column: 1 / -1; margin-top: 8px; height: 10px; }
+.gravados-card .detalhe { grid-column: 1 / -1; font-size: 13px; color: var(--cinza); }
+
+.barra { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin-top: 14px; background: var(--fio); }
+.barra i { display: block; height: 100%; }
+
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.card { background: var(--branco); border: 1px solid var(--fio); border-left: 6px solid var(--verm); border-radius: 12px; padding: 18px 20px; }
+.card.alerta { border-left-color: var(--laranja); }
+.card.decisao { border-left-color: var(--azul); }
+.card h3 { font-size: 17px; color: var(--azul); display: flex; align-items: baseline; gap: 10px; }
+.card h3 small { font-size: 12px; font-weight: 600; color: var(--cinza); text-transform: uppercase; letter-spacing: 1px; }
+.card .oque { margin-top: 8px; }
+.card ul { margin: 8px 0 0 18px; }
+.card li { margin-top: 3px; }
+.card .quando { margin-top: 10px; font-size: 13px; color: var(--cinza); }
+
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.filtros button { font: inherit; font-size: 13px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--fio); background: var(--branco); color: var(--tinta); cursor: pointer; }
+.filtros button.on { background: var(--azul); border-color: var(--azul); color: var(--branco); }
+.filtros .sep { width: 1px; background: var(--fio); margin: 0 4px; }
+
+table { width: 100%; border-collapse: collapse; background: var(--branco); border: 1px solid var(--fio); border-radius: 12px; overflow: hidden; font-size: 14px; }
+th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--cinza); background: #eef2f8; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid var(--fio); vertical-align: top; }
+td.id { font-weight: 700; color: var(--azul); white-space: nowrap; }
+td.obs { color: var(--cinza); font-size: 13px; }
+.selo { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
+.s-ok { background: #e3f3ea; color: var(--verde); }
+.s-curto { background: #e6efff; color: var(--azul); }
+.s-gravado { background: #e6efff; color: #00458b; }
+.s-audio, .s-trechos { background: #fdf0dc; color: #8a4b00; }
+.s-regravar { background: #fbe4e0; color: var(--verm); }
+.s-nao { background: #eef2f8; color: var(--cinza); }
+.p { font-weight: 700; font-size: 12px; }
+.p0 { color: var(--verm); } .p1 { color: var(--laranja); } .p2 { color: var(--cinza); }
+
+.regras { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 28px; background: var(--branco); border: 1px solid var(--fio); border-radius: 12px; padding: 20px 24px; }
+.regra { display: flex; gap: 12px; }
+.regra b.n { flex: 0 0 28px; height: 28px; border-radius: 14px; background: var(--ouro); color: var(--azul); display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.regra p { margin-top: 3px; }
+.regra .porque { font-size: 13px; color: var(--cinza); }
+
+.fluxo { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.passo { background: var(--branco); border: 1px solid var(--fio); border-top: 4px solid var(--azul); border-radius: 10px; padding: 14px; font-size: 13px; }
+.passo b { display: block; font-size: 14px; color: var(--azul); margin-bottom: 4px; }
+.passo code { font-size: 12px; background: #eef2f8; padding: 1px 5px; border-radius: 4px; }
+
+.dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+.dia { background: var(--branco); border: 1px solid var(--fio); border-radius: 10px; padding: 12px; font-size: 13px; }
+.dia h4 { font-size: 14px; color: var(--azul); }
+.dia .set { margin-top: 8px; font-weight: 600; font-size: 12px; color: var(--cinza); text-transform: uppercase; letter-spacing: .5px; }
+.dia .v { display: inline-block; margin: 4px 4px 0 0; padding: 2px 8px; border-radius: 6px; background: #eef2f8; font-weight: 600; }
+.dia .v.re { background: #fbe4e0; color: var(--verm); }
+.dia .v.au { background: #fdf0dc; color: #8a4b00; }
+
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--fio); font-size: 13px; color: var(--cinza); }
+
+@media (max-width: 900px) {
+  .numeros { grid-template-columns: repeat(3, 1fr); } .cards, .regras { grid-template-columns: 1fr; }
+  .fluxo { grid-template-columns: repeat(2, 1fr); } .dias { grid-template-columns: repeat(2, 1fr); }
+  table { font-size: 13px; } td.obs, th.obs { display: none; }
+}
+@media print {
+  body { background: #fff; } .filtros { display: none; } .pagina { padding: 0; }
+  h2 { break-after: avoid; } .card, .passo, .dia, tr { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<header>
+  <img src="../../img/folinha-hero.png" alt="Folinha Cerrado" />
+  <div>
+    <h1>Plano diretor de vídeos</h1>
+    <p>Comerciais da Cerrado Tech, Cerrado Contabilidade, tabellia, CerraClass, Cerra.AI e Guia Acadêmico · Story 9:16 de até 40 s, Reel de 2 min e corte curto de 25 s</p>
+  </div>
+  <div class="data">Atualizado em<b>09/12/2026</b>Gravações recebidas</div>
+</header>
+
+<div class="numeros" id="numeros"></div>
+<div class="barra" id="barra" title="Situação dos Stories"></div>
+<div class="gravados-card" id="gravados-card"></div>
+<p class="sub" style="margin-top:14px">Gravar no celular: <a href="../../gravar-teleprompter.html"><b>Teleprompter Universal</b></a> — cada vídeo tem o corte longo (Reel) e o corte curto de 25 s, com áudio e marcação do take.</p>
+<p class="sub"><b>Brutos recebidos em 09/12/2026:</b> T8, C1, C2, C3, C4, C10, CA1, CA2 e GA1. Estão em <code>brutos/2026-12-09/</code> de cada vídeo; o GA1 está em <code>brutos/GA1_T01.mp4</code> a <code>GA1_T11.mp4</code>.</p>
+
+<h2>Regravações pendentes</h2>
+<p class="sub">O que já foi gravado e precisa voltar ao set. Encaixe cada item no dia do set correspondente.</p>
+<div class="cards">
+  <div class="card">
+    <h3>CC4 · Consultoria Financeira com IA <small>regravar inteiro</small></h3>
+    <p class="oque">O vídeo foi excluído. O resultado ficou ruim e faltou a frase que diz o que o curso ensina.</p>
+    <ul>
+      <li>Gravar obrigatoriamente: <em>"Na Consultoria Financeira com IA da CerraClass, você pratica diagnóstico, fluxo de caixa e cenários."</em></li>
+      <li>Conferir o Story inteiro no teleprompter antes de liberar o apresentador.</li>
+    </ul>
+    <p class="quando">Dia 1 · Sala CerraClass, parede laranja</p>
+  </div>
+  <div class="card alerta">
+    <h3>T1 · Fábrica de software <small>regravar o áudio</small></h3>
+    <p class="oque">Visual aprovado ("excelente"), mas o áudio está ruim: voz só ~12 dB acima do ruído e compressão do WhatsApp (62 kbps).</p>
+    <ul>
+      <li>Opção A: dublagem frase a frase. A montagem é mantida e cada frase é alinhada às palavras originais.</li>
+      <li>Opção B: regravar só os planos com o rosto grande (abertura e chamada final).</li>
+    </ul>
+    <p class="quando">Dia 3 · Set Tech A</p>
+  </div>
+  <div class="card alerta">
+    <h3>T4 · IA offline <small>regravar o áudio</small></h3>
+    <p class="oque">Mesmo problema do T1: ruído alto e áudio comprimido pelo WhatsApp. O visual fica.</p>
+    <ul>
+      <li>Mesma solução do T1: dublagem frase a frase ou regravação dos planos com o rosto grande.</li>
+    </ul>
+    <p class="quando">Dia 4 · Set Tech A</p>
+  </div>
+  <div class="card alerta">
+    <h3>C2 · Abertura de CNPJ <small>conferir novos brutos</small></h3>
+    <p class="oque">Vaza a voz de quem estava filmando e uma palavra sai arrastada.</p>
+    <ul>
+      <li>~9–10 s e ~15–16 s: um "um" do Felipe atrás da câmera.</li>
+      <li>~20 s: a Camila alonga demais o "Cada" ("Cada escolha entra na preparação…").</li>
+      <li>Novos brutos recebidos em 09/12; conferir se os dois problemas foram corrigidos.</li>
+    </ul>
+    <p class="quando">Dia 6 · Set Contábil B</p>
+  </div>
+  <div class="card decisao">
+    <h3>Voz da Contabilidade <small>decisão</small></h3>
+    <p class="oque">C1, C2 e C3 foram gravados pela Camila, mas o roteiro diz Renato. C4 e C5 já são da Camila no plano.</p>
+    <ul>
+      <li>Ou se mantém a Camila e se atualizam os roteiros, ou se regrava com o Renato.</li>
+    </ul>
+    <p class="quando">Definir antes do Dia 2</p>
+  </div>
+  <div class="card decisao">
+    <h3>Reels de 2 min <small>produção por locução</small></h3>
+    <p class="oque"><span id="vozes-reels"></span> dos <span id="total-reels"></span> temas têm locução salva no primeiro lote. A próxima etapa é a edição do C11.</p>
+    <p class="quando"><a href="#producao-lote">Abrir a fila de produção dos Reels</a></p>
+  </div>
+</div>
+
+<h2 id="producao-lote">Produção dos Reels com locução</h2>
+<p class="sub">Produzir um Reel por vez, na ordem abaixo. Os tempos são dos arquivos brutos. Cada conjunto de marcas indica onde procurar os blocos durante a escuta.</p>
+<table><thead><tr><th>Ordem</th><th>Reel e roteiro</th><th>Gravação</th><th>Montagem prevista</th></tr></thead><tbody id="fila-reels"></tbody></table>
+<div class="regras">
+<div><strong>1. Fechar a voz</strong><p>Ouvir o take completo, conferir o texto falado e selecionar as leituras. Cortar contagem, repetições e esperas entre blocos, preservando respirações. Transcrever a voz editada e alinhar as palavras ao áudio.</p></div>
+<div><strong>2. Montar a imagem</strong><p>Seguir a demonstração prevista na fila. Usar HyperFrames para compor as cenas em 1080 × 1920 a 30 fps. Ajustar cada entrada de texto e imagem à fala que a explica.</p></div>
+<div><strong>3. Conferir o corte</strong><p>Ver o Reel inteiro com som. Conferir números, telas, fontes e sincronização das legendas. Medir a mixagem em −14 LUFS e pico de até −1,5 dBTP. Verificar margens e legibilidade na folha de contato.</p></div>
+<div><strong>4. Entregar</strong><p>Exportar MP4 e SRT em <code>finalizado/</code> com o ID e o sufixo <code>-reel</code>. Registrar a entrega no painel após a revisão e seguir para o próximo da fila.</p></div>
+</div>
+
+<h2>Versões curtas de 25 s</h2>
+<p class="sub">Cada um dos <span id="total-curtos"></span> vídeos tem dois cortes prontos no <a href="../../gravar-teleprompter.html">Teleprompter Universal</a>:</p>
+<div class="regras">
+  <div><strong>Longo · Reel</strong><p>A locução completa de ~1,5 a 2 min que já existe em cada vídeo. Serve para o Reel de 2 min e para o Story de 40 s, quando o corte é só a primeira parte.</p></div>
+  <div><strong>Curto · 25 s</strong><p>Quatro blocos: gancho, solução, prova e chamada. Escrito para caber em 25 s no ritmo natural. No teleprompter, use o botão <em>Curto 25s</em>; o tempo na tela mostra a duração real do take.</p></div>
+</div>
+<p class="sub">O mesmo set e o mesmo cenário dos vídeos longos. Grave o curto depois do longo, enquanto a pessoa ainda está aquecida, e marque o take no teleprompter.</p>
+<p class="sub" id="takes-info"></p>
+
+<h2>Situação de cada vídeo</h2>
+<p class="sub">Clique nos filtros para ver por frente ou por situação. O link do ID abre a direção do vídeo.</p>
+<p class="sub">C9 a C12 · <a href="contabilidade/midia-kit-2027.html">Mídia kits, pacotes de edição e legendas</a>. As prévias nas colunas Story e Reel servem de referência para a gravação. A coluna <strong>Curto 25 s</strong> abre o corte curto de cada vídeo direto no teleprompter.</p>
+<div class="filtros" id="filtros"></div>
+<table>
+  <thead><tr><th>ID</th><th>Vídeo</th><th>Prior.</th><th>Linguagem</th><th>Set</th><th>Story</th><th>Curto 25 s</th><th>Reel</th><th class="obs">Observação</th></tr></thead>
+  <tbody id="linhas"></tbody>
+</table>
+
+<h2>Regras do set</h2>
+<p class="sub">Aprendidas nas gravações de 05/12. Cada uma corresponde a um problema real.</p>
+<div class="regras">
+  <div class="regra"><b class="n">1</b><div><strong>Arquivo original, nunca pelo WhatsApp.</strong><p class="porque">As tomadas chegaram em 576×1024 (algumas em 464×832) e com o áudio a 62 kbps. Mande pelo Drive ou por cabo.</p></div></div>
+  <div class="regra"><b class="n">2</b><div><strong>Vertical 1080×1920, 30 fps fixo.</strong><p class="porque">Parte das tomadas veio com frame rate variável (31,58 fps), o que atrapalha o corte e a sincronia.</p></div></div>
+  <div class="regra"><b class="n">3</b><div><strong>Microfone perto da boca.</strong><p class="porque">Use lapela ou celular gravando a um palmo. No T1 e no T4, a voz ficou só 12 dB acima do ruído.</p></div></div>
+  <div class="regra"><b class="n">4</b><div><strong>Silêncio atrás da câmera.</strong><p class="porque">Quem filma não fala nem faz "um" durante o take (vazou no C2). Desligue ar-condicionado e ventilador.</p></div></div>
+  <div class="regra"><b class="n">5</b><div><strong>Contagem só com a mão.</strong><p class="porque">"3, 2, 1, vai" falado tem que ser cortado e às vezes encosta na primeira sílaba.</p></div></div>
+  <div class="regra"><b class="n">6</b><div><strong>Ritmo natural, sem arrastar palavra.</strong><p class="porque">O "Cada" alongado no C2 não dá para consertar na edição sem perder naturalidade.</p></div></div>
+  <div class="regra"><b class="n">7</b><div><strong>Conferir o roteiro inteiro antes de desmontar.</strong><p class="porque">O CC4 saiu sem a frase principal. Marque cada bloco no controle de takes.</p></div></div>
+  <div class="regra"><b class="n">8</b><div><strong>Mesmo cenário do começo ao fim.</strong><p class="porque">O T2 mudou de sala no meio da regravação. Se precisar regravar um bloco, volte ao mesmo lugar e à mesma luz.</p></div></div>
+  <div class="regra"><b class="n">9</b><div><strong>Dois takes bons por bloco.</strong><p class="porque">Um take bom e um de segurança, com 1 s de silêncio antes e depois da fala.</p></div></div>
+  <div class="regra"><b class="n">10</b><div><strong>Voz de quem o roteiro indica.</strong><p class="porque">Se trocar de apresentador no set, anote no controle de takes para a legenda e o roteiro acompanharem.</p></div></div>
+</div>
+
+<h2>Da gravação à entrega</h2>
+<p class="sub">O caminho de cada vídeo depois do set. Os scripts ficam em <code>_edicao/</code> e <code>_kit/</code>.</p>
+<div class="fluxo">
+  <div class="passo"><b>1 · Brutos</b>Copiar para <code>&lt;ID&gt;/brutos/</code> e registrar em <code>takes.json</code> qual take vale para cada bloco.</div>
+  <div class="passo"><b>2 · Corte da fala</b><code>silencios.py</code> corta pausas ≥ 0,55 s e contagens, sem picotar respiração.</div>
+  <div class="passo"><b>3 · Áudio</b><code>prep.py</code> e <code>mixar.py</code>: voz tratada, efeitos baixos, −14 LUFS e −1,5 dBTP.</div>
+  <div class="passo"><b>4 · Montagem</b>HyperFrames com o 3D de <code>_3d/render/&lt;ID&gt;</code> no tempo da fala, sem loop.</div>
+  <div class="passo"><b>5 · Revisão</b>Folha de contato e checklist do <a href="_kit/REGRAS-EDICAO.md">REGRAS-EDICAO</a>: legenda fora do rosto, nada cortado, ritmo de 2–3 s.</div>
+  <div class="passo"><b>6 · Entrega</b><code>finalizado/&lt;ID&gt;-&lt;tema&gt;.mp4</code> com a <code>.srt</code> ao lado; a versão anterior vai para <code>_anteriores/</code>.</div>
+</div>
+
+<h2>Agenda dos sets</h2>
+<p class="sub">Do <a href="GRAVACAO.md">plano de gravação</a>, a partir de 11/12. Em vermelho, regravação inteira; em laranja, regravação de áudio ou de trechos.</p>
+<div class="dias" id="dias"></div>
+
+<footer>
+  Fontes: <a href="README.md">README</a>, <a href="GRAVACAO.md">GRAVACAO.md</a>, <a href="PLANILHA-GRAVACAO.md">planilha de takes</a> e a análise das gravações de 05/12 (07/12/2026).
+  Vídeos prontos em <a href="finalizado/">finalizado/</a>.
+</footer>
+</div>
+
+<script>
+// Situação: ok = Story pronto · audio = regravar a fala · trechos = regravar trechos · gravado = brutos recebidos, ainda sem edição · regravar = refazer inteiro · nao = não gravado
+const V = [
+  ["T1","Fábrica de software","Tech","P0","D13 Camadas","Dia 3 · Set Tech A","audio","tech/T1-fabrica-de-software","T1-fabrica-de-software","Visual aprovado. Regravar a fala (dublagem ou planos de rosto grande)."],
+  ["T2","ERP sob medida","Tech","P0","D15 Grade suíça","Dia 5 · Set Tech B","ok","tech/T2-erp","T2-erp-sob-medida","v3 de 07/12 com 3D. A troca de sala entre blocos ficou disfarçada pela troca de layout."],
+  ["T3","CRM inteligente","Tech","P1","D08 Mostrador","Dia 4 · Set Tech A","nao","tech/T3-crm","",""],
+  ["T4","IA offline","Tech","P0","D07 Terminal","Dia 4 · Set Tech A","audio","tech/T4-ia-offline","T4-ia-offline","Visual mantido. Áudio com o mesmo problema do T1."],
+  ["T5","E-commerce e vendas","Tech","P2","D06 Pop","Dia 7 · Set Tech C","nao","tech/T5-ecommerce","",""],
+  ["T6","Compliance e auditoria","Tech","P2","D01 Cinema","Dia 4 · Set Tech A","nao","tech/T6-compliance","",""],
+  ["T7","Painéis e BI","Tech","P1","D03 Pôster","Dia 6 · Sala de reunião","nao","tech/T7-dashboards","",""],
+  ["T8","Segurança de software","Tech","P1","D02 Vidro","Dia 4 · Set Tech A","gravado","tech/T8-cyberseguranca","","Brutos de 09/12 recebidos em brutos/2026-12-09."],
+  ["C1","Contabilidade consultiva","Contabilidade","P0","D05 Editorial","Dia 2 · Set Contábil A","ok","contabilidade/C1-consultiva","C1-contabilidade-consultiva","v2 de 07/12. Gravado pela Camila (o roteiro previa Renato). Novos brutos de 09/12 em brutos/2026-12-09."],
+  ["C2","Abertura de CNPJ","Contabilidade","P1","D16 Névoa","Dia 6 · Set Contábil B","gravado","contabilidade/C2-abertura-de-cnpj","C2-abertura-de-cnpj","Novos brutos de 09/12; conferir se o vazamento de voz e o \"Cada\" arrastado foram corrigidos."],
+  ["C3","Gestão tributária","Contabilidade","P0","D13 Camadas","Dia 2 · Set Contábil C","ok","contabilidade/C3-gestao-tributaria","C3-gestao-tributaria","Gravado pela Camila (o roteiro previa Renato). Novos brutos de 09/12 em brutos/2026-12-09."],
+  ["C4","Fator R","Contabilidade","P1","D08 Mostrador","Dia 2 · Set Contábil A","gravado","contabilidade/C4-fator-r","","Com a Camila. Brutos de 09/12 recebidos; revisão contábil ainda pendente."],
+  ["C5","Folha e eSocial","Contabilidade","P1","D15 Grade suíça","Dia 6 · Set Contábil B","ok","contabilidade/C5-folha-esocial","C5-folha-esocial","v2 de 07/12 com 3D, sem o nome da falante na tela."],
+  ["C6","Troca de contador","Contabilidade","P0","D01 Cinema","Dia 3 · Set Contábil D","nao","contabilidade/C6-troca-de-contador","",""],
+  ["C7","BPO e controladoria","Contabilidade","P2","D10 Líquido","Dia 2 · Set Contábil C","nao","contabilidade/C7-bpo-controladoria","",""],
+  ["C8","Reforma tributária","Contabilidade","P2","D11 Galeria curva","Dia 7 · Set Contábil E","ok","contabilidade/C8-reforma-tributaria","C8-reforma-tributaria",""],
+  ["C9","Split payment: quanto entra na conta?","Contabilidade","P0","D02 Vidro","Dia 3 · Set Contábil F","nao","contabilidade/C9-split-payment","","Revisão do responsável contábil antes de filmar."],
+  ["C10","Minha proposta de 2026 vale em 2027?","Contabilidade","P0","D03 Pôster","Dia 3 · Set Contábil F","gravado","contabilidade/C10-proposta-na-virada","","Brutos de 09/12 recebidos; revisão contábil ainda pendente."],
+  ["C11","Vendi bem. Por que faltou caixa?","Contabilidade","P1","D12 Partículas","Dia 3 · Set Contábil F","nao","contabilidade/C11-vendi-e-faltou-caixa","",""],
+  ["C12","Posso dar dez por cento de desconto?","Contabilidade","P1","D06 Pop","Dia 3 · Set Contábil F","nao","contabilidade/C12-desconto-e-margem","",""],
+  ["TB1","Apresentação da tabellia","tabellia","P0","D12 Partículas","Dia 5 · Set tabellia","nao","tabellia/TB1-apresentacao-tabellia","",""],
+  ["TB2","CartorioForms","tabellia","P0","D15 Grade suíça","Dia 5 · Set tabellia","nao","tabellia/TB2-cartorioforms","",""],
+  ["TB3","Cerra.AI","tabellia","P1","D07 Terminal","Dia 5 · Set tabellia","nao","tabellia/TB3-cerra-ai","",""],
+  ["TB4","ChatCartório","tabellia","P1","D02 Vidro","Dia 5 · Set tabellia","nao","tabellia/TB4-chatcartorio","",""],
+  ["TB5","Digitalização de acervos","tabellia","P2","D05 Editorial","Dia 6 · Set tabellia","nao","tabellia/TB5-digitalizacao-de-acervos","",""],
+  ["TB6","Implantação e capacitação","tabellia","P2","D11 Galeria curva","Dia 7 · Sala de treinamento","nao","tabellia/TB6-implantacao-e-capacitacao","",""],
+  ["CC1","IA na Gestão","CerraClass","P0","D06 Pop","Dia 1 · Sala CerraClass","nao","cerraclass/CC1-ia-na-gestao","",""],
+  ["CC2","Excel com IA","CerraClass","P0","D04 Pixel","Dia 1 · Sala CerraClass","nao","cerraclass/CC2-excel-com-ia","",""],
+  ["CC3","Consultoria Contábil com IA","CerraClass","P1","D05 Editorial","Dia 1 · Sala CerraClass","nao","cerraclass/CC3-consultoria-contabil-com-ia","",""],
+  ["CC4","Consultoria Financeira com IA","CerraClass","P1","D08 Mostrador","Dia 1 · Sala CerraClass","regravar","cerraclass/CC4-consultoria-financeira-com-ia","","Excluído. Regravar inteiro, com a frase de diagnóstico, fluxo de caixa e cenários."],
+  ["CC5","Introdução à Análise de Dados","CerraClass","P1","D13 Camadas","Dia 1 · Sala CerraClass","nao","cerraclass/CC5-introducao-a-analise-de-dados","",""],
+  ["CC6","Processos BPMN com IA","CerraClass","P1","D15 Grade suíça","Dia 1 · Sala CerraClass","nao","cerraclass/CC6-bpmn-com-ia","",""],
+  ["CC7","Introdução à Automação com IA","CerraClass","P1","D07 Terminal","Dia 1 · Sala CerraClass","nao","cerraclass/CC7-introducao-a-automacao-com-ia","",""],
+  ["CC8","Ciência de Dados Aplicada","CerraClass","P2","D12 Partículas","Dia 1 · Sala CerraClass","nao","cerraclass/CC8-ciencia-de-dados-aplicada","",""],
+  ["CC9","IA na Farma","CerraClass","P2","D11 Galeria curva","Dia 6 · Prateleira cenográfica","nao","cerraclass/CC9-ia-na-farma","",""],
+  ["CC10","BI e Dashboards com IA","CerraClass","P2","D02 Vidro","Dia 2 · Sala CerraClass","nao","cerraclass/CC10-bi-e-dashboards-com-ia","",""],
+  ["CC11","Prototipação de Apps com IA","CerraClass","P2","D09 Portal de luz","Dia 2 · Sala CerraClass","nao","cerraclass/CC11-prototipacao-de-apps-com-ia","",""],
+  ["CA1","São 24 ou 48 horas?","Cerra.AI","—","Silício local","A definir · Mesa Cerra.AI","gravado","cerraai/CA1-prazo-no-manual","","Brutos de 09/12 recebidos; falta editar."],
+  ["CA2","Sexta foi sugestão. Qual dia ficou combinado?","Cerra.AI","—","Silício local","A definir · Mesa Cerra.AI","gravado","cerraai/CA2-reuniao-sexta-ou-segunda","","Brutos de 09/12 recebidos; falta editar."],
+  ["CA3","O suporte precisa mesmo desse nome?","Cerra.AI","—","Silício local","A definir · Mesa Cerra.AI","nao","cerraai/CA3-revisar-antes-de-encaminhar","","Roteiro disponível. Gravação a agendar."],
+  ["GA1","Análise quantitativa para mestrado e doutorado","Guia Acadêmico","P0","D13 Camadas","Dia 1 · Mesa de estudo do Guia Acadêmico","gravado","guiacademico/GA1-mestrado-doutorado-analise-quantitativa","","11 takes recebidos em 09/12; handoff em edicao/HANDOFF-GEMINI-NEON.md."],
+  ["GA2","Análise qualitativa para mestrado e doutorado","Guia Acadêmico","P0","D05 Editorial","Dia 1 · Mesa de leitura do Guia Acadêmico","nao","guiacademico/GA2-mestrado-doutorado-analise-qualitativa","",""],
+  ["GA3","Análise mista para mestrado e doutorado","Guia Acadêmico","P1","D10 Líquido","Dia 7 · Mesa do Guia Acadêmico","nao","guiacademico/GA3-mestrado-doutorado-analise-mista","",""],
+  ["GA4","Análise quantitativa para TCC","Guia Acadêmico","P0","D15 Grade suíça","Dia 1 · Mesa clara do Guia Acadêmico","nao","guiacademico/GA4-tcc-analise-quantitativa","",""],
+  ["GA5","Análise qualitativa para TCC","Guia Acadêmico","P1","D03 Pôster","Dia 7 · Parede do Guia Acadêmico","nao","guiacademico/GA5-tcc-analise-qualitativa","",""],
+  ["GA6","Análise mista para TCC","Guia Acadêmico","P1","D08 Mostrador","Dia 7 · Mesa do Guia Acadêmico","nao","guiacademico/GA6-tcc-analise-mista","",""],
+];
+const SIT = {
+  ok: ["Pronto", "s-ok", "#006430"], audio: ["Regravar áudio", "s-audio", "#d97706"], trechos: ["Regravar trechos", "s-trechos", "#f0a43a"],
+  gravado: ["Gravado · a editar", "s-gravado", "#00458b"],
+  regravar: ["Regravar inteiro", "s-regravar", "#c8321e"], nao: ["Não gravado", "s-nao", "#c9d1df"],
+};
+
+// Brutos recebidos em 09/12/2026.
+const BRUTOS_09_12 = new Set(["T8", "C1", "C2", "C3", "C4", "C10", "CA1", "CA2", "GA1"]);
+
+// Takes já gravados no Teleprompter Universal (longo = Reel; curto = 25 s).
+const LONGOS_FEITOS = new Set(["T4", "GA1"]);
+const CURTOS_FEITOS = new Set();
+const totalTakes = V.length * 2;
+
+// números
+const loteReels = [
+  [
+    "C11",
+    "contabilidade/C11-vendi-e-faltou-caixa",
+    "C11-reel-2026-12-08T00-10-00-210Z-3601b5b4.webm",
+    "C11-reel-2026-12-08T00-10-00-210Z-3601b5b4.json",
+    "2:09",
+    "Animar o calendário da prévia: posicionar R$ 600 na sexta, apresentar o boleto de R$ 900 e revelar o repasse de R$ 1.200 na terça. Segurar o quadro na diferença de R$ 300."
+  ],
+  [
+    "C12",
+    "contabilidade/C12-desconto-e-margem",
+    "C12-reel-2026-12-08T00-14-05-202Z-3ff7111c.webm",
+    "C12-reel-2026-12-08T00-14-05-202Z-3ff7111c.json",
+    "2:02",
+    "Reaproveitar as fichas e a etiqueta da prévia. Mostrar o preço mudando de R$ 100 para R$ 90 e manter R$ 80 de gastos no exemplo. Destacar a contribuição passando de R$ 20 para R$ 10."
+  ],
+  [
+    "T4",
+    "tech/T4-ia-offline",
+    "T4-reel-2026-12-08T00-17-45-474Z-dc30a35c.webm",
+    "T4-reel-2026-12-08T00-17-45-474Z-dc30a35c.json",
+    "2:00",
+    "Usar a composição de terminal da edição existente como referência. Capturar a consulta local ao contrato com a rede desligada. Mostrar pergunta, resposta, cláusula e condição do prazo na mesma sequência."
+  ],
+  [
+    "CC2",
+    "cerraclass/CC2-excel-com-ia",
+    "CC2-reel-2026-12-08T00-21-03-188Z-4ba4c814.webm",
+    "CC2-reel-2026-12-08T00-21-03-188Z-4ba4c814.json",
+    "2:04",
+    "Preparar uma planilha de exemplo com vendas por cidade. Registrar a referência perdida, corrigir a origem dos valores, calcular Cuiabá e conferir a soma pelo filtro e pela tabela dinâmica. Fechar com o curso da CerraClass."
+  ],
+  [
+    "CA1",
+    "cerraai/CA1-prazo-no-manual",
+    "CA1-reel-2026-12-08T00-24-48-055Z-fd8f3122.webm",
+    "CA1-reel-2026-12-08T00-24-48-055Z-fd8f3122.json",
+    "2:11",
+    "Preparar o manual de exemplo em PDF de imagem e capturar a consulta na Cerra.AI. Ampliar a página indicada e destacar 24 h para confirmar e 48 h para concluir a conferência. Usar a prancha como referência de arte."
+  ]
+];
+const vozesReels = new Set(loteReels.map(([id]) => id));
+document.getElementById("vozes-reels").textContent = vozesReels.size;
+document.getElementById("fila-reels").innerHTML = loteReels.map(([id, pasta, audio, marcas, tempo, acao], i) =>
+  `<tr><td>${i+1}</td><td><a href="${pasta}/ROTEIRO.md">${id} · ${V.find(v => v[0] === id)[1]}</a></td><td><a href="${pasta}/brutos/${audio}">Ouvir · ${tempo}</a><br><a href="${pasta}/brutos/${marcas}">Marcas de corte</a></td><td>${acao}</td></tr>`).join("");
+document.getElementById("total-reels").textContent = V.length;
+document.getElementById("total-curtos").textContent = V.length;
+document.getElementById("takes-info").textContent =
+  `Takes no teleprompter: ${LONGOS_FEITOS.size} longo(s) e ${CURTOS_FEITOS.size} curto(s) gravados de ${totalTakes}. T4 e GA1 têm o corte longo marcado; ${BRUTOS_09_12.size} conjuntos de brutos chegaram em 09/12.`;
+const conta = (s) => V.filter((v) => v[6] === s).length;
+const p0falta = V.filter((v) => v[3] === "P0" && v[6] !== "ok").length;
+const p0total = V.filter((v) => v[3] === "P0").length;
+const gravados = V.length - conta("nao");
+const pct = (n, d = V.length) => `${Math.round((n / d) * 100)}%`;
+const pctGravados = Math.round((gravados / V.length) * 100);
+document.getElementById("gravados-card").innerHTML = `
+  <div>
+    <div class="rot">Vídeos gravados</div>
+    <div class="nr"><b>${gravados}</b><span>de ${V.length} vídeos</span></div>
+  </div>
+  <div class="pct"><b>${pctGravados}%</b><span>do plano já gravado</span></div>
+  <div class="barra" title="Vídeos gravados: ${gravados} de ${V.length} (${pctGravados}%)"><i style="width:${pctGravados}%;background:#00458b"></i></div>
+  <p class="detalhe">${conta("ok")} prontos · ${conta("gravado")} gravados a editar · ${conta("audio") + conta("trechos")} com áudio/trechos a refazer · ${conta("regravar")} a regravar inteiro · ${BRUTOS_09_12.size} conjuntos de brutos recebidos em 09/12.</p>`;
+document.getElementById("numeros").innerHTML = [
+  [V.length, `vídeos · ${pct(V.length)}`, ""],
+  [conta("ok"), `Stories prontos · ${pct(conta("ok"))}`, "ok"],
+  [conta("audio") + conta("trechos"), `a regravar em parte · ${pct(conta("audio") + conta("trechos"))}`, "alerta"],
+  [conta("gravado"), `gravados, a editar · ${pct(conta("gravado"))}`, ""],
+  [conta("regravar"), `a regravar inteiro · ${pct(conta("regravar"))}`, "ruim"],
+  [conta("nao"), `ainda não gravados · ${pct(conta("nao"))}`, ""],
+  [`${p0falta}`, `P0 sem Story pronto · ${pct(p0falta, p0total)} dos P0`, "ruim"],
+].map(([n, t, c]) => `<div class="num ${c}"><b>${n}</b><span>${t}</span></div>`).join("");
+document.getElementById("barra").innerHTML = ["ok", "audio", "trechos", "gravado", "regravar", "nao"]
+  .map((s) => `<i style="width:${(conta(s) / V.length) * 100}%;background:${SIT[s][2]}" title="${SIT[s][0]}: ${conta(s)}"></i>`).join("");
+
+// tabela com filtros
+const FRENTES = ["Tech", "Contabilidade", "tabellia", "CerraClass", "Cerra.AI", "Guia Acadêmico"];
+const comPrevia = new Set(["C9", "C10", "C11", "C12"]);
+let fFrente = "", fSit = "";
+const filtros = document.getElementById("filtros");
+const botao = (rot, tipo, val) => `<button data-t="${tipo}" data-v="${val}">${rot}</button>`;
+filtros.innerHTML = botao("Todas as frentes", "f", "") + FRENTES.map((f) => botao(f, "f", f)).join("") +
+  '<span class="sep"></span>' + botao("Todas as situações", "s", "") +
+  Object.entries(SIT).map(([k, [r]]) => botao(r, "s", k)).join("");
+filtros.addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.t === "f") fFrente = b.dataset.v; else fSit = b.dataset.v;
+  desenhar();
+});
+function desenhar() {
+  filtros.querySelectorAll("button").forEach((b) =>
+    b.classList.toggle("on", (b.dataset.t === "f" ? fFrente : fSit) === b.dataset.v));
+  document.getElementById("linhas").innerHTML = V
+    .filter((v) => (!fFrente || v[2] === fFrente) && (!fSit || v[6] === fSit))
+    .map(([id, nome, , pr, ling, set, sit, pasta, fin, obs]) => {
+      const [rot, cls] = SIT[sit];
+      const longoFeito = LONGOS_FEITOS.has(id);
+      const curtoFeito = CURTOS_FEITOS.has(id);
+      const brutoNovo = BRUTOS_09_12.has(id);
+      const nomeHtml = fin ? `<a href="finalizado/${fin}.mp4">${nome}</a>` :
+        pasta.startsWith("cerraai/") ? `<a href="${pasta}/ROTEIRO.md">${nome}</a>` : nome;
+      const previa = (corte, tempo) => comPrevia.has(id)
+        ? `<br><a href="${pasta}/edicao/previas/${corte}.mp4" aria-label="Prévia do ${corte} de ${id}">Prévia · ${tempo}</a>` : "";
+      return `<tr><td class="id"><a href="${pasta}/DIRECAO.md">${id}</a></td><td>${nomeHtml}</td>
+        <td class="p ${pr.toLowerCase()}">${pr}</td><td>${ling}</td><td>${set}</td>
+        <td><span class="selo ${cls}">${rot}</span>${previa("story", "40 s")}</td>
+        <td>${curtoFeito ? '<span class="selo s-ok">✓ Curto gravado</span>' : `<a class="selo s-curto" href="../../gravar-teleprompter.html#curto-${id}" title="Abrir o corte curto de 25 s de ${id} no Teleprompter Universal">25 s pronto</a>`}</td>
+        <td>${longoFeito ? '<span class="selo s-ok">✓ Longo gravado</span>' : (brutoNovo ? '<span class="selo s-gravado">Brutos 09/12</span>' : (vozesReels.has(id) ? '<a href="#producao-lote" class="selo s-audio">Locução salva</a>' : '<span class="selo s-nao">Não gravado</span>'))}${previa("reel", "2 min")}</td>
+        <td class="obs">${obs}</td></tr>`;
+    }).join("");
+}
+desenhar();
+
+// agenda
+const dias = {};
+V.forEach((v) => { const [d, set] = v[5].split(" · "); (dias[d] ||= {})[set] ||= []; dias[d][set].push(v); });
+document.getElementById("dias").innerHTML = Object.keys(dias).sort((a, b) => +a.split(" ")[1] - +b.split(" ")[1]).map((d) =>
+  `<div class="dia"><h4>${d}</h4>${Object.entries(dias[d]).map(([set, vs]) =>
+    `<div class="set">${set}</div>${vs.map((v) =>
+      `<span class="v ${v[6] === "regravar" ? "re" : (v[6] === "audio" || v[6] === "trechos") ? "au" : ""}" title="${v[1]}">${v[0]}</span>`).join("")}`).join("")}</div>`
+).join("");
+</script>
+</body>
+</html>
