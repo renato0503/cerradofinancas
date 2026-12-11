@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:02,710
+Você apaga uma coluna da planilha e
+
+2
+00:00:02,710 --> 00:00:04,340
+o total das vendas some.
+
+3
+00:00:04,340 --> 00:00:06,415
+No lugar do número, aparece um erro
+
+4
+00:00:06,415 --> 00:00:07,230
+de referência.
+
+5
+00:00:07,230 --> 00:00:11,005
+E agora, como descobrir o que aconteceu?
+
+6
+00:00:11,005 --> 00:00:14,190
+Pra começar, clique na célula do total
+
+7
+00:00:14,190 --> 00:00:17,190
+e veja onde a fórmula buscava os
+
+8
+00:00:17,190 --> 00:00:17,600
+valores.
+
+9
+00:00:17,600 --> 00:00:20,340
+Nesse exemplo, a coluna que sumiu era
+
+10
+00:00:20,340 --> 00:00:23,015
+justamente a que a fórmula usava pra
+
+11
+00:00:23,015 --> 00:00:24,010
+somar as vendas.
+
+12
+00:00:24,010 --> 00:00:26,260
+Por isso, antes de pedir ajuda à
+
+13
+00:00:26,260 --> 00:00:28,990
+IA, vamos conferir onde os valores estão
+
+14
+00:00:28,990 --> 00:00:29,700
+agora.
+
+15
+00:00:29,700 --> 00:00:32,740
+Com a base em mãos, diga quais
+
+16
+00:00:32,740 --> 00:00:35,145
+colunas guardam a cidade e o valor
+
+17
+00:00:35,145 --> 00:00:35,795
+da venda.
+
+18
+00:00:35,795 --> 00:00:38,375
+Aí faça o pedido: como somar as
+
+19
+00:00:38,375 --> 00:00:40,220
+vendas de Cuiabá nessa planilha?
+
+20
+00:00:40,220 --> 00:00:42,995
+Depois de aplicar a fórmula, filtre as
+
+21
+00:00:42,995 --> 00:00:45,535
+linhas de Cuiabá e confira a soma.
+
+22
+00:00:45,535 --> 00:00:48,455
+Em seguida, compare o resultado com o
+
+23
+00:00:48,455 --> 00:00:49,580
+da tabela dinâmica.
+
+24
+00:00:49,580 --> 00:00:52,365
+Assim você consegue explicar de onde veio
+
+25
+00:00:52,365 --> 00:00:55,045
+o número quando alguém perguntar na reunião.
+
+26
+00:00:55,045 --> 00:00:57,620
+É esse o exercício do curso Excel
+
+27
+00:00:57,620 --> 00:00:59,320
+com IA da CerraClass.
+
+28
+00:00:59,320 --> 00:01:01,560
+A partir de uma planilha de vendas,
+
+29
+00:01:01,560 --> 00:01:04,375
+você organiza os dados, pratica buscas
+
+30
+00:01:04,375 --> 00:01:06,585
+e monta um painel com gráficos.
+
+31
+00:01:06,585 --> 00:01:09,470
+Pra acompanhar, basta saber abrir, salvar
+
+32
+00:01:09,470 --> 00:01:11,055
+e digitar numa planilha.
+
+33
+00:01:11,055 --> 00:01:12,850
+Ao fim da aula, você leva o
+
+34
+00:01:12,850 --> 00:01:15,500
+painel, os exercícios e um guia de
+
+35
+00:01:15,500 --> 00:01:16,515
+fórmulas.
+
+36
+00:01:16,515 --> 00:01:20,190
+Na prática, cada pessoa trabalha no próprio
+
+37
+00:01:20,190 --> 00:01:20,690
+notebook.
+
+38
+00:01:20,690 --> 00:01:23,580
+Por isso, a turma reúne até dez
+
+39
+00:01:23,580 --> 00:01:26,015
+alunos, em um sábado de aula em
+
+40
+00:01:26,015 --> 00:01:26,745
+Cuiabá.
+
+41
+00:01:26,745 --> 00:01:29,445
+Então, se você quer fazer essa conferência
+
+42
+00:01:29,445 --> 00:01:32,620
+na sua próxima planilha, consulte a próxima
+
+43
+00:01:32,620 --> 00:01:34,987
+turma de Excel com IA na CerraClass
+
+44
+00:01:34,987 --> 00:01:36,650
+e traga seu notebook.

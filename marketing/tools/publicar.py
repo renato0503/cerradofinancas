@@ -29,6 +29,12 @@ TIPOS = {
 # Frente e série de cada campanha, pelo nome da pasta (sem a data): a primeira regra que casar vale.
 # A página agrupa e filtra por elas; ao criar um prefixo novo, acrescente aqui.
 REGRAS = [
+    ("comercial-contabil-", "contabilidade", "Comerciais em vídeo"),
+    ("comercial-tech-", "tech", "Comerciais em vídeo"),
+    ("comercial-tabellia-", "tech", "Comerciais em vídeo"),
+    ("comercial-cerraai-", "cerraai", "Comerciais em vídeo"),
+    ("comercial-cerraclass-", "cerraclass", "Comerciais em vídeo"),
+    ("comercial-guiacademico-", "guiacademico", "Comerciais em vídeo"),
     ("chamada-tech", "tech", "Chamada 15s"),
     ("chamada-contabilidade", "contabilidade", "Chamada 15s"),
     ("chamada-credito", "credito", "Chamada 15s"),

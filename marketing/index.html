@@ -259,7 +259,7 @@
     <section class="vista" id="v-como-usar" hidden>
       <h2 class="h-sec">Passo a passo para postar</h2>
       <div class="passos">
-        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong> está o que sai em cada dia, numa coluna por Instagram (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico). Cada conta posta de 1 a 2 vezes por dia. Quando acaba o conteúdo novo, a agenda repete os posts da conta desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
+        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong> está o que sai em cada dia, numa coluna por conta: os quatro Instagrams (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico) e os dois TikToks (Cerrado Tech e Guia Acadêmico). Desde 14/12, cada Instagram posta 2 vezes na segunda, quarta e sexta, e cada TikTok posta 1 vídeo na terça, quinta e sábado; domingo só tem data comemorativa. Os comerciais em vídeo saem como Reel e story no Instagram da marca e, em outro dia, no TikTok. Quando acaba o conteúdo novo, a agenda repete os posts da conta desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
         <div class="passo"><b>2</b><h3>Abra a campanha</h3><p>Clique na campanha. Leia as <strong>orientações</strong> no topo: dia, rede, ordem dos slides e o link do story.</p></div>
         <div class="passo"><b>3</b><h3>Baixe as peças</h3><p><strong>Baixar pacote (.zip)</strong> traz todas as imagens e legendas. Os vídeos (.mp4) baixam um a um, no botão de cada vídeo.</p></div>
         <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Clique em <strong>Copiar</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
@@ -366,6 +366,12 @@
       box.innerHTML = '';
       if (!agenda) { box.append(el('p', { class: 'vazio', text: 'A agenda ainda não foi montada.' })); return; }
       const contas = agenda.contas;
+      const ritmo = agenda.ritmo || {};
+      // a partir de ritmo.desde cada conta só posta nos seus dias da semana (0 = segunda); nos outros, folga.
+      // Os TikToks começam em ritmo.desde: antes disso a coluna fica vazia.
+      const folga = (ct, d, iso) => !!ritmo.desde && (iso >= ritmo.desde
+        ? !((ritmo.dias || {})[ct.id] || []).includes((d.getDay() + 6) % 7)
+        : ct.id.startsWith('tiktok'));
       box.style.setProperty('--contas', contas.length);
       const casaPost = p => !termo || normal(`${p.titulo} ${p.peca} ${p.pasta} ${(FRENTES[p.frente] || {}).nome || ''}`).includes(termo);
       const posts = agenda.posts.filter(casaPost);
@@ -381,14 +387,15 @@
         legenda.append(el('div', { class: 'conta', style: `--cor: ${ct.cor}` },
           el('b', { text: ct.arroba }),
           el('span', { text: ct.frentes.map(f => (FRENTES[f] || {}).nome).filter(Boolean).join(', ') }),
-          el('small', { class: acaba ? 'alerta' : '', text: `${n} posts · ${agenda.por_dia[ct.id]} por dia · ${acaba ? 'conteúdo novo até ' + dataBR(novos) + ', depois repete' : 'conteúdo novo até ' + dataBR(agenda.fim)}` })));
+          el('small', { class: acaba ? 'alerta' : '', text: `${n} posts · ${ritmo.texto?.[ct.id] || agenda.por_dia[ct.id] + ' por dia'} · ${acaba ? 'conteúdo novo até ' + dataBR(novos) + (ct.id.startsWith('tiktok') ? '' : ', depois repete') : 'conteúdo novo até ' + dataBR(agenda.fim)}` })));
       });
       (agenda.futuras || []).forEach(f => legenda.append(el('div', { class: 'conta futura' },
         el('b', { text: f.nome }), el('span', { text: 'Em breve' }), el('small', { text: f.obs }))));
       box.append(legenda);
 
       document.getElementById('intro-agenda').innerHTML =
-        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. Cada conta posta <b>de 1 a 2 vezes por dia</b>; cada coluna é um Instagram. ` +
+        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. Desde 14/12, cada Instagram posta <b>2 vezes na segunda, quarta e sexta</b>, e o TikTok, <b>1 vídeo na terça, quinta e sábado</b>. Domingo só tem data comemorativa. ` +
+        `Os comerciais em vídeo saem como Reel e story no Instagram da marca e, em outro dia, no TikTok. ` +
         `Quando o conteúdo novo de uma conta acaba, os posts dela se repetem desde o mais antigo (marcados como <b>repetição</b>). Clique num post para abrir a campanha.`;
 
       const cab = el('div', { class: 'cal-cab' }, el('span'));
@@ -402,6 +409,7 @@
         const iso = isoDe(d);
         const doDia = posts.filter(p => p.data === iso);
         if (termo && !doDia.length) continue;
+        if (!doDia.length && contas.every(ct => folga(ct, d, iso))) continue;  // domingo sem data comemorativa
         const k = inicioSemana(d).getTime();
         if (k !== semana) {
           semana = k;
@@ -415,6 +423,7 @@
           const ps = doDia.filter(p => p.conta === ct.id);
           const cel = el('div', { class: 'celula', style: `--cor: ${ct.cor}` }, el('span', { class: 'rot-conta', text: ct.arroba }));
           if (ps.length) ps.forEach(p => cel.append(botaoPost(p)));
+          else if (folga(ct, d, iso)) cel.append(el('span', { class: 'sem', text: 'Sem post' }));
           else cel.append(el('span', { class: termo ? 'sem' : 'falta', text: termo ? '—' : 'Falta conteúdo' }));
           linha.append(cel);
         });
