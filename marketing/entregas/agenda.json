@@ -1,13 +1,14 @@
 {
   "inicio": "2026-10-31",
-  "fim": "2027-02-22",
+  "fim": "2027-03-12",
   "por_dia": {
     "cerradofinancas": 1,
     "cerraai": 1,
     "cerraclass": 1,
     "guiacademico": 1,
     "tiktok-cerradotech": 1,
-    "tiktok-guiacademico": 1
+    "tiktok-guiacademico": 1,
+    "facebook-guiacademico": 1
   },
   "ritmo": {
     "desde": "2026-12-14",
@@ -33,14 +34,23 @@
         4
       ],
       "tiktok-cerradotech": [
-        1,
-        3,
-        5
+        0,
+        2,
+        4
       ],
       "tiktok-guiacademico": [
+        0,
+        2,
+        4
+      ],
+      "facebook-guiacademico": [
+        0,
         1,
+        2,
         3,
-        5
+        4,
+        5,
+        6
       ]
     },
     "texto": {
@@ -48,10 +58,28 @@
       "cerraai": "2 posts seg, qua e sex",
       "cerraclass": "2 posts seg, qua e sex",
       "guiacademico": "2 posts seg, qua e sex",
-      "tiktok-cerradotech": "1 vídeo ter, qui e sáb",
-      "tiktok-guiacademico": "1 vídeo ter, qui e sáb"
+      "tiktok-cerradotech": "o vídeo do Reel, no mesmo dia",
+      "tiktok-guiacademico": "o vídeo do Reel, no mesmo dia",
+      "facebook-guiacademico": "1 post por dia"
     }
   },
+  "redes": [
+    {
+      "id": "instagram",
+      "nome": "Instagram",
+      "texto": "2 posts por conta na segunda, quarta e sexta"
+    },
+    {
+      "id": "tiktok",
+      "nome": "TikTok",
+      "texto": "O vídeo do Reel, no mesmo dia"
+    },
+    {
+      "id": "facebook",
+      "nome": "Facebook",
+      "texto": "Guia Acadêmico, 1 post por dia"
+    }
+  ],
   "contas": [
     {
       "id": "cerradofinancas",
@@ -65,7 +93,8 @@
         "credito",
         "consultorias",
         "cerrafood"
-      ]
+      ],
+      "rede": "instagram"
     },
     {
       "id": "cerraai",
@@ -74,7 +103,8 @@
       "cor": "#e2873b",
       "frentes": [
         "cerraai"
-      ]
+      ],
+      "rede": "instagram"
     },
     {
       "id": "cerraclass",
@@ -83,7 +113,8 @@
       "cor": "#ffc83d",
       "frentes": [
         "cerraclass"
-      ]
+      ],
+      "rede": "instagram"
     },
     {
       "id": "guiacademico",
@@ -92,38 +123,52 @@
       "cor": "#1e2a44",
       "frentes": [
         "guiacademico"
-      ]
+      ],
+      "rede": "instagram"
     },
     {
       "id": "tiktok-cerradotech",
       "nome": "TikTok Cerrado Tech",
-      "arroba": "TikTok Cerrado Tech",
+      "arroba": "Cerrado Tech",
       "cor": "#111111",
       "frentes": [
         "tech",
         "contabilidade",
         "cerraai",
         "cerraclass"
-      ]
+      ],
+      "rede": "tiktok"
     },
     {
       "id": "tiktok-guiacademico",
       "nome": "TikTok Guia Acadêmico",
-      "arroba": "TikTok Guia Acadêmico",
+      "arroba": "Guia Acadêmico",
       "cor": "#4b5563",
       "frentes": [
         "guiacademico"
-      ]
+      ],
+      "rede": "tiktok"
+    },
+    {
+      "id": "facebook-guiacademico",
+      "nome": "Facebook Guia Acadêmico",
+      "arroba": "Guia Acadêmico",
+      "cor": "#1877f2",
+      "frentes": [
+        "guiacademico"
+      ],
+      "rede": "facebook"
     }
   ],
   "futuras": [],
   "novos_ate": {
-    "cerradofinancas": "2027-02-22",
-    "cerraai": "2026-12-16",
-    "cerraclass": "2026-12-18",
-    "guiacademico": "2026-12-14",
-    "tiktok-cerradotech": "2027-01-28",
-    "tiktok-guiacademico": "2026-12-15"
+    "cerradofinancas": "2027-03-12",
+    "cerraai": "2026-12-23",
+    "cerraclass": "2026-12-21",
+    "guiacademico": "2026-12-16",
+    "facebook-guiacademico": "2027-01-17",
+    "tiktok-cerradotech": "2027-01-18",
+    "tiktok-guiacademico": "2026-12-14"
   },
   "posts": [
     {
@@ -1850,6 +1895,15 @@
       "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
       "frente": "guiacademico",
       "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Comercial: vídeo",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-14",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-14",
@@ -1870,7 +1924,25 @@
       "titulo": "A proposta de dezembro vale em janeiro?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-15",
+      "data": "2026-12-14",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "frente": "cerraai",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-14",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Consultoria Financeira com IA: o caixa da próxima semana",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-14",
       "conta": "tiktok-cerradotech"
     },
     {
@@ -1879,8 +1951,17 @@
       "titulo": "Mestrado e doutorado: análise quantitativa",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-15",
+      "data": "2026-12-14",
       "conta": "tiktok-guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2026-12-15",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
@@ -1938,6 +2019,15 @@
       "conta": "cerradofinancas"
     },
     {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel (fixar no perfil)",
+      "arquivo": null,
+      "data": "2026-12-16",
+      "conta": "facebook-guiacademico"
+    },
+    {
       "pasta": "2026-11-guiacademico-banca",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Preparação para a banca",
@@ -1948,23 +2038,49 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
       "data": "2026-12-16",
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
-      "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce",
+      "frente": "tech",
+      "titulo": "E-commerce: o mesmo estoque na loja e no site",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-17",
+      "data": "2026-12-16",
       "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "frente": "cerraai",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-16",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Excel com IA: o total sumiu da planilha",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-16",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-17",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
@@ -1976,14 +2092,22 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
-      "repeticao": true,
       "data": "2026-12-18",
       "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Consultoria Financeira com IA: o caixa da próxima semana",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2026-12-18",
+      "conta": "cerraclass"
     },
     {
       "pasta": "2026-11-filme-videocomia",
@@ -1991,16 +2115,6 @@
       "titulo": "Estes vídeos não têm estúdio",
       "peca": "Reel do curso",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-18",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-consultoria-contabil-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Consultoria Contábil com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
       "data": "2026-12-18",
       "conta": "cerraclass"
     },
@@ -2014,13 +2128,32 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-credito-fgts",
-      "frente": "credito",
-      "titulo": "Crédito · Antecipação do FGTS",
-      "peca": "Carrossel + story",
+      "pasta": "2026-12-comercial-contabil-c10-proposta-na-virada",
+      "frente": "contabilidade",
+      "titulo": "A proposta de dezembro vale em janeiro?",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
       "data": "2026-12-18",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-18",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-18",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-etica",
@@ -2033,38 +2166,45 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-18",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce",
-      "frente": "tech",
-      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "pasta": "2026-12-comercial-contabil-c1-consultiva",
+      "frente": "contabilidade",
+      "titulo": "Vendeu bem e o caixa apertou?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-19",
+      "data": "2026-12-18",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-rag",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-21",
-      "conta": "cerraai"
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2026-12-18",
+      "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-19",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-20",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2072,19 +2212,27 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-analise-de-dados",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "frente": "cerraai",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2026-12-21",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Análise de Dados",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Excel com IA: o total sumiu da planilha",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
-      "repeticao": true,
       "data": "2026-12-21",
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Consultoria Financeira com IA",
+      "titulo": "Curso Consultoria Contábil com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2101,13 +2249,32 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-chamada-cerrafood",
-      "frente": "cerrafood",
-      "titulo": "Quanto custa cada prato?",
+      "pasta": "2026-11-credito-fgts",
+      "frente": "credito",
+      "titulo": "Crédito · Antecipação do FGTS",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-21",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-21",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-21",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-revisao-sistematica",
@@ -2120,28 +2287,27 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-21",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Consultoria Financeira com IA: o caixa da próxima semana",
+      "pasta": "2026-12-comercial-contabil-c4-fator-r",
+      "frente": "contabilidade",
+      "titulo": "A folha mudou. E o Fator R?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-22",
+      "data": "2026-12-21",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-ocr",
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2026-12-22",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-rag",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
+      "titulo": "Cerra.AI · Glossário · RAG",
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
@@ -2149,19 +2315,18 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
-      "repeticao": true,
       "data": "2026-12-23",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-bpmn-com-ia",
+      "pasta": "2026-10-curso-analise-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "titulo": "Curso Introdução à Análise de Dados",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2169,9 +2334,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-analise-de-dados",
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Análise de Dados",
+      "titulo": "Curso Consultoria Financeira com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2188,13 +2353,32 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-contabil-fiscal",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · Seu imposto, apurado com precisão.",
-      "peca": "Carrossel + story",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce",
+      "frente": "tech",
+      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
       "data": "2026-12-23",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Vídeo: apresentação animada",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2026-12-23",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-23",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-tamanho-da-amostra",
@@ -2207,38 +2391,27 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-23",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c1-consultiva",
-      "frente": "contabilidade",
-      "titulo": "Vendeu bem e o caixa apertou?",
+      "pasta": "2026-12-comercial-tech-t3-crm",
+      "frente": "tech",
+      "titulo": "CRM: nenhuma proposta esfriando",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-24",
+      "data": "2026-12-23",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-25",
-      "conta": "cerraai"
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-24",
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2246,9 +2419,19 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-automacao-com-ia",
+      "pasta": "2026-11-cerraai-glossario-ocr",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-25",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-bpmn-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Automação com IA",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2256,9 +2439,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-bpmn-com-ia",
+      "pasta": "2026-10-curso-analise-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "titulo": "Curso Introdução à Análise de Dados",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2275,11 +2458,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-cerrafood-caixa",
+      "pasta": "2026-11-chamada-cerrafood",
       "frente": "cerrafood",
-      "titulo": "CerraFood · Frente de caixa",
-      "peca": "Reel: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Quanto custa cada prato?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
       "data": "2026-12-25",
       "conta": "cerradofinancas"
     },
@@ -2294,6 +2477,25 @@
       "fixa": true
     },
     {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2026-12-25",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-25",
+      "conta": "guiacademico"
+    },
+    {
       "pasta": "2026-11-guiacademico-questionario",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Questionário e escalas",
@@ -2304,38 +2506,36 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-25",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
-      "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "frente": "contabilidade",
+      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-26",
+      "data": "2026-12-25",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-28",
-      "conta": "cerraai"
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-26",
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2026-12-27",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2343,9 +2543,19 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-ciencia-de-dados",
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-28",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-automacao-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
+      "titulo": "Curso Introdução à Automação com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2353,9 +2563,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-automacao-com-ia",
+      "pasta": "2026-10-curso-bpmn-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Automação com IA",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2372,13 +2582,32 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-tech-ia-offline",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · IA Offline & RAG",
-      "peca": "Carrossel + story",
+      "pasta": "2026-12-comercial-contabil-c1-consultiva",
+      "frente": "contabilidade",
+      "titulo": "Vendeu bem e o caixa apertou?",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
       "data": "2026-12-28",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-28",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-28",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-cronograma",
@@ -2391,28 +2620,37 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-28",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-tech-t3-crm",
-      "frente": "tech",
-      "titulo": "CRM: nenhuma proposta esfriando",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
+      "frente": "contabilidade",
+      "titulo": "Split Payment: quanto chega ao caixa?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-29",
+      "data": "2026-12-28",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2026-12-29",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2026-12-30",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
@@ -2420,19 +2658,9 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-30",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-farma",
+      "pasta": "2026-10-curso-ciencia-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Farma",
+      "titulo": "Curso Ciência de Dados Aplicada",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2440,9 +2668,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-ciencia-de-dados",
+      "pasta": "2026-10-curso-automacao-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
+      "titulo": "Curso Introdução à Automação com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2459,13 +2687,32 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-cerrafood-equipe",
-      "frente": "cerrafood",
-      "titulo": "CerraFood · Equipe e acessos",
+      "pasta": "2026-11-contabil-fiscal",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · Seu imposto, apurado com precisão.",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-30",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2026-12-30",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2026-12-30",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-comite-de-etica",
@@ -2478,48 +2725,47 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2026-12-30",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c4-fator-r",
-      "frente": "contabilidade",
-      "titulo": "A folha mudou. E o Fator R?",
+      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "frente": "tech",
+      "titulo": "O sistema está no ar. E a revisão de segurança?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2026-12-31",
+      "data": "2026-12-30",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
-      "peca": "Reel: carrossel animado (repetição)",
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-01",
-      "conta": "cerraai"
+      "data": "2026-12-31",
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-apresentacao-cerraai",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
       "data": "2027-01-01",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-bi-dashboards-ia",
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-01",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-farma",
       "frente": "cerraclass",
-      "titulo": "Curso BI e Dashboards com IA",
+      "titulo": "Curso IA na Farma",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -2527,9 +2773,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-ia-na-farma",
+      "pasta": "2026-10-curso-ciencia-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Farma",
+      "titulo": "Curso Ciência de Dados Aplicada",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -2546,10 +2792,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-contabil-sabia-dirf",
+      "pasta": "2026-12-comercial-contabil-c4-fator-r",
       "frente": "contabilidade",
-      "titulo": "Você sabia? Nota nº 04 · A DIRF acabou. Você sabia?",
-      "peca": "Carrossel + story",
+      "titulo": "A folha mudou. E o Fator R?",
+      "peca": "Post: carrossel do comercial",
       "arquivo": null,
       "data": "2027-01-01",
       "conta": "cerradofinancas"
@@ -2565,6 +2811,25 @@
       "fixa": true
     },
     {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-01",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-01",
+      "conta": "guiacademico"
+    },
+    {
       "pasta": "2026-11-guiacademico-como-funciona",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Como funciona a mentoria",
@@ -2572,538 +2837,6 @@
       "arquivo": null,
       "repeticao": true,
       "data": "2027-01-01",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-01",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
-      "frente": "tech",
-      "titulo": "Tabellia: software e consultoria para cartórios",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-02",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-prototipacao-apps-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Prototipação de Apps com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-bi-dashboards-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso BI e Dashboards com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-04",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-cerrafood-delivery",
-      "frente": "cerrafood",
-      "titulo": "CerraFood · Delivery",
-      "peca": "Reel: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
-      "data": "2027-01-04",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-chamada-guiacademico",
-      "frente": "guiacademico",
-      "titulo": "Quem escreve a sua pesquisa?",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-questionario",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-04",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
-      "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-05",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
-      "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-chamada-cerraclass",
-      "frente": "cerraclass",
-      "titulo": "Sua equipe aprende IA fazendo?",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-prototipacao-apps-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Prototipação de Apps com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
-      "frente": "tech",
-      "titulo": "Tabellia: software e consultoria para cartórios",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-06",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-consultoria-grc",
-      "frente": "consultorias",
-      "titulo": "Consultoria · Governança, risco e compliance",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-06",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-cronograma",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-06",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
-      "frente": "contabilidade",
-      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-07",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-filme-videocomia",
-      "frente": "cerraclass",
-      "titulo": "Estes vídeos não têm estúdio",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-filme-videocomia",
-      "frente": "cerraclass",
-      "titulo": "Estes vídeos não têm estúdio",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-08",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-cerrafood-fidelidade",
-      "frente": "cerrafood",
-      "titulo": "CerraFood · Fidelidade",
-      "peca": "Reel: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
-      "data": "2027-01-08",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-como-funciona",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-apresentacao-guiacademico",
-      "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-08",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
-      "frente": "tech",
-      "titulo": "O sistema está no ar. E a revisão de segurança?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-09",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-apresentacao-cerraai",
-      "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Reel: apresentação animada (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-apresentacao-cerraclass",
-      "frente": "cerraclass",
-      "titulo": "Apresentação institucional · CerraClass",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-cursos",
-      "frente": "cerraclass",
-      "titulo": "Cursos Cerraclass",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
-      "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-11",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-departamento-pessoal",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · Contratou? A burocracia fica com a gente.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-11",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-lancamento",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-11",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Excel com IA: o total sumiu da planilha",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-12",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-rag",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
-      "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-cursos",
-      "frente": "cerraclass",
-      "titulo": "Cursos Cerraclass",
-      "peca": "Reel: o app da CerraClass (repetição)",
-      "arquivo": "video-extra-app-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-pratica",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Prática",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
-      "frente": "tech",
-      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-13",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-cerrafood-relatorios",
-      "frente": "cerrafood",
-      "titulo": "CerraFood · Relatórios",
-      "peca": "Reel: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
-      "data": "2027-01-13",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-estatistica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-qualitativa",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-13",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment",
-      "frente": "contabilidade",
-      "titulo": "Split Payment: quanto chega ao caixa?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-14",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-stories-interativos",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
-      "peca": "Stories interativos (1 por dia) (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-15",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-15",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-farma",
-      "frente": "cerraclass",
-      "titulo": "Curso IA em Ação Farma",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-15",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-pratica",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Prática",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-15",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
-      "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-15",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-credito-credito-com-garantia",
-      "frente": "credito",
-      "titulo": "Crédito · Crédito com garantia",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-15",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-web-scraping",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-15",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-lancamento",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-15",
       "conta": "guiacademico"
     },
     {
@@ -3112,599 +2845,26 @@
       "titulo": "A empresa mudou. A análise tributária acompanhou?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "data": "2027-01-16",
+      "data": "2027-01-01",
       "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-ocr",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-gestao",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Gestão",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-apresentacao-cerraclass",
-      "frente": "cerraclass",
-      "titulo": "Apresentação institucional · CerraClass",
-      "peca": "Reel: apresentação animada (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-cerrafood-equipe",
-      "frente": "cerrafood",
-      "titulo": "CerraFood · Equipe e acessos",
-      "peca": "Reel: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
-      "data": "2027-01-18",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-tech-ocr",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · OCR & Documentos Inteligentes",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-18",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-apresentacao-guiacademico",
-      "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Reel: apresentação animada (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-ia-academica",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-18",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-19",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
-      "peca": "Reel: carrossel animado (repetição)",
+      "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-farma",
-      "frente": "cerraclass",
-      "titulo": "Curso IA em Ação Farma",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-excel-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Excel com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2027-01-credito-entenda-cet",
-      "frente": "credito",
-      "titulo": "Antes de assinar, entenda 1 · A taxa de juros não é o custo do empréstimo.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-20",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-sabia-ibs-cbs",
-      "frente": "contabilidade",
-      "titulo": "Você sabia? Nota nº 05 · O que são IBS e CBS?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-20",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-abnt",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-20",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
-      "frente": "tech",
-      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-21",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-rag",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-gestao",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Gestão",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-consultoria-contabil-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Consultoria Contábil com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2027-01-credito-entenda-portabilidade",
-      "frente": "credito",
-      "titulo": "Antes de assinar, entenda 2 · Portabilidade é um direito seu.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-22",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-contabil",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · Balanço e DRE que você entende.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-22",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-estatistica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-banca",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-22",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-23",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-ocr",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-excel-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Excel com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-consultoria-financeira-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Consultoria Financeira com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-credito-financiamento-imovel",
-      "frente": "credito",
-      "titulo": "Crédito · Financiamento de imóvel",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-25",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-tech-assinatura",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · Assinatura Digital",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-25",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-qualitativa",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-etica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-25",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
-      "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-26",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-consultoria-contabil-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Consultoria Contábil com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-analise-de-dados",
-      "frente": "cerraclass",
-      "titulo": "Curso Introdução à Análise de Dados",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2027-01-credito-entenda-consorcio-ou-financiamento",
-      "frente": "credito",
-      "titulo": "Antes de assinar, entenda 3 · Consórcio ou financiamento: qual faz sentido?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-27",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-consultoria-planejamento-tributario",
-      "frente": "consultorias",
-      "titulo": "Consultoria · Planejamento tributário e inovação",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-27",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-web-scraping",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-27",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
-      "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-01-28",
-      "conta": "tiktok-cerradotech"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-consultoria-financeira-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Consultoria Financeira com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-bpmn-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Processos Empresariais BPMN com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-contabil-consultivo",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · Seu contador te mostra onde está o lucro?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-29",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-tech-ecommerce",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · E-commerce & PWA",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-01-29",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-ia-academica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "guiacademico"
+      "data": "2027-01-02",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-tamanho-da-amostra",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Carrossel + story (repetição)",
+      "peca": "Carrossel",
       "arquivo": null,
-      "repeticao": true,
-      "data": "2027-01-29",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-chamada-cerraai",
-      "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-analise-de-dados",
-      "frente": "cerraclass",
-      "titulo": "Curso Introdução à Análise de Dados",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-automacao-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Introdução à Automação com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-credito-financiamento-veiculo",
-      "frente": "credito",
-      "titulo": "Crédito · Financiamento de veículo",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-01",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-sabia-mei-limite",
-      "frente": "contabilidade",
-      "titulo": "Você sabia? Nota nº 06 · Seu MEI passou do limite?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-01",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-abnt",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-questionario",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-01",
-      "conta": "guiacademico"
+      "data": "2027-01-03",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-pergunte-arquivos",
@@ -3713,7 +2873,7 @@
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
-      "data": "2027-02-03",
+      "data": "2027-01-04",
       "conta": "cerraai"
     },
     {
@@ -3723,174 +2883,8 @@
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
-      "data": "2027-02-03",
+      "data": "2027-01-04",
       "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-bpmn-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Processos Empresariais BPMN com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-03",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-ciencia-de-dados",
-      "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-03",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-tech-compliance",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · Compliance & LGPD",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-03",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-troca-de-contador",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · Insatisfeito com o contador atual?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-03",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-banca",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-03",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-cronograma",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-03",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-apresentacao-cerraai",
-      "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-automacao-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Introdução à Automação com IA",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-farma",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Farma",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-credito-consorcio",
-      "frente": "credito",
-      "titulo": "Crédito · Consórcio",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-05",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-tech-machine-learning",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · Machine Learning & Previsão",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-05",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-etica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-05",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-08",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-08",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ciencia-de-dados",
-      "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "repeticao": true,
-      "data": "2027-02-08",
-      "conta": "cerraclass"
     },
     {
       "pasta": "2026-10-curso-bi-dashboards-ia",
@@ -3899,66 +2893,8 @@
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
-      "data": "2027-02-08",
+      "data": "2027-01-04",
       "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-consultoria-venture-building",
-      "frente": "consultorias",
-      "titulo": "Consultoria · Venture building",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-08",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-regularizacao",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · CNPJ com pendência? A gente regulariza.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-08",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Reel: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-08",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-guiacademico-como-funciona",
-      "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-08",
-      "conta": "guiacademico"
-    },
-    {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
-      "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-10",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-10",
-      "conta": "cerraai"
     },
     {
       "pasta": "2026-10-curso-ia-na-farma",
@@ -3967,36 +2903,35 @@
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
-      "data": "2027-02-10",
+      "data": "2027-01-04",
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-prototipacao-apps-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso Prototipação de Apps com IA",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-10",
-      "conta": "cerraclass"
-    },
-    {
-      "pasta": "2026-11-tech-govtech",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · GovTech & Legal-Tech",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-10",
-      "conta": "cerradofinancas"
-    },
-    {
-      "pasta": "2026-11-contabil-sabia-certidao-negativa",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
       "frente": "contabilidade",
-      "titulo": "Você sabia? Nota nº 07 · Para que serve a certidão negativa?",
-      "peca": "Carrossel + story",
-      "arquivo": null,
-      "data": "2027-02-10",
+      "titulo": "Trocar de contador sem perder prazo",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-04",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-caixa",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Frente de caixa",
+      "peca": "Reel: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-04",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-04",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-tamanho-da-amostra",
@@ -4005,7 +2940,7 @@
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
-      "data": "2027-02-10",
+      "data": "2027-01-04",
       "conta": "guiacademico"
     },
     {
@@ -4015,8 +2950,350 @@
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
-      "data": "2027-02-10",
+      "data": "2027-01-04",
       "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-04",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-05",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraai",
+      "frente": "cerraai",
+      "titulo": "Apresentação institucional · Cerra.AI",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-prototipacao-apps-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Prototipação de Apps com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-bi-dashboards-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso BI e Dashboards com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
+      "frente": "tech",
+      "titulo": "Tabellia: software e consultoria para cartórios",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-06",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t3-crm",
+      "frente": "tech",
+      "titulo": "CRM: nenhuma proposta esfriando",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-06",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-06",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-06",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
+      "frente": "tech",
+      "titulo": "Tabellia: software e consultoria para cartórios",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-06",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-07",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: comercial (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-chamada-cerraclass",
+      "frente": "cerraclass",
+      "titulo": "Sua equipe aprende IA fazendo?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-prototipacao-apps-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Prototipação de Apps com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+      "frente": "contabilidade",
+      "titulo": "O pagamento de ontem já está no controle?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-tech-ia-offline",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · IA Offline & RAG",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-01-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-08",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+      "frente": "contabilidade",
+      "titulo": "O pagamento de ontem já está no controle?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-08",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-09",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-10",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "frente": "cerraai",
+      "titulo": "IA da semana · edição 01",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-filme-videocomia",
+      "frente": "cerraclass",
+      "titulo": "Estes vídeos não têm estúdio",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-filme-videocomia",
+      "frente": "cerraclass",
+      "titulo": "Estes vídeos não têm estúdio",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t6-compliance",
+      "frente": "tech",
+      "titulo": "Compliance: quem aprovou esse pagamento?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-11",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "frente": "contabilidade",
+      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-11",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-11",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-11",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t6-compliance",
+      "frente": "tech",
+      "titulo": "Compliance: quem aprovou esse pagamento?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-11",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-12",
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
@@ -4025,7 +3302,7 @@
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
-      "data": "2027-02-12",
+      "data": "2027-01-13",
       "conta": "cerraai"
     },
     {
@@ -4035,13 +3312,1349 @@
       "peca": "Reel: apresentação animada (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
-      "data": "2027-02-12",
+      "data": "2027-01-13",
       "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraclass",
+      "frente": "cerraclass",
+      "titulo": "Apresentação institucional · CerraClass",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-13",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-cursos",
+      "frente": "cerraclass",
+      "titulo": "Cursos Cerraclass",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-13",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma tributária: por onde começar?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-13",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-equipe",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Equipe e acessos",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-01-13",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-chamada-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Quem escreve a sua pesquisa?",
+      "peca": "Carrossel",
+      "arquivo": null,
+      "data": "2027-01-13",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-13",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-13",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma tributária: por onde começar?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-13",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-14",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-rag",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · RAG",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-cursos",
+      "frente": "cerraclass",
+      "titulo": "Cursos Cerraclass",
+      "peca": "Reel: o app da CerraClass (repetição)",
+      "arquivo": "video-extra-app-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-pratica",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Prática",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "frente": "tech",
+      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-15",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
+      "frente": "contabilidade",
+      "titulo": "Split Payment: quanto chega ao caixa?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-15",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-15",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-15",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "frente": "tech",
+      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-15",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-16",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-17",
+      "conta": "facebook-guiacademico"
+    },
+    {
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "frente": "cerraai",
+      "titulo": "IA da semana · edição 01",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-stories-interativos",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
+      "peca": "Stories interativos (1 por dia) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA em Ação Farma",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-pratica",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Prática",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Contratação marcada. Falta documento.",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-18",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-contabil-sabia-dirf",
+      "frente": "contabilidade",
+      "titulo": "Você sabia? Nota nº 04 · A DIRF acabou. Você sabia?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-01-18",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Comercial: vídeo (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-18",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Reel: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-18",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Contratação marcada. Falta documento.",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-18",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Post: carrossel do comercial (repetição)",
+      "arquivo": null,
+      "data": "2027-01-19",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-ocr",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-gestao",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Gestão",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraclass",
+      "frente": "cerraclass",
+      "titulo": "Apresentação institucional · CerraClass",
+      "peca": "Reel: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "frente": "tech",
+      "titulo": "O sistema está no ar. E a revisão de segurança?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-20",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-delivery",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Delivery",
+      "peca": "Reel: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-20",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "data": "2027-01-20",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-20",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-21",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA em Ação Farma",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-excel-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Excel com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+      "frente": "contabilidade",
+      "titulo": "A empresa mudou. A análise tributária acompanhou?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-22",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-consultoria-grc",
+      "frente": "consultorias",
+      "titulo": "Consultoria · Governança, risco e compliance",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-01-22",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-22",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-22",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-23",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-24",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-gestao",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Gestão",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Contábil com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-25",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-fidelidade",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Fidelidade",
+      "peca": "Reel: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-25",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-25",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-25",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-26",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-rag",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · RAG",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-excel-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Excel com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Financeira com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
+      "frente": "tech",
+      "titulo": "Tabellia: software e consultoria para cartórios",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-27",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-contabil-departamento-pessoal",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · Contratou? A burocracia fica com a gente.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-01-27",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Vídeo: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-27",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-27",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-28",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-ocr",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Contábil com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-analise-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Análise de Dados",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+      "frente": "contabilidade",
+      "titulo": "O pagamento de ontem já está no controle?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-01-29",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-relatorios",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Relatórios",
+      "peca": "Reel: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-29",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-29",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-01-29",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-01-30",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-01-31",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Financeira com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-bpmn-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t6-compliance",
+      "frente": "tech",
+      "titulo": "Compliance: quem aprovou esse pagamento?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-02-01",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-credito-credito-com-garantia",
+      "frente": "credito",
+      "titulo": "Crédito · Crédito com garantia",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-01",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-01",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-01",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-02",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-chamada-cerraai",
+      "frente": "cerraai",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-analise-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Análise de Dados",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-automacao-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Automação com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma tributária: por onde começar?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-02-03",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-cerrafood-equipe",
+      "frente": "cerrafood",
+      "titulo": "CerraFood · Equipe e acessos",
+      "peca": "Reel: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-03",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-03",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-03",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-04",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-bpmn-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ciencia-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Ciência de Dados Aplicada",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "frente": "tech",
+      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-02-05",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-tech-ocr",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · OCR & Documentos Inteligentes",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-05",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-05",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-05",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-06",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-07",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraai",
+      "frente": "cerraai",
+      "titulo": "Apresentação institucional · Cerra.AI",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-automacao-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Automação com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Farma",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Contratação marcada. Falta documento.",
+      "peca": "Post: carrossel do comercial",
+      "arquivo": null,
+      "data": "2027-02-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2027-01-credito-entenda-cet",
+      "frente": "credito",
+      "titulo": "Antes de assinar, entenda 1 · A taxa de juros não é o custo do empréstimo.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-08",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-09",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: comercial (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ciencia-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Ciência de Dados Aplicada",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "cerraclass"
     },
     {
       "pasta": "2026-10-curso-bi-dashboards-ia",
       "frente": "cerraclass",
       "titulo": "Curso BI e Dashboards com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-sabia-ibs-cbs",
+      "frente": "contabilidade",
+      "titulo": "Você sabia? Nota nº 05 · O que são IBS e CBS?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-10",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2027-01-credito-entenda-portabilidade",
+      "frente": "credito",
+      "titulo": "Antes de assinar, entenda 2 · Portabilidade é um direito seu.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-10",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-10",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-10",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-11",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-cerra-ai",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-12",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "frente": "cerraai",
+      "titulo": "IA da semana · edição 01",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-12",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Farma",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -4049,9 +4662,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-chamada-cerraclass",
+      "pasta": "2026-10-curso-prototipacao-apps-ia",
       "frente": "cerraclass",
-      "titulo": "Sua equipe aprende IA fazendo?",
+      "titulo": "Curso Prototipação de Apps com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -4059,22 +4672,42 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-credito-consorcio-servicos",
-      "frente": "credito",
-      "titulo": "Crédito · Consórcio de serviços e energia solar",
+      "pasta": "2026-11-contabil-contabil",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · Balanço e DRE que você entende.",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-12",
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-contabil-socios",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · O que é da empresa e o que é seu?",
+      "pasta": "2026-11-credito-financiamento-imovel",
+      "frente": "credito",
+      "titulo": "Crédito · Financiamento de imóvel",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-12",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-12",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-chamada-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Quem escreve a sua pesquisa?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-12",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-questionario",
@@ -4087,19 +4720,29 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-cronograma",
+      "pasta": "2026-11-guiacademico-comite-de-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Reel: carrossel animado (repetição)",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-13",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Vídeo: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-12",
-      "conta": "guiacademico"
+      "data": "2027-02-14",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "pasta": "2026-11-cerraai-glossario-modelo-local",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "titulo": "Cerra.AI · Glossário · Modelo local",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -4107,9 +4750,9 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-rag",
+      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -4117,9 +4760,9 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-prototipacao-apps-ia",
+      "pasta": "2026-10-curso-bi-dashboards-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Prototipação de Apps com IA",
+      "titulo": "Curso BI e Dashboards com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -4127,9 +4770,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-filme-videocomia",
+      "pasta": "2026-11-chamada-cerraclass",
       "frente": "cerraclass",
-      "titulo": "Estes vídeos não têm estúdio",
+      "titulo": "Sua equipe aprende IA fazendo?",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -4137,22 +4780,42 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2027-01-credito-entenda-margem-consignavel",
-      "frente": "credito",
-      "titulo": "Antes de assinar, entenda 4 · Margem consignável: usar tudo é o erro.",
+      "pasta": "2026-11-tech-assinatura",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · Assinatura Digital",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-15",
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-tech-white-label",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · Produto White-Label",
+      "pasta": "2027-01-credito-entenda-consorcio-ou-financiamento",
+      "frente": "credito",
+      "titulo": "Antes de assinar, entenda 3 · Consórcio ou financiamento: qual faz sentido?",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-15",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-15",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-15",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-comite-de-etica",
@@ -4165,39 +4828,39 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-como-funciona",
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Reel: carrossel animado (repetição)",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Vídeo: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
-      "repeticao": true,
-      "data": "2027-02-15",
-      "conta": "guiacademico"
+      "data": "2027-02-16",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "pasta": "2026-11-apresentacao-cerraai",
       "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
-      "peca": "Reel: carrossel animado (repetição)",
+      "titulo": "Apresentação institucional · Cerra.AI",
+      "peca": "Reel: apresentação animada (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
       "data": "2027-02-17",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-stories-interativos",
+      "pasta": "2026-11-cerraai-comparativo-nuvem",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
-      "peca": "Stories interativos (1 por dia) (repetição)",
+      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
       "data": "2027-02-17",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-filme-videocomia",
+      "pasta": "2026-10-curso-prototipacao-apps-ia",
       "frente": "cerraclass",
-      "titulo": "Estes vídeos não têm estúdio",
+      "titulo": "Curso Prototipação de Apps com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "repeticao": true,
@@ -4205,32 +4868,52 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-apresentacao-cerraclass",
+      "pasta": "2026-11-filme-videocomia",
       "frente": "cerraclass",
-      "titulo": "Apresentação institucional · CerraClass",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Estes vídeos não têm estúdio",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
       "data": "2027-02-17",
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-consultoria-govtech",
+      "pasta": "2026-11-consultoria-planejamento-tributario",
       "frente": "consultorias",
-      "titulo": "Consultoria · Consultoria GovTech",
+      "titulo": "Consultoria · Planejamento tributário e inovação",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-17",
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-contabil-sabia-cnae",
+      "pasta": "2026-11-contabil-consultivo",
       "frente": "contabilidade",
-      "titulo": "Você sabia? Nota nº 08 · O CNAE errado pode custar caro?",
+      "titulo": "Contabilidade · Seu contador te mostra onde está o lucro?",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-17",
       "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-chamada-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Quem escreve a sua pesquisa?",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-17",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-17",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-apresentacao-guiacademico",
@@ -4243,19 +4926,29 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-11-guiacademico-questionario",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-18",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-rag",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · RAG",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
-      "data": "2027-02-17",
-      "conta": "guiacademico"
+      "data": "2027-02-19",
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "titulo": "IA da semana · edição 01",
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
@@ -4263,52 +4956,62 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-ocr",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
+      "pasta": "2026-11-filme-videocomia",
+      "frente": "cerraclass",
+      "titulo": "Estes vídeos não têm estúdio",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
       "repeticao": true,
       "data": "2027-02-19",
-      "conta": "cerraai"
+      "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-cursos",
+      "pasta": "2026-11-apresentacao-cerraclass",
       "frente": "cerraclass",
-      "titulo": "Cursos Cerraclass",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Apresentação institucional · CerraClass",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
       "arquivo": null,
       "repeticao": true,
       "data": "2027-02-19",
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-cursos",
-      "frente": "cerraclass",
-      "titulo": "Cursos Cerraclass",
-      "peca": "Reel: o app da CerraClass (repetição)",
-      "arquivo": "video-extra-app-vertical.mp4",
-      "repeticao": true,
+      "pasta": "2026-11-tech-ecommerce",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · E-commerce & PWA",
+      "peca": "Carrossel + story",
+      "arquivo": null,
       "data": "2027-02-19",
-      "conta": "cerraclass"
+      "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-credito-seguros-e-saude",
+      "pasta": "2026-11-credito-financiamento-veiculo",
       "frente": "credito",
-      "titulo": "Crédito · Seguros e planos de saúde",
+      "titulo": "Crédito · Financiamento de veículo",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-19",
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-contabil-reforma-tributaria",
-      "frente": "contabilidade",
-      "titulo": "Contabilidade · A reforma tributária já começou.",
-      "peca": "Carrossel + story",
-      "arquivo": null,
+      "pasta": "2026-11-guiacademico-cronograma",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-19",
-      "conta": "cerradofinancas"
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-19",
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-problema-de-pesquisa",
@@ -4321,19 +5024,39 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-11-guiacademico-comite-de-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-19",
-      "conta": "guiacademico"
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-20",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "pasta": "2026-11-guiacademico-como-funciona",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-02-21",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-stories-interativos",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
+      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
+      "peca": "Stories interativos (1 por dia) (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-22",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Modelo local",
       "peca": "Reel: carrossel animado (repetição)",
       "arquivo": "carrossel-animado.mp4",
       "repeticao": true,
@@ -4341,19 +5064,9 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
-      "repeticao": true,
-      "data": "2027-02-22",
-      "conta": "cerraai"
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-pratica",
+      "pasta": "2026-10-cursos",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Prática",
+      "titulo": "Cursos Cerraclass",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
@@ -4361,33 +5074,52 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-10-curso-ia-farma",
+      "pasta": "2026-10-cursos",
       "frente": "cerraclass",
-      "titulo": "Curso IA em Ação Farma",
-      "peca": "Carrossel + story (repetição)",
-      "arquivo": null,
+      "titulo": "Cursos Cerraclass",
+      "peca": "Reel: o app da CerraClass (repetição)",
+      "arquivo": "video-extra-app-vertical.mp4",
       "repeticao": true,
       "data": "2027-02-22",
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-11-tech-web3",
-      "frente": "tech",
-      "titulo": "Cerrado Tech · Web3 & Blockchain",
+      "pasta": "2026-11-contabil-sabia-mei-limite",
+      "frente": "contabilidade",
+      "titulo": "Você sabia? Nota nº 06 · Seu MEI passou do limite?",
       "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-02-22",
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-cerradotech",
+      "pasta": "2026-11-tech-compliance",
       "frente": "tech",
-      "titulo": "Apresentação institucional · Cerrado Tech",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Cerrado Tech · Compliance & LGPD",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-22",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Comercial: vídeo (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-02-22",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
       "data": "2027-02-22",
-      "conta": "cerradofinancas"
+      "conta": "guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-qualitativa",
@@ -4400,13 +5132,807 @@
       "conta": "guiacademico"
     },
     {
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "frente": "guiacademico",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Post: carrossel do comercial (repetição)",
+      "arquivo": null,
+      "data": "2027-02-23",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-ocr",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-24",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-24",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-pratica",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Prática",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-24",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA em Ação Farma",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-24",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · Insatisfeito com o contador atual?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-24",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-credito-consorcio",
+      "frente": "credito",
+      "titulo": "Crédito · Consórcio",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-24",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel (fixar no perfil) (repetição)",
+      "arquivo": null,
+      "data": "2027-02-24",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
       "pasta": "2026-11-guiacademico-web-scraping",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Mineração de dados",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "repeticao": true,
-      "data": "2027-02-22",
+      "data": "2027-02-24",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-24",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-25",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-pratica",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Prática",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-gestao",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Gestão",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-tech-machine-learning",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · Machine Learning & Previsão",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-26",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-consultoria-venture-building",
+      "frente": "consultorias",
+      "titulo": "Consultoria · Venture building",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-02-26",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-26",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Reel: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-02-26",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-27",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-02-28",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-rag",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · RAG",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraclass",
+      "frente": "cerraclass",
+      "titulo": "Apresentação institucional · CerraClass",
+      "peca": "Reel: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-farma",
+      "frente": "cerraclass",
+      "titulo": "Curso IA em Ação Farma",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-regularizacao",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · CNPJ com pendência? A gente regulariza.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-01",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-tech-govtech",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · GovTech & Legal-Tech",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-01",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-01",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-01",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-lancamento",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-02",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-ocr",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-excel-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Excel com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-gestao",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Gestão",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-sabia-certidao-negativa",
+      "frente": "contabilidade",
+      "titulo": "Você sabia? Nota nº 07 · Para que serve a certidão negativa?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-03",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-credito-consorcio-servicos",
+      "frente": "credito",
+      "titulo": "Crédito · Consórcio de serviços e energia solar",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-03",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-apresentacao-guiacademico",
+      "frente": "guiacademico",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Vídeo: apresentação animada (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-03",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-03",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-04",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Contábil com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-excel-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Excel com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-socios",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · O que é da empresa e o que é seu?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-05",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2027-01-credito-entenda-margem-consignavel",
+      "frente": "credito",
+      "titulo": "Antes de assinar, entenda 4 · Margem consignável: usar tudo é o erro.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-05",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-05",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-05",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-06",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-estatistica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-07",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Financeira com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Contábil com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-tech-white-label",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · Produto White-Label",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-consultoria-govtech",
+      "frente": "consultorias",
+      "titulo": "Consultoria · Consultoria GovTech",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-08",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-banca",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-08",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-08",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-qualitativa",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-09",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-chamada-cerraai",
+      "frente": "cerraai",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-analise-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Análise de Dados",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Financeira com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-sabia-cnae",
+      "frente": "contabilidade",
+      "titulo": "Você sabia? Nota nº 08 · O CNAE errado pode custar caro?",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-10",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-credito-seguros-e-saude",
+      "frente": "credito",
+      "titulo": "Crédito · Seguros e planos de saúde",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-10",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-etica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-10",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-ia-academica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-10",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-web-scraping",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Vídeo: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "data": "2027-03-11",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-12",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-12",
+      "conta": "cerraai"
+    },
+    {
+      "pasta": "2026-10-curso-bpmn-com-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-12",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-10-curso-analise-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Introdução à Análise de Dados",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "repeticao": true,
+      "data": "2027-03-12",
+      "conta": "cerraclass"
+    },
+    {
+      "pasta": "2026-11-contabil-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Contabilidade · A reforma tributária já começou.",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-12",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-tech-web3",
+      "frente": "tech",
+      "titulo": "Cerrado Tech · Web3 & Blockchain",
+      "peca": "Carrossel + story",
+      "arquivo": null,
+      "data": "2027-03-12",
+      "conta": "cerradofinancas"
+    },
+    {
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
+      "data": "2027-03-12",
+      "conta": "facebook-guiacademico",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-guiacademico-abnt",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Reel: carrossel animado (repetição)",
+      "arquivo": "carrossel-animado.mp4",
+      "repeticao": true,
+      "data": "2027-03-12",
+      "conta": "guiacademico"
+    },
+    {
+      "pasta": "2026-11-guiacademico-questionario",
+      "frente": "guiacademico",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "repeticao": true,
+      "data": "2027-03-12",
       "conta": "guiacademico"
     }
   ]

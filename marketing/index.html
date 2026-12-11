@@ -56,6 +56,29 @@
     .serie { font-size: .78rem; color: var(--muted); }
 
     /* ---------- agenda ---------- */
+    .redes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; margin-bottom: 28px; }
+    .rede { position: relative; overflow: hidden; border: 0; border-radius: 22px; padding: 24px 24px 22px; min-height: 170px; color: #fff; text-align: left; cursor: pointer; font: inherit;
+      display: flex; flex-direction: column; gap: 6px; background: var(--fundo-rede); box-shadow: 0 10px 28px -14px rgba(15, 23, 42, .55); transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease; }
+    .rede:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(15, 23, 42, .6); }
+    .rede:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+    .rede::after { content: ''; position: absolute; width: 190px; height: 190px; right: -60px; top: -70px; border-radius: 50%; background: rgba(255, 255, 255, .13); }
+    .rede svg { width: 46px; height: 46px; margin-bottom: 8px; position: relative; z-index: 1; }
+    .rede b { font-size: 1.45rem; font-weight: 900; letter-spacing: -.01em; position: relative; z-index: 1; }
+    .rede span { font-size: .9rem; opacity: .92; line-height: 1.4; position: relative; z-index: 1; }
+    .rede small { margin-top: auto; padding-top: 10px; font-size: .78rem; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; opacity: .9; position: relative; z-index: 1; }
+    .rede.instagram { --fundo-rede: linear-gradient(135deg, #feda75 0%, #fa7e1e 22%, #d62976 52%, #962fbf 76%, #4f5bd5 100%); }
+    .rede.tiktok { --fundo-rede: radial-gradient(circle at 85% 0%, rgba(37, 244, 238, .45), transparent 45%), radial-gradient(circle at 0% 100%, rgba(254, 44, 85, .5), transparent 50%), #0b0b0f; }
+    .rede.facebook { --fundo-rede: linear-gradient(135deg, #3b8cff 0%, #1877f2 55%, #0b5bd3 100%); }
+    .redes.escolhida .rede { min-height: 0; padding: 14px 18px; flex-direction: row; align-items: center; gap: 12px; }
+    .redes.escolhida .rede svg { width: 30px; height: 30px; margin: 0; }
+    .redes.escolhida .rede b { font-size: 1.05rem; }
+    .redes.escolhida .rede span, .redes.escolhida .rede small { display: none; }
+    .redes.escolhida .rede:not([aria-pressed="true"]) { opacity: .45; }
+    .redes.escolhida .rede[aria-pressed="true"] { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--azul); }
+    .escolha { text-align: center; color: var(--muted); font-weight: 700; margin: 6px 0 30px; }
+    .post .thumb { position: relative; width: 38px; flex: none; }
+    .post .thumb img { display: block; }
+    .post .thumb i { position: absolute; inset: auto 3px 3px auto; width: 15px; height: 15px; border-radius: 50%; background: rgba(0, 0, 0, .65); color: #fff; font-size: 8px; font-style: normal; display: flex; align-items: center; justify-content: center; }
     .semana { margin-bottom: 26px; }
     .semana h2 { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin-bottom: 10px; }
     .semana.atual h2 { color: var(--verde); }
@@ -259,7 +282,7 @@
     <section class="vista" id="v-como-usar" hidden>
       <h2 class="h-sec">Passo a passo para postar</h2>
       <div class="passos">
-        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong> está o que sai em cada dia, numa coluna por conta: os quatro Instagrams (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico) e os dois TikToks (Cerrado Tech e Guia Acadêmico). Desde 14/12, cada Instagram posta 2 vezes na segunda, quarta e sexta, e cada TikTok posta 1 vídeo na terça, quinta e sábado; domingo só tem data comemorativa. Os comerciais em vídeo saem como Reel e story no Instagram da marca e, em outro dia, no TikTok. Quando acaba o conteúdo novo, a agenda repete os posts da conta desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
+        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico, 2 posts por conta na segunda, quarta e sexta; domingo só data comemorativa), <strong>TikTok</strong> (Cerrado Tech e Guia Acadêmico, o mesmo vídeo do Reel no mesmo dia) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Os comerciais em vídeo saem como Reel e story, e o carrossel com as cenas do vídeo sai depois como post. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
         <div class="passo"><b>2</b><h3>Abra a campanha</h3><p>Clique na campanha. Leia as <strong>orientações</strong> no topo: dia, rede, ordem dos slides e o link do story.</p></div>
         <div class="passo"><b>3</b><h3>Baixe as peças</h3><p><strong>Baixar pacote (.zip)</strong> traz todas as imagens e legendas. Os vídeos (.mp4) baixam um a um, no botão de cada vídeo.</p></div>
         <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Clique em <strong>Copiar</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
@@ -306,6 +329,12 @@
     const ORDEM = Object.keys(FRENTES);
 
     let agenda = null;
+    let redeAgenda = null;  // instagram, tiktok ou facebook: a agenda só abre depois da escolha
+    const ICONES = {
+      instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>',
+      tiktok: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.3 1.9 4 4.2 4.2v3.2a7.6 7.6 0 0 1-4.2-1.3v6.4a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.3a2.8 2.8 0 1 0 1.9 2.6V3h3.1z"/></svg>',
+      facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.6V21h3z"/></svg>',
+    };
     let campanhas = [], kits = [], filtroFrente = 'todas', termo = '';
     let formatos = [], filtroFormato = 'todas';
 
@@ -355,9 +384,13 @@
 
     function botaoPost(p) {
       const c = campanhas.find(x => x.pasta === p.pasta);
-      const capa = p.arquivo ? '' : (c ? capaUrl(c) : '');
+      // vídeo: a capa 9:16 do vídeo, se a campanha tiver; senão, a capa da campanha
+      const capa9 = p.arquivo && c && c.arquivos.some(a => a.nome === 'capa-9x16.png') ? base + c.pasta + '/capa-9x16.png' : '';
+      const capa = capa9 || (c ? capaUrl(c) : '');
+      const imagem = capa ? el('span', { class: 'thumb' }, el('img', { src: capa, alt: '', loading: 'lazy' }), p.arquivo ? el('i', { text: '▶' }) : null)
+        : el('span', { class: 'ico', text: p.arquivo ? '▶' : '▦' });
       return el('button', { class: 'post', type: 'button', onclick: () => abrir(p.pasta), title: p.titulo },
-        capa ? el('img', { src: capa, alt: '', loading: 'lazy' }) : el('span', { class: 'ico', text: p.arquivo ? '▶' : '▦' }),
+        imagem,
         el('span', {}, el('strong', { text: p.titulo }), el('small', { text: `${p.peca} · ${(FRENTES[p.frente] || {}).nome || ''}` })));
     }
 
@@ -365,8 +398,29 @@
       const box = document.getElementById('agenda');
       box.innerHTML = '';
       if (!agenda) { box.append(el('p', { class: 'vazio', text: 'A agenda ainda não foi montada.' })); return; }
-      const contas = agenda.contas;
+      const redes = agenda.redes || [];
       const ritmo = agenda.ritmo || {};
+      // primeiro a pessoa escolhe a rede; a agenda só abre depois
+      const seletor = el('div', { class: 'redes' + (redeAgenda ? ' escolhida' : '') });
+      const semanaFim = new Date(hoje); semanaFim.setDate(semanaFim.getDate() + 7);
+      redes.forEach(r => {
+        const ids = agenda.contas.filter(ct => (ct.rede || 'instagram') === r.id).map(ct => ct.id);
+        const n = agenda.posts.filter(p => ids.includes(p.conta) && p.data >= isoDe(hoje) && p.data < isoDe(semanaFim)).length;
+        const b = el('button', { class: 'rede ' + r.id, type: 'button', 'aria-pressed': String(redeAgenda === r.id),
+          onclick: () => { location.hash = redeAgenda === r.id ? 'agenda' : 'agenda/' + r.id; } });
+        b.innerHTML = ICONES[r.id] || '';
+        b.append(el('b', { text: r.nome }), el('span', { text: r.texto }),
+          el('small', { text: `${n} ${n === 1 ? 'post' : 'posts'} nos próximos 7 dias · ${ids.length} ${ids.length === 1 ? 'conta' : 'contas'}` }));
+        seletor.append(b);
+      });
+      box.append(seletor);
+      if (redes.length && !redeAgenda) {
+        document.getElementById('intro-agenda').innerHTML =
+          `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. Escolha a rede para abrir a agenda do que sai em cada dia.`;
+        box.append(el('p', { class: 'escolha', text: 'Clique em Instagram, TikTok ou Facebook para ver os posts.' }));
+        return;
+      }
+      const contas = agenda.contas.filter(ct => !redes.length || (ct.rede || 'instagram') === redeAgenda);
       // a partir de ritmo.desde cada conta só posta nos seus dias da semana (0 = segunda); nos outros, folga.
       // Os TikToks começam em ritmo.desde: antes disso a coluna fica vazia.
       const folga = (ct, d, iso) => !!ritmo.desde && (iso >= ritmo.desde
@@ -387,16 +441,19 @@
         legenda.append(el('div', { class: 'conta', style: `--cor: ${ct.cor}` },
           el('b', { text: ct.arroba }),
           el('span', { text: ct.frentes.map(f => (FRENTES[f] || {}).nome).filter(Boolean).join(', ') }),
-          el('small', { class: acaba ? 'alerta' : '', text: `${n} posts · ${ritmo.texto?.[ct.id] || agenda.por_dia[ct.id] + ' por dia'} · ${acaba ? 'conteúdo novo até ' + dataBR(novos) + (ct.id.startsWith('tiktok') ? '' : ', depois repete') : 'conteúdo novo até ' + dataBR(agenda.fim)}` })));
+          el('small', { class: acaba ? 'alerta' : '', text: `${n} ${n === 1 ? 'post' : 'posts'} · ${ritmo.texto?.[ct.id] || agenda.por_dia[ct.id] + ' por dia'} · ${acaba ? 'conteúdo novo até ' + dataBR(novos) + (ct.id.startsWith('tiktok') ? '' : ', depois repete') : 'conteúdo novo até ' + dataBR(agenda.fim)}` })));
       });
       (agenda.futuras || []).forEach(f => legenda.append(el('div', { class: 'conta futura' },
         el('b', { text: f.nome }), el('span', { text: 'Em breve' }), el('small', { text: f.obs }))));
       box.append(legenda);
 
+      const INTRO = {
+        instagram: 'Cada Instagram posta <b>2 vezes na segunda, quarta e sexta</b>; domingo só tem data comemorativa. Os comerciais saem como <b>Reel e story</b>, e o carrossel com as cenas do vídeo sai depois, como post. Quando o conteúdo novo de uma conta acaba, os posts se repetem (marcados como <b>repetição</b>).',
+        tiktok: 'O TikTok posta <b>no mesmo dia o mesmo vídeo do Reel</b>: suba o arquivo do comercial nas duas redes. Use a legenda de TikTok da campanha.',
+        facebook: 'O Facebook é só do <b>Guia Acadêmico</b>, com <b>1 post por dia</b>: o comercial, o carrossel dele e depois os cadernos de método, em ciclo.',
+      };
       document.getElementById('intro-agenda').innerHTML =
-        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. Desde 14/12, cada Instagram posta <b>2 vezes na segunda, quarta e sexta</b>, e o TikTok, <b>1 vídeo na terça, quinta e sábado</b>. Domingo só tem data comemorativa. ` +
-        `Os comerciais em vídeo saem como Reel e story no Instagram da marca e, em outro dia, no TikTok. ` +
-        `Quando o conteúdo novo de uma conta acaba, os posts dela se repetem desde o mais antigo (marcados como <b>repetição</b>). Clique num post para abrir a campanha.`;
+        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. ${INTRO[redeAgenda] || ''} Só aparecem os dias com post. Clique num post para abrir a campanha.`;
 
       const cab = el('div', { class: 'cal-cab' }, el('span'));
       contas.forEach(ct => cab.append(el('span', { style: `--cor: ${ct.cor}`, text: ct.arroba })));
@@ -409,7 +466,7 @@
         const iso = isoDe(d);
         const doDia = posts.filter(p => p.data === iso);
         if (termo && !doDia.length) continue;
-        if (!doDia.length && contas.every(ct => folga(ct, d, iso))) continue;  // domingo sem data comemorativa
+        if (!doDia.some(p => contas.some(ct => ct.id === p.conta))) continue;  // dia sem post nesta rede não aparece
         const k = inicioSemana(d).getTime();
         if (k !== semana) {
           semana = k;
@@ -423,7 +480,7 @@
           const ps = doDia.filter(p => p.conta === ct.id);
           const cel = el('div', { class: 'celula', style: `--cor: ${ct.cor}` }, el('span', { class: 'rot-conta', text: ct.arroba }));
           if (ps.length) ps.forEach(p => cel.append(botaoPost(p)));
-          else if (folga(ct, d, iso)) cel.append(el('span', { class: 'sem', text: 'Sem post' }));
+          else if (folga(ct, d, iso) || iso >= (ritmo.desde || '')) cel.append(el('span', { class: 'sem', text: '—' }));
           else cel.append(el('span', { class: termo ? 'sem' : 'falta', text: termo ? '—' : 'Falta conteúdo' }));
           linha.append(cel);
         });
@@ -651,6 +708,7 @@
       fechar();
       const [vista, sub] = h.split('/');
       if (vista === 'frentes') filtroFrente = sub && FRENTES[sub] ? sub : 'todas';
+      if (vista === 'agenda') redeAgenda = ['instagram', 'tiktok', 'facebook'].includes(sub) ? sub : null;
       if (vista === 'formatos') filtroFormato = sub && formatos.some(f => f.slug === sub) ? sub : 'todas';
       mostrarVista(['agenda', 'frentes', 'kits', 'formatos', 'como-usar'].includes(vista) ? vista : 'agenda');
       ultimaVista = h || 'agenda';

@@ -20,8 +20,11 @@ Regras (pedido do Renato em 28/10):
   ser data comemorativa). Os posts até 13/12 ficam congelados como foram publicados (lidos do agenda.json anterior);
   o que ainda não saiu continua na fila.
 - **Comerciais em vídeo (11/12):** as pastas `comercial-*` (vídeos prontos das gravações) saem como Reel + story no
-  Instagram da marca, um por dia de post ao lado de um post da fila, e num TikTok (Cerrado Tech ou Guia Acadêmico),
-  1 vídeo ter, qui e sáb, sem repetição. Ordem em ORDEM_COMERCIAIS e ORDEM_TIKTOK.
+  Instagram da marca, um por dia de post ao lado de um post da fila, e no mesmo dia, com o mesmo vídeo, no TikTok
+  (Cerrado Tech ou Guia Acadêmico). O carrossel com as cenas do vídeo entra depois na fila do Instagram, como post.
+  Ordem em ORDEM_COMERCIAIS.
+- **Facebook (11/12):** só o Guia Acadêmico, 1 post por dia, todos os dias, a partir de 14/12: os comerciais e depois
+  toda a fila do @guiacademico, em ciclo.
 
 Grava a data da primeira postagem, a conta e a orientação "Postar em..." no info.json de cada campanha, e escreve
 entregas/agenda.json (lido pela aba Agenda da Central). Rode depois dos geradores de série (eles regravam o
@@ -60,27 +63,30 @@ AGENDA = ENTREGAS / "agenda.json"
 # (seg, qua e sex) e nada no domingo, a não ser data comemorativa. O que vinha antes fica como foi publicado.
 RITMO_DESDE = date(2026, 12, 14)
 DIAS_INSTAGRAM = {0, 2, 4}  # seg, qua, sex
-DIAS_TIKTOK = {1, 3, 5}  # ter, qui, sáb: o TikTok sai nos dias em que o Instagram descansa
+TODOS_OS_DIAS = set(range(7))
 POR_DIA_NOVO = 2
-RITMO_TEXTO = ("Agenda de 11/12: a partir de 14/12 cada Instagram posta 2 vezes seg, qua e sex, e o TikTok 1 vídeo ter, "
-               "qui e sáb; domingo só data comemorativa.")
+RITMO_TEXTO = ("Agenda de 11/12: a partir de 14/12 cada Instagram posta 2 vezes seg, qua e sex; o TikTok repete no mesmo "
+               "dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.")
 
-# Comerciais em vídeo (finalizado/ das gravações): Reel + story no Instagram da marca e um TikTok por marca-mãe.
+# Comerciais em vídeo (finalizado/ das gravações): Reel + story no Instagram da marca, o mesmo vídeo no TikTok no
+# mesmo dia e, depois, o carrossel com as cenas do vídeo como post.
 SERIE_COMERCIAL = "Comerciais em vídeo"
 PECA_IG = "Comercial: Reel + story"
+PECA_POST = "Post: carrossel do comercial"
 PECA_TT = "TikTok: comercial"
 TIKTOKS = [
-    dict(id="tiktok-cerradotech", nome="TikTok Cerrado Tech", arroba="TikTok Cerrado Tech", cor="#111111",
+    dict(id="tiktok-cerradotech", nome="TikTok Cerrado Tech", arroba="Cerrado Tech", cor="#111111", rede="tiktok",
          frentes=["tech", "contabilidade", "cerraai", "cerraclass"], contas=["cerradofinancas", "cerraai", "cerraclass"]),
-    dict(id="tiktok-guiacademico", nome="TikTok Guia Acadêmico", arroba="TikTok Guia Acadêmico", cor="#4b5563",
+    dict(id="tiktok-guiacademico", nome="TikTok Guia Acadêmico", arroba="Guia Acadêmico", cor="#4b5563", rede="tiktok",
          frentes=["guiacademico"], contas=["guiacademico"]),
 ]
 TIKTOK_IDS = {t["id"] for t in TIKTOKS}
-# ordem de saída: no Instagram vale a ordem dentro de cada conta; no TikTok, as marcas se alternam
-ORDEM_COMERCIAIS = ["C10", "T5", "C1", "C4", "T3", "C2", "C9", "T8", "C3", "C6", "TB1", "C7", "C8", "T2", "C5",
+FACEBOOK = dict(id="facebook-guiacademico", nome="Facebook Guia Acadêmico", arroba="Guia Acadêmico", cor="#1877f2",
+                rede="facebook", frentes=["guiacademico"])
+EXTRAS = {t["id"] for t in TIKTOKS} | {FACEBOOK["id"]}
+# ordem de saída no Instagram (dentro de cada conta); o TikTok segue o Instagram
+ORDEM_COMERCIAIS = ["C10", "T5", "C1", "C4", "T3", "C2", "C9", "T8", "C3", "C6", "TB1", "C7", "T6", "C8", "T2", "C5",
                     "CA1", "CA2", "CA3", "CC4", "CC2", "GA1"]
-ORDEM_TIKTOK = ["C10", "CA1", "T5", "CC4", "C1", "CA2", "T3", "C4", "TB1", "CA3", "C2", "T8", "CC2", "C9", "C3",
-                "C6", "T2", "C7", "C8", "C5", "GA1"]
 
 # Frentes que estrearam com a agenda já em andamento (10/11: CerraFood). Entram na fila da conta a partir da data,
 # um dia sim e outro não, sem mudar nada do que já foi postado antes dela.
@@ -237,8 +243,8 @@ def distribuir(fila, inicio, por_dia):
 
 
 def vagas(conta, desde):
-    """Dias de post a partir de `desde` no ritmo novo: Instagram seg/qua/sex com 2 posts; TikTok ter/qui/sáb com 1."""
-    dias, n = (DIAS_TIKTOK, 1) if conta in TIKTOK_IDS else (DIAS_INSTAGRAM, POR_DIA_NOVO)
+    """Dias de post a partir de `desde`: Instagram seg/qua/sex com 2 posts; Facebook todo dia com 1."""
+    dias, n = (TODOS_OS_DIAS, 1) if conta == FACEBOOK["id"] else (DIAS_INSTAGRAM, POR_DIA_NOVO)
     d = desde
     while True:
         if d.weekday() in dias:
@@ -283,16 +289,13 @@ def main():
 
     # até 13/12 a agenda fica como foi publicada (o Felipe já postou por ela)
     corte = RITMO_DESDE.isoformat()
-    congelados = [p for p in anterior["posts"] if p["data"] < corte and p["conta"] not in TIKTOK_IDS]
+    congelados = [p for p in anterior["posts"] if p["data"] < corte and p["conta"] not in EXTRAS]
     if not congelados and inicio < RITMO_DESDE:
         sys.exit("agenda.json sem os posts anteriores a 14/12: recupere-o do git antes de rodar")
 
     # comerciais em vídeo: um por dia de post no Instagram da marca (ao lado de um post da fila) e no TikTok
     com_ig = {conta: ordenar_comerciais([c for c in comerciais if conta_de(c["frente"]) == conta], ORDEM_COMERCIAIS)
               for conta in filas}
-    com_tt = {t["id"]: ordenar_comerciais([c for c in comerciais if conta_de(c["frente"]) in t["contas"]], ORDEM_TIKTOK)
-              for t in TIKTOKS}
-
     def fluxo(conta):
         """Posts da conta a partir de 14/12: comercial e post da fila alternados; acabou a fila, repete desde o início."""
         fila = filas[conta]
@@ -312,34 +315,62 @@ def main():
                 yield {**p, "peca": p["peca"] + " (repetição)", "repeticao": True}, True
                 i += 1
         tail = cauda()
+
+        def segundo():
+            """O segundo post do dia: a fila, com o carrossel de cada comercial um post sim, um não (a partir do 3º)."""
+            pend = [post(c, PECA_POST) for c in com_ig[conta] if "carrossel-01.png" in c["arquivos"]]
+            k = 0
+            while True:
+                if pend and k >= 2 and k % 2 == 0:
+                    yield pend.pop(0), False
+                else:
+                    yield next(tail, (None, True))
+                k += 1
+        seg = segundo()
         for c in com_ig[conta]:
             yield post(c, PECA_IG, "video-vertical.mp4"), False
-            yield next(tail, (None, True))
-        yield from tail
+            yield next(seg)
+        yield from seg
 
     # primeiro passo: até quando cada conta tem post novo
     novos_ate = {}
     for conta in filas:
         ultimo = max((p["data"] for p in congelados if p["conta"] == conta and not p.get("repeticao") and not p.get("fixa")), default=None)
-        for d, (p, rep) in zip(vagas(conta, RITMO_DESDE), fluxo(conta)):
-            if p is None or rep:
-                break
-            ultimo = d.isoformat()
+        # olha até 300 posts à frente: os carrosséis dos comerciais podem vir depois de uma repetição
+        for _, d, (p, rep) in zip(range(300), vagas(conta, RITMO_DESDE), fluxo(conta)):
+            if p is not None and not rep:
+                ultimo = d.isoformat()
         novos_ate[conta] = ultimo
-    tiktok = []
-    for t in TIKTOKS:
-        for d, c in zip(vagas(t["id"], RITMO_DESDE), com_tt[t["id"]]):
-            tiktok.append({**post(c, PECA_TT, "video-vertical.mp4"), "data": d.isoformat(), "conta": t["id"]})
-        novos_ate[t["id"]] = max((p["data"] for p in tiktok if p["conta"] == t["id"]), default=None)
     fim = max([d for d in novos_ate.values() if d] + [data_fixa(c["pasta"]) for c in fixas] + [anterior.get("fim", corte)])
 
-    posts = list(congelados) + tiktok
+    # Facebook do Guia Acadêmico: todo dia, os comerciais e depois a fila inteira da conta, em ciclo
+    fb_fila = [post(c, PECA_IG.replace("Reel + story", "vídeo"), "video-vertical.mp4") for c in com_ig["guiacademico"]] + \
+        [post(c, PECA_POST) for c in com_ig["guiacademico"] if "carrossel-01.png" in c["arquivos"]] + \
+        [{**p, "peca": p["peca"].replace("Reel", "Vídeo").replace(" + story", "")} for p in filas["guiacademico"]]
+    facebook = []
+    for i, d in enumerate(vagas(FACEBOOK["id"], RITMO_DESDE)):
+        if d.isoformat() > fim or not fb_fila:
+            break
+        p = fb_fila[i % len(fb_fila)]
+        rep = i >= len(fb_fila)
+        facebook.append({**p, "peca": p["peca"] + (" (repetição)" if rep else ""), "data": d.isoformat(),
+                         "conta": FACEBOOK["id"], **({"repeticao": True} if rep else {})})
+    novos_ate[FACEBOOK["id"]] = max((p["data"] for p in facebook if not p.get("repeticao")), default=None)
+
+
+    posts = list(congelados) + facebook
+    tt_de = {c: t["id"] for t in TIKTOKS for c in t["contas"]}
     for conta in filas:
         for d, (p, rep) in zip(vagas(conta, RITMO_DESDE), fluxo(conta)):
             if d.isoformat() > fim:
                 break
             if p is not None:
                 posts.append({**p, "data": d.isoformat(), "conta": conta})
+                # o TikTok posta no mesmo dia o mesmo vídeo do Reel
+                if p["peca"] == PECA_IG:
+                    posts.append({**p, "peca": PECA_TT, "data": d.isoformat(), "conta": tt_de[conta]})
+    for t in TIKTOKS:
+        novos_ate[t["id"]] = max((p["data"] for p in posts if p["conta"] == t["id"]), default=None)
     # datas comemorativas: no dia fixo (domingo inclusive), além dos posts normais da conta
     for c in fixas:
         if data_fixa(c["pasta"]) >= corte:
@@ -347,7 +378,7 @@ def main():
                           "conta": conta_de(c["frente"]), "fixa": True})
 
     # cada campanha: data da primeira postagem, conta e a orientação de quando postar
-    nomes = {c["id"]: c["arroba"] for c in CONTAS + TIKTOKS}
+    nomes = {**{c["id"]: c["arroba"] for c in CONTAS}, **{c["id"]: c["nome"] for c in TIKTOKS + [FACEBOOK]}}
     por_pasta = {}
     for p in sorted(posts, key=lambda p: p["data"]):
         if not p.get("repeticao") and not p.get("fixa"):
@@ -357,7 +388,7 @@ def main():
         if not arq.exists():
             continue
         info = json.loads(arq.read_text(encoding="utf-8"))
-        ig = [p for p in ps if p["conta"] not in TIKTOK_IDS]
+        ig = [p for p in ps if p["conta"] not in EXTRAS]
         conta = next(c for c in CONTAS if c["id"] == (ig or ps)[0]["conta"])
         if any(p["data"] >= corte for p in ps):
             quando = "; ".join(f"{date.fromisoformat(p['data']).strftime('%d/%m')} no {nomes[p['conta']]} ({p['peca'].lower()})" for p in ps)
@@ -371,16 +402,23 @@ def main():
         info["orientacoes"] = [texto] + [o for o in info.get("orientacoes", []) if not o.startswith("Postar em")]
         arq.write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    contas = CONTAS + [{k: t[k] for k in ("id", "nome", "arroba", "cor", "frentes")} for t in TIKTOKS]
+    contas = [{**c, "rede": "instagram"} for c in CONTAS] + TIKTOKS + [FACEBOOK]
     agenda = {
-        "inicio": inicio.isoformat(), "fim": fim, "por_dia": {**POR_DIA, **{t["id"]: 1 for t in TIKTOKS}},
+        "inicio": inicio.isoformat(), "fim": fim,
+        "por_dia": {**POR_DIA, **{c["id"]: 1 for c in TIKTOKS + [FACEBOOK]}},
         "ritmo": {
             "desde": corte,
-            "dias": {c["id"]: sorted((DIAS_TIKTOK if c["id"] in TIKTOK_IDS else DIAS_INSTAGRAM)) for c in contas},
-            "texto": {c["id"]: ("1 vídeo ter, qui e sáb" if c["id"] in TIKTOK_IDS else f"{POR_DIA_NOVO} posts seg, qua e sex")
-                      for c in contas},
+            "dias": {c["id"]: sorted(TODOS_OS_DIAS if c["id"] == FACEBOOK["id"] else DIAS_INSTAGRAM) for c in contas},
+            "texto": {c["id"]: ("1 post por dia" if c["id"] == FACEBOOK["id"] else
+                                "o vídeo do Reel, no mesmo dia" if c["id"] in TIKTOK_IDS else
+                                f"{POR_DIA_NOVO} posts seg, qua e sex") for c in contas},
         },
-        "contas": [{k: c[k] for k in ("id", "nome", "arroba", "cor", "frentes")} for c in contas],
+        "redes": [
+            dict(id="instagram", nome="Instagram", texto="2 posts por conta na segunda, quarta e sexta"),
+            dict(id="tiktok", nome="TikTok", texto="O vídeo do Reel, no mesmo dia"),
+            dict(id="facebook", nome="Facebook", texto="Guia Acadêmico, 1 post por dia"),
+        ],
+        "contas": [{k: c[k] for k in ("id", "nome", "arroba", "cor", "frentes", "rede")} for c in contas],
         "futuras": FUTURAS,
         "novos_ate": {c: d for c, d in novos_ate.items() if d},
         "posts": sorted(posts, key=lambda p: (p["data"], p["conta"])),
@@ -388,7 +426,7 @@ def main():
     AGENDA.write_text(json.dumps(agenda, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for conta, d in novos_ate.items():
         print(f"{conta}: conteúdo novo até {date.fromisoformat(d).strftime('%d/%m') if d else '-'}")
-    print(f"comerciais: {len(comerciais)}; TikTok: " + ", ".join(f"{t['id']} {len(com_tt[t['id']])}" for t in TIKTOKS))
+    print(f"comerciais: {len(comerciais)}; Facebook: {len(facebook)} posts")
     print(f"agenda até {date.fromisoformat(fim).strftime('%d/%m/%Y')}")
 
 

@@ -18,7 +18,8 @@ import zipfile
 from pathlib import Path
 
 ENTREGAS = Path(__file__).resolve().parent.parent / "entregas"
-REDES = {"instagram": "Instagram", "linkedin": "LinkedIn", "whatsapp": "WhatsApp",
+REDES = {"reel": "Reel e story (Instagram)", "post": "Post do carrossel (Instagram e Facebook)",
+         "instagram": "Instagram", "linkedin": "LinkedIn", "whatsapp": "WhatsApp",
          "facebook": "Facebook", "tiktok": "TikTok", "youtube": "YouTube"}
 TIPOS = {
     ".png": "imagem", ".jpg": "imagem", ".gif": "imagem",
