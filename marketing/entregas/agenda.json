@@ -166,7 +166,7 @@
     "cerraai": "2026-12-23",
     "cerraclass": "2026-12-21",
     "guiacademico": "2026-12-16",
-    "facebook-guiacademico": "2027-01-17",
+    "facebook-guiacademico": "2027-02-10",
     "tiktok-cerradotech": "2027-01-18",
     "tiktok-guiacademico": "2026-12-14"
   },
@@ -2019,10 +2019,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-12-facebook-guiacademico-referencial-teorico",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Apresentação: carrossel (fixar no perfil)",
+      "titulo": "Guia Acadêmico · Referencial teórico (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-16",
       "conta": "facebook-guiacademico"
@@ -2074,10 +2074,10 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-12-facebook-guiacademico-citacoes",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Citação e paráfrase (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-17",
       "conta": "facebook-guiacademico"
@@ -2137,10 +2137,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-12-facebook-guiacademico-objetivos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Objetivos da pesquisa (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-18",
       "conta": "facebook-guiacademico"
@@ -2184,19 +2184,19 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-12-facebook-guiacademico-capitulo-de-metodo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Capítulo de método (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-19",
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-12-facebook-guiacademico-artigo-cientifico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Do TCC ao artigo (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-20",
       "conta": "facebook-guiacademico"
@@ -2258,10 +2258,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-12-facebook-guiacademico-resumo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Resumo e abstract (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-21",
       "conta": "facebook-guiacademico"
@@ -2296,11 +2296,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-12-facebook-guiacademico-selecao-mestrado",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Projeto para o mestrado (Facebook)",
+      "peca": "Facebook: post único",
+      "arquivo": null,
       "data": "2026-12-22",
       "conta": "facebook-guiacademico"
     },
@@ -2362,11 +2362,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-12-facebook-guiacademico-referencial-teorico",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Vídeo: apresentação animada",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Referencial teórico (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2026-12-23",
       "conta": "facebook-guiacademico"
     },
@@ -2400,10 +2400,10 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
+      "pasta": "2026-12-facebook-guiacademico-tabelas-e-graficos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Tabelas e gráficos (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-24",
       "conta": "facebook-guiacademico"
@@ -2477,11 +2477,11 @@
       "fixa": true
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-12-facebook-guiacademico-citacoes",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Citação e paráfrase (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2026-12-25",
       "conta": "facebook-guiacademico"
     },
@@ -2515,20 +2515,20 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
+      "pasta": "2026-12-facebook-guiacademico-fichamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Leitura e fichamento (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-26",
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-12-facebook-guiacademico-objetivos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Objetivos da pesquisa (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2026-12-27",
       "conta": "facebook-guiacademico"
     },
@@ -2591,10 +2591,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
+      "pasta": "2026-12-facebook-guiacademico-hipoteses",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Hipóteses (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-28",
       "conta": "facebook-guiacademico"
@@ -2629,11 +2629,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-12-facebook-guiacademico-capitulo-de-metodo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Capítulo de método (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2026-12-29",
       "conta": "facebook-guiacademico"
     },
@@ -2696,10 +2696,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
+      "pasta": "2026-12-facebook-guiacademico-conclusao",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Conclusão (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2026-12-30",
       "conta": "facebook-guiacademico"
@@ -2734,11 +2734,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-12-facebook-guiacademico-artigo-cientifico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Do TCC ao artigo (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2026-12-31",
       "conta": "facebook-guiacademico"
     },
@@ -2811,10 +2811,10 @@
       "fixa": true
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "pasta": "2026-12-facebook-guiacademico-orientador",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
+      "peca": "Facebook: post único",
       "arquivo": null,
       "data": "2027-01-01",
       "conta": "facebook-guiacademico"
@@ -2849,19 +2849,19 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
+      "pasta": "2026-12-facebook-guiacademico-resumo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Resumo e abstract (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2027-01-02",
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "pasta": "2026-12-facebook-guiacademico-selecao-mestrado",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Projeto para o mestrado (Facebook)",
+      "peca": "Facebook: carrossel",
       "arquivo": null,
       "data": "2027-01-03",
       "conta": "facebook-guiacademico"
@@ -2925,11 +2925,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
+      "pasta": "2026-12-facebook-guiacademico-tabelas-e-graficos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Tabelas e gráficos (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2027-01-04",
       "conta": "facebook-guiacademico"
     },
@@ -2963,10 +2963,10 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-questionario",
+      "pasta": "2026-12-facebook-guiacademico-fichamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Leitura e fichamento (Facebook)",
+      "peca": "Facebook: carrossel",
       "arquivo": null,
       "data": "2027-01-05",
       "conta": "facebook-guiacademico"
@@ -3030,11 +3030,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
+      "pasta": "2026-12-facebook-guiacademico-hipoteses",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Hipóteses (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2027-01-06",
       "conta": "facebook-guiacademico"
     },
@@ -3068,10 +3068,10 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-cronograma",
+      "pasta": "2026-12-facebook-guiacademico-conclusao",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Carrossel",
+      "titulo": "Guia Acadêmico · Conclusão (Facebook)",
+      "peca": "Facebook: carrossel",
       "arquivo": null,
       "data": "2027-01-07",
       "conta": "facebook-guiacademico"
@@ -3135,11 +3135,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
+      "pasta": "2026-12-facebook-guiacademico-orientador",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
+      "peca": "Facebook: carrossel",
+      "arquivo": null,
       "data": "2027-01-08",
       "conta": "facebook-guiacademico"
     },
@@ -3173,20 +3173,20 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "pasta": "2026-11-apresentacao-guiacademico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Carrossel",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel (fixar no perfil)",
       "arquivo": null,
       "data": "2027-01-09",
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "pasta": "2026-11-guiacademico-lancamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-10",
       "conta": "facebook-guiacademico"
     },
@@ -3249,9 +3249,9 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-como-funciona",
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
       "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-11",
@@ -3287,11 +3287,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "pasta": "2026-11-guiacademico-estatistica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-12",
       "conta": "facebook-guiacademico"
     },
@@ -3354,9 +3354,9 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-chamada-guiacademico",
+      "pasta": "2026-11-guiacademico-qualitativa",
       "frente": "guiacademico",
-      "titulo": "Quem escreve a sua pesquisa?",
+      "titulo": "Guia Acadêmico · Análise qualitativa",
       "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-13",
@@ -3392,11 +3392,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-questionario",
+      "pasta": "2026-11-guiacademico-web-scraping",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-14",
       "conta": "facebook-guiacademico"
     },
@@ -3459,9 +3459,9 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-cronograma",
+      "pasta": "2026-11-guiacademico-lancamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
       "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-15",
@@ -3497,20 +3497,20 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "pasta": "2026-11-apresentacao-guiacademico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Vídeo: carrossel animado",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Vídeo: apresentação animada",
       "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-16",
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-como-funciona",
+      "pasta": "2026-11-guiacademico-ia-academica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Vídeo: carrossel animado",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-17",
       "conta": "facebook-guiacademico"
     },
@@ -3573,14 +3573,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
       "frente": "guiacademico",
-      "titulo": "Mestrado e doutorado: análise quantitativa",
-      "peca": "Comercial: vídeo (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-18",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-lancamento",
@@ -3612,14 +3611,13 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "pasta": "2026-11-guiacademico-abnt",
       "frente": "guiacademico",
-      "titulo": "Mestrado e doutorado: análise quantitativa",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-19",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-glossario-modelo-local",
@@ -3680,14 +3678,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-11-guiacademico-estatistica",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Apresentação: carrossel (fixar no perfil) (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Análise estatística",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-20",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-ia-academica",
@@ -3710,14 +3707,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-11-guiacademico-banca",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-21",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
@@ -3778,14 +3774,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-11-guiacademico-qualitativa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Análise qualitativa",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-22",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-abnt",
@@ -3808,24 +3803,22 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-11-guiacademico-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-23",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-11-guiacademico-web-scraping",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Mineração de dados",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-24",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-comparativo-nuvem",
@@ -3886,14 +3879,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Carrossel",
       "arquivo": null,
       "data": "2027-01-25",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-banca",
@@ -3916,14 +3908,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-11-guiacademico-ia-academica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Vídeo: carrossel animado (repetição)",
+      "titulo": "Guia Acadêmico · IA acadêmica",
+      "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-26",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-glossario-rag",
@@ -3984,14 +3975,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Vídeo: apresentação animada (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-27",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-etica",
@@ -4014,14 +4004,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
+      "pasta": "2026-11-guiacademico-abnt",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Formatação ABNT",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-28",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-glossario-ocr",
@@ -4082,14 +4071,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-11-guiacademico-questionario",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-29",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-revisao-sistematica",
@@ -4112,24 +4100,22 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
+      "pasta": "2026-11-guiacademico-banca",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Preparação para a banca",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-01-30",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-11-guiacademico-cronograma",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-01-31",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-material-checklist-lgpd",
@@ -4190,14 +4176,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
+      "pasta": "2026-11-guiacademico-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Mentoria ética",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-01",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-tamanho-da-amostra",
@@ -4220,14 +4205,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-11-guiacademico-comite-de-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-02-02",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-pergunte-inventa",
@@ -4288,14 +4272,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
+      "pasta": "2026-11-guiacademico-revisao-sistematica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-03",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-questionario",
@@ -4318,14 +4301,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-11-guiacademico-como-funciona",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-02-04",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-glossario-anonimizacao",
@@ -4386,14 +4368,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Tamanho da amostra",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-05",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-cronograma",
@@ -4416,24 +4397,22 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
+      "pasta": "2026-11-chamada-guiacademico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Quem escreve a sua pesquisa?",
+      "peca": "Carrossel",
+      "arquivo": null,
       "data": "2027-02-06",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "pasta": "2026-11-guiacademico-questionario",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Questionário e escalas",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-07",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-cerraai-glossario-trecho-consultado",
@@ -4494,14 +4473,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
+      "pasta": "2026-11-guiacademico-cronograma",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Vídeo: carrossel animado (repetição)",
+      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
+      "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-08",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-comite-de-etica",
@@ -4524,14 +4502,13 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-questionario",
+      "pasta": "2026-11-guiacademico-comite-de-etica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Guia Acadêmico · Comitê de Ética",
+      "peca": "Vídeo: carrossel animado",
+      "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-09",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-10-cerra-ai",
@@ -4592,14 +4569,13 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
+      "pasta": "2026-11-guiacademico-como-funciona",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Vídeo: carrossel animado (repetição)",
+      "titulo": "Guia Acadêmico · Como funciona a mentoria",
+      "peca": "Vídeo: carrossel animado",
       "arquivo": "carrossel-animado.mp4",
       "data": "2027-02-10",
-      "conta": "facebook-guiacademico",
-      "repeticao": true
+      "conta": "facebook-guiacademico"
     },
     {
       "pasta": "2026-11-guiacademico-como-funciona",
@@ -4622,11 +4598,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-cronograma",
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Carrossel (repetição)",
-      "arquivo": null,
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Comercial: vídeo (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-11",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -4690,11 +4666,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
+      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Mestrado e doutorado: análise quantitativa",
+      "peca": "Post: carrossel do comercial (repetição)",
+      "arquivo": null,
       "data": "2027-02-12",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -4720,21 +4696,21 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "pasta": "2026-12-facebook-guiacademico-referencial-teorico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Referencial teórico (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-13",
       "conta": "facebook-guiacademico",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "pasta": "2026-12-facebook-guiacademico-citacoes",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Citação e paráfrase (Facebook)",
+      "peca": "Facebook: post único (repetição)",
+      "arquivo": null,
       "data": "2027-02-14",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -4798,10 +4774,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-como-funciona",
+      "pasta": "2026-12-facebook-guiacademico-objetivos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Objetivos da pesquisa (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-15",
       "conta": "facebook-guiacademico",
@@ -4828,11 +4804,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-tamanho-da-amostra",
+      "pasta": "2026-12-facebook-guiacademico-capitulo-de-metodo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Tamanho da amostra",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Capítulo de método (Facebook)",
+      "peca": "Facebook: post único (repetição)",
+      "arquivo": null,
       "data": "2027-02-16",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -4896,10 +4872,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-chamada-guiacademico",
+      "pasta": "2026-12-facebook-guiacademico-artigo-cientifico",
       "frente": "guiacademico",
-      "titulo": "Quem escreve a sua pesquisa?",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Do TCC ao artigo (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-17",
       "conta": "facebook-guiacademico",
@@ -4926,11 +4902,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-questionario",
+      "pasta": "2026-12-facebook-guiacademico-resumo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Questionário e escalas",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Resumo e abstract (Facebook)",
+      "peca": "Facebook: post único (repetição)",
+      "arquivo": null,
       "data": "2027-02-18",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -4994,11 +4970,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-cronograma",
+      "pasta": "2026-12-facebook-guiacademico-selecao-mestrado",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Cronograma de pesquisa",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Projeto para o mestrado (Facebook)",
+      "peca": "Facebook: post único (repetição)",
+      "arquivo": null,
       "data": "2027-02-19",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5024,21 +5000,21 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-comite-de-etica",
+      "pasta": "2026-12-facebook-guiacademico-referencial-teorico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Comitê de Ética",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Referencial teórico (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-02-20",
       "conta": "facebook-guiacademico",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-guiacademico-como-funciona",
+      "pasta": "2026-12-facebook-guiacademico-tabelas-e-graficos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Como funciona a mentoria",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Tabelas e gráficos (Facebook)",
+      "peca": "Facebook: post único (repetição)",
+      "arquivo": null,
       "data": "2027-02-21",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5102,11 +5078,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "pasta": "2026-12-facebook-guiacademico-citacoes",
       "frente": "guiacademico",
-      "titulo": "Mestrado e doutorado: análise quantitativa",
-      "peca": "Comercial: vídeo (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Guia Acadêmico · Citação e paráfrase (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-02-22",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5132,10 +5108,10 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-guiacademico-ga1-analise-quantitativa",
+      "pasta": "2026-12-facebook-guiacademico-fichamento",
       "frente": "guiacademico",
-      "titulo": "Mestrado e doutorado: análise quantitativa",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Guia Acadêmico · Leitura e fichamento (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-23",
       "conta": "facebook-guiacademico",
@@ -5200,10 +5176,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-12-facebook-guiacademico-objetivos",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Apresentação: carrossel (fixar no perfil) (repetição)",
+      "titulo": "Guia Acadêmico · Objetivos da pesquisa (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-02-24",
       "conta": "facebook-guiacademico",
@@ -5230,10 +5206,10 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-12-facebook-guiacademico-hipoteses",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Hipóteses (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-25",
       "conta": "facebook-guiacademico",
@@ -5298,10 +5274,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-12-facebook-guiacademico-capitulo-de-metodo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Capítulo de método (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-02-26",
       "conta": "facebook-guiacademico",
@@ -5328,20 +5304,20 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-12-facebook-guiacademico-conclusao",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Conclusão (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-02-27",
       "conta": "facebook-guiacademico",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-12-facebook-guiacademico-artigo-cientifico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Do TCC ao artigo (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-02-28",
       "conta": "facebook-guiacademico",
@@ -5406,10 +5382,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-12-facebook-guiacademico-orientador",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
+      "peca": "Facebook: post único (repetição)",
       "arquivo": null,
       "data": "2027-03-01",
       "conta": "facebook-guiacademico",
@@ -5436,11 +5412,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-lancamento",
+      "pasta": "2026-12-facebook-guiacademico-resumo",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · O Guia Acadêmico",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Resumo e abstract (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-03-02",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5504,11 +5480,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-apresentacao-guiacademico",
+      "pasta": "2026-12-facebook-guiacademico-selecao-mestrado",
       "frente": "guiacademico",
-      "titulo": "Apresentação institucional · Guia Acadêmico",
-      "peca": "Vídeo: apresentação animada (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Projeto para o mestrado (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-03-03",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5534,10 +5510,10 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-ia-academica",
+      "pasta": "2026-12-facebook-guiacademico-tabelas-e-graficos",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · IA acadêmica",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Tabelas e gráficos (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-03-04",
       "conta": "facebook-guiacademico",
@@ -5602,11 +5578,11 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
+      "pasta": "2026-12-facebook-guiacademico-fichamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Problema de pesquisa",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Leitura e fichamento (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-03-05",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5632,21 +5608,21 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-abnt",
+      "pasta": "2026-12-facebook-guiacademico-hipoteses",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Formatação ABNT",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Hipóteses (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-03-06",
       "conta": "facebook-guiacademico",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-guiacademico-estatistica",
+      "pasta": "2026-12-facebook-guiacademico-conclusao",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise estatística",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Conclusão (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-03-07",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5710,10 +5686,10 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-banca",
+      "pasta": "2026-12-facebook-guiacademico-orientador",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Preparação para a banca",
-      "peca": "Carrossel (repetição)",
+      "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
+      "peca": "Facebook: carrossel (repetição)",
       "arquivo": null,
       "data": "2027-03-08",
       "conta": "facebook-guiacademico",
@@ -5740,11 +5716,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-qualitativa",
+      "pasta": "2026-11-apresentacao-guiacademico",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Análise qualitativa",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Apresentação institucional · Guia Acadêmico",
+      "peca": "Apresentação: carrossel (fixar no perfil) (repetição)",
+      "arquivo": null,
       "data": "2027-03-09",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5808,9 +5784,9 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-etica",
+      "pasta": "2026-11-guiacademico-lancamento",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mentoria ética",
+      "titulo": "Guia Acadêmico · O Guia Acadêmico",
       "peca": "Carrossel (repetição)",
       "arquivo": null,
       "data": "2027-03-10",
@@ -5838,11 +5814,11 @@
       "conta": "guiacademico"
     },
     {
-      "pasta": "2026-11-guiacademico-web-scraping",
+      "pasta": "2026-11-guiacademico-problema-de-pesquisa",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Mineração de dados",
-      "peca": "Vídeo: carrossel animado (repetição)",
-      "arquivo": "carrossel-animado.mp4",
+      "titulo": "Guia Acadêmico · Problema de pesquisa",
+      "peca": "Carrossel (repetição)",
+      "arquivo": null,
       "data": "2027-03-11",
       "conta": "facebook-guiacademico",
       "repeticao": true
@@ -5906,9 +5882,9 @@
       "conta": "cerradofinancas"
     },
     {
-      "pasta": "2026-11-guiacademico-revisao-sistematica",
+      "pasta": "2026-11-guiacademico-estatistica",
       "frente": "guiacademico",
-      "titulo": "Guia Acadêmico · Revisão sistemática",
+      "titulo": "Guia Acadêmico · Análise estatística",
       "peca": "Carrossel (repetição)",
       "arquivo": null,
       "data": "2027-03-12",

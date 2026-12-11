@@ -25,6 +25,8 @@ Regras (pedido do Renato em 28/10):
   Ordem em ORDEM_COMERCIAIS.
 - **Facebook (11/12):** só o Guia Acadêmico, 1 post por dia, todos os dias, a partir de 14/12: os comerciais e depois
   toda a fila do @guiacademico, em ciclo.
+- **Série do Facebook (11/12):** as pastas `facebook-guiacademico-*` (tools/gerar_guiacademico_facebook.py) saem só
+  no Facebook, logo depois dos comerciais: cada tema primeiro como post único e, seis dias depois, como carrossel.
 
 Grava a data da primeira postagem, a conta e a orientação "Postar em..." no info.json de cada campanha, e escreve
 entregas/agenda.json (lido pela aba Agenda da Central). Rode depois dos geradores de série (eles regravam o
@@ -71,6 +73,7 @@ RITMO_TEXTO = ("Agenda de 11/12: a partir de 14/12 cada Instagram posta 2 vezes 
 # Comerciais em vídeo (finalizado/ das gravações): Reel + story no Instagram da marca, o mesmo vídeo no TikTok no
 # mesmo dia e, depois, o carrossel com as cenas do vídeo como post.
 SERIE_COMERCIAL = "Comerciais em vídeo"
+SERIE_FACEBOOK = "Facebook do Guia Acadêmico"  # série que sai só no Facebook
 PECA_IG = "Comercial: Reel + story"
 PECA_POST = "Post: carrossel do comercial"
 PECA_TT = "TikTok: comercial"
@@ -253,6 +256,20 @@ def vagas(conta, desde):
         d += timedelta(days=1)
 
 
+def fila_so_facebook(cs):
+    """Série própria do Facebook: o post único de cada tema e, seis posts depois, o carrossel do mesmo tema."""
+    datas = {c["pasta"]: json.loads((ENTREGAS / c["pasta"] / "info.json").read_text(encoding="utf-8"))["data"] for c in cs}
+    cs = sorted(cs, key=lambda c: datas[c["pasta"]])
+    unicos = [post(c, "Facebook: post único", None) for c in cs if "facebook.png" in c["arquivos"]]
+    carrosseis = [post(c, "Facebook: carrossel", None) for c in cs if "carrossel-01.png" in c["arquivos"]]
+    fila, atraso = [], 6
+    for i, p in enumerate(unicos):
+        fila.append(p)
+        if i >= atraso and i - atraso < len(carrosseis):
+            fila.append(carrosseis[i - atraso])
+    return fila + carrosseis[max(0, len(unicos) - atraso):]
+
+
 def ordenar_comerciais(cs, ordem):
     pos = {v: i for i, v in enumerate(ordem)}
     return sorted(cs, key=lambda c: pos.get(c["id"], len(ordem)))
@@ -265,7 +282,8 @@ def main():
     estreantes = {f: [c for c in todas if c["frente"] == f] for f in ESTREIAS}
     todas = [c for c in todas if c["frente"] not in ESTREIAS]
     comerciais = [c for c in todas if c["serie"] == SERIE_COMERCIAL]
-    todas = [c for c in todas if c["serie"] != SERIE_COMERCIAL]
+    so_facebook = [c for c in todas if c["serie"] == SERIE_FACEBOOK]
+    todas = [c for c in todas if c["serie"] not in (SERIE_COMERCIAL, SERIE_FACEBOOK)]
     fixas = [c for c in todas if data_fixa(c["pasta"])]
     apresentacoes = [c for c in todas if "-apresentacao-" in c["pasta"] and not data_fixa(c["pasta"])]
     cs = [c for c in todas if not data_fixa(c["pasta"]) and c not in apresentacoes]
@@ -346,6 +364,7 @@ def main():
     # Facebook do Guia Acadêmico: todo dia, os comerciais e depois a fila inteira da conta, em ciclo
     fb_fila = [post(c, PECA_IG.replace("Reel + story", "vídeo"), "video-vertical.mp4") for c in com_ig["guiacademico"]] + \
         [post(c, PECA_POST) for c in com_ig["guiacademico"] if "carrossel-01.png" in c["arquivos"]] + \
+        fila_so_facebook(so_facebook) + \
         [{**p, "peca": p["peca"].replace("Reel", "Vídeo").replace(" + story", "")} for p in filas["guiacademico"]]
     facebook = []
     for i, d in enumerate(vagas(FACEBOOK["id"], RITMO_DESDE)):
@@ -389,16 +408,16 @@ def main():
             continue
         info = json.loads(arq.read_text(encoding="utf-8"))
         ig = [p for p in ps if p["conta"] not in EXTRAS]
-        conta = next(c for c in CONTAS if c["id"] == (ig or ps)[0]["conta"])
+        conta = next(c for c in CONTAS + TIKTOKS + [FACEBOOK] if c["id"] == (ig or ps)[0]["conta"])  # a série do Facebook só tem Facebook
         if any(p["data"] >= corte for p in ps):
             quando = "; ".join(f"{date.fromisoformat(p['data']).strftime('%d/%m')} no {nomes[p['conta']]} ({p['peca'].lower()})" for p in ps)
             texto = f"Postar em {quando}. {RITMO_TEXTO}"
         else:
             quando = "; ".join(f"{date.fromisoformat(p['data']).strftime('%d/%m')} ({p['peca'].lower()})" for p in ps) if len(ps) > 1 \
                 else date.fromisoformat(ps[0]["data"]).strftime("%d/%m")
-            texto = f"Postar em {quando} no {conta['arroba']} (agenda de 30/10, a partir de 31/10: de 1 a 2 posts por dia em cada conta)."
+            texto = f"Postar em {quando} no {nomes[conta['id']]} (agenda de 30/10, a partir de 31/10: de 1 a 2 posts por dia em cada conta)."
         info["data"] = ps[0]["data"]
-        info["conta"] = conta["arroba"]
+        info["conta"] = nomes[conta["id"]]
         info["orientacoes"] = [texto] + [o for o in info.get("orientacoes", []) if not o.startswith("Postar em")]
         arq.write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

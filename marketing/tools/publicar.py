@@ -36,6 +36,7 @@ REGRAS = [
     ("comercial-cerraai-", "cerraai", "Comerciais em vídeo"),
     ("comercial-cerraclass-", "cerraclass", "Comerciais em vídeo"),
     ("comercial-guiacademico-", "guiacademico", "Comerciais em vídeo"),
+    ("facebook-guiacademico-", "guiacademico", "Facebook do Guia Acadêmico"),
     ("chamada-tech", "tech", "Chamada 15s"),
     ("chamada-contabilidade", "contabilidade", "Chamada 15s"),
     ("chamada-credito", "credito", "Chamada 15s"),
