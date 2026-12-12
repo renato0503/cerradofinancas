@@ -32,5 +32,7 @@ exclude:
   - marketing/dados
   # Propostas comerciais (valores de clientes): uso interno, nunca publicar
   - marketing/propostas
+  # Carrossel animado: saiu da agenda em 12/12/2026. Fica no repositório, mas fora do site (o limite do Pages é 1 GB).
+  - marketing/entregas/*/carrossel-animado.mp4
   # Documentos da parceria LS (portfólio e comissionamento): uso interno, não publicar
   - PortfolioParceriaLS

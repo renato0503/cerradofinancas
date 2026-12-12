@@ -90,12 +90,25 @@ def classificar(nome):
 # extensoes que ficam de fora do .zip (peso alto, baixa pela pagina)
 FORA_DO_ZIP = {".mp4", ".webm", ".mov"}
 
+# O carrossel animado saiu da Central em 12/12/2026: o post estático é o carrossel, e o vídeo é um comercial.
+# O arquivo continua no repositório, mas o _config.yml não o publica (libera uns 150 MB do limite de 1 GB do Pages).
+ANIMADO = "carrossel-animado.mp4"
+# Os dois que já estavam na agenda congelada (12 e 13/12) seguem no ar com o nome carrossel-em-video.mp4.
+
+
+def sem_animado(orientacoes):
+    """Tira das orientações o que fala do carrossel animado."""
+    limpas = [o.replace(", no lugar do carrossel, ou o carrossel-animado.mp4 como vídeo", ", no lugar do carrossel") for o in orientacoes]
+    return [o for o in limpas if ANIMADO not in o]
+
 
 def publicar_pasta(pasta: Path):
     info = json.loads((pasta / "info.json").read_text(encoding="utf-8"))
     arquivos, legendas = [], []
     for f in sorted(pasta.iterdir()):
         if f.name in ("info.json",) or f.suffix == ".zip":
+            continue
+        if f.name == ANIMADO:
             continue
         if f.name.startswith("legenda-") and f.suffix == ".txt":
             legendas.append({
@@ -116,6 +129,7 @@ def publicar_pasta(pasta: Path):
             if f.suffix != ".zip" and f.name != "info.json" and f.suffix.lower() not in FORA_DO_ZIP:
                 z.write(f, f.name)
 
+    info["orientacoes"] = sem_animado(info.get("orientacoes", []))
     frente, serie = classificar(pasta.name)
     serie = info.pop("serie", None) or serie  # o gerador pode informar a série no info.json
     imagens = [a["nome"] for a in arquivos if a["tipo"] == "imagem"]

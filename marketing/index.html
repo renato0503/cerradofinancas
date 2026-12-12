@@ -82,9 +82,6 @@
     .redes.escolhida .rede:not([aria-pressed="true"]) { opacity: .45; }
     .redes.escolhida .rede[aria-pressed="true"] { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--azul); }
     .escolha { text-align: center; color: var(--muted); font-weight: 700; margin: 6px 0 30px; }
-    .post .thumb { position: relative; width: 38px; flex: none; }
-    .post .thumb img { display: block; }
-    .post .thumb i { position: absolute; inset: auto 3px 3px auto; width: 15px; height: 15px; border-radius: 50%; background: rgba(0, 0, 0, .65); color: #fff; font-size: 8px; font-style: normal; display: flex; align-items: center; justify-content: center; }
     .semana { margin-bottom: 26px; }
     .semana h2 { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin-bottom: 10px; }
     .semana.atual h2 { color: var(--verde); }
@@ -105,11 +102,26 @@
     .dia-linha.hoje .dia { color: var(--verde); }
     .celula { background: #fff; border: 1px solid var(--borda); border-top: 3px solid var(--cor); border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 4px; min-height: 64px; }
     .rot-conta { display: none; font-size: .72rem; font-weight: 900; color: var(--azul); }
-    .post { display: grid; grid-template-columns: 38px 1fr; gap: 9px; align-items: center; text-align: left; border: 0; background: none; cursor: pointer; padding: 4px; border-radius: 8px; font: inherit; color: var(--texto); }
-    .post img, .post .ico { width: 38px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 5px; background: #0b1324; }
-    .post .ico { display: flex; align-items: center; justify-content: center; color: #fff; font-size: .8rem; }
-    .post strong { display: block; font-size: .8rem; font-weight: 800; line-height: 1.3; }
-    .post small { display: block; font-size: .7rem; color: var(--muted); margin-top: 2px; }
+    .post { display: flex; flex-direction: column; gap: 8px; padding: 6px; border-radius: 10px; }
+    .post + .post { border-top: 1px solid var(--borda); border-radius: 0; margin-top: 4px; padding-top: 12px; }
+    .post-abrir { display: grid; grid-template-columns: 62px 1fr; gap: 10px; align-items: start; text-align: left; border: 0; background: none; cursor: pointer; padding: 0; font: inherit; color: var(--texto); }
+    .post-abrir:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; border-radius: 6px; }
+    .post .thumb { position: relative; display: block; width: 62px; }
+    .post .thumb img { width: 62px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 7px; background: #0b1324; display: block; }
+    .post .thumb.video img { aspect-ratio: 9 / 16; }
+    .post .thumb i { position: absolute; right: 4px; bottom: 4px; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 0, 0, .68); color: #fff; font-size: 9px; font-style: normal; display: flex; align-items: center; justify-content: center; }
+    .post .ico { width: 62px; aspect-ratio: 4 / 5; border-radius: 7px; background: #0b1324; display: flex; align-items: center; justify-content: center; color: #fff; }
+    .tipo { display: inline-block; font-size: .64rem; font-weight: 900; letter-spacing: .5px; text-transform: uppercase; border-radius: 5px; padding: 3px 6px; margin-bottom: 5px; background: #e0e7ff; color: #1e3a8a; }
+    .tipo.video { background: #dcfce7; color: #14532d; }
+    .tipo.cartoon { background: #fef3c7; color: #78350f; }
+    .post strong { display: block; font-size: .84rem; font-weight: 800; line-height: 1.3; }
+    .post small { display: block; font-size: .72rem; color: var(--muted); margin-top: 3px; line-height: 1.35; }
+    .copy { font-size: .78rem; line-height: 1.5; color: #475569; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+    .post-acoes { display: flex; gap: 6px; flex-wrap: wrap; }
+    .mini { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--borda); background: #fff; color: var(--azul); font-family: inherit; font-size: .75rem; font-weight: 800; text-decoration: none; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none; }
+    .mini:active { transform: scale(.97); }
+    .mini.copiar { background: var(--azul); border-color: var(--azul); color: #fff; }
+    .ok, .mini.ok { background: var(--verde) !important; border-color: var(--verde) !important; color: #fff !important; }
     .falta { font-size: .76rem; font-weight: 800; color: #b45309; background: #fffbeb; border: 1px dashed #f59e0b; border-radius: 8px; padding: 10px; text-align: center; margin: auto 0; }
     .sem { color: var(--muted); text-align: center; margin: auto 0; }
     @media (max-width: 760px) {
@@ -205,6 +217,10 @@
     .desc { color: #475569; line-height: 1.6; margin-bottom: 16px; }
     .det-acoes { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
     .orient { background: #f8fafc; border: 1px solid var(--borda); border-radius: 12px; padding: 14px 18px 14px 34px; margin-bottom: 22px; color: #334155; font-size: .92rem; line-height: 1.6; }
+    .postar { border: 2px solid var(--azul); border-radius: 16px; padding: 16px; margin-bottom: 22px; }
+    .postar > h3 { font-size: 1.02rem; font-weight: 900; color: var(--azul); margin-bottom: 12px; }
+    .postar .grade { margin-bottom: 14px; }
+    details.resto > summary { cursor: pointer; font-weight: 800; color: var(--azul); padding: 12px 0; margin-bottom: 8px; }
     .secao-titulo { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 6px 0 12px; }
     .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 14px; align-items: start; margin-bottom: 24px; }
     .arquivo { border: 1px solid var(--borda); border-radius: 12px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
@@ -221,7 +237,7 @@
     .legendas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
     .legenda { border: 1px solid var(--borda); border-radius: 12px; display: flex; flex-direction: column; }
     .legenda header { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px 9px 16px; border-bottom: 1px solid var(--borda); font-weight: 800; color: var(--azul); }
-    .legenda pre { font-family: inherit; white-space: pre-wrap; word-break: break-word; font-size: .87rem; line-height: 1.6; color: #334155; padding: 14px 16px; max-height: 320px; overflow: auto; }
+    .legenda pre { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; font-family: inherit; white-space: pre-wrap; word-break: break-word; font-size: .87rem; line-height: 1.6; color: #334155; padding: 14px 16px; max-height: 320px; overflow: auto; }
     .btn-copiar { padding: 7px 12px; font-size: .8rem; }
 
     @media (max-width: 680px) {
@@ -234,7 +250,9 @@
     @media (hover: hover) and (pointer: fine) {
       .aba:hover { background: var(--fundo); color: var(--texto); }
       .rede:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(15, 23, 42, .6); }
-      .post:hover { background: var(--fundo); }
+      .post-abrir:hover strong { text-decoration: underline; }
+      .mini:hover { border-color: var(--azul); }
+      .mini.copiar:hover { background: var(--verde); }
       .fmt .baixar a:hover { border-color: var(--azul); }
       .card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(15, 23, 42, .09); }
       .btn-ouro:hover { background: #ffd733; }
@@ -243,8 +261,8 @@
       .fechar:hover { background: var(--borda); }
     }
     /* resposta no toque (vale para mouse e dedo) */
-    .post, .card, .rede, .chip, .aba .ico { transition: transform .12s ease-out, background .15s ease, box-shadow .18s ease, opacity .18s ease; }
-    .post:active, .card:active, .chip:active { transform: scale(.98); }
+    .card, .rede, .chip, .mini, .aba .ico { transition: transform .12s ease-out, background .15s ease, box-shadow .18s ease, opacity .18s ease; }
+    .card:active, .chip:active { transform: scale(.98); }
     .rede:active { transform: scale(.985); }
     @media (pointer: coarse) { .busca { font-size: 16px; } }
 
@@ -275,6 +293,7 @@
       main.container { padding-top: 18px; padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
       .intro { font-size: .92rem; margin-bottom: 16px; }
       .aviso-copia { bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+      dialog .aviso-copia { bottom: calc(18px + env(safe-area-inset-bottom, 0px)); }
 
       /* agenda: escolha da rede em lista; depois de escolher, vira um seletor fixo no topo */
       .redes { gap: 10px; margin-bottom: 18px; }
@@ -302,10 +321,12 @@
       .celula.vazia { display: none; }
       .uma-conta .rot-conta { display: none; }
       .celula { padding: 6px; }
-      .post { grid-template-columns: 46px 1fr; min-height: 56px; gap: 11px; }
-      .post .thumb, .post img, .post .ico { width: 46px; }
-      .post strong { font-size: .86rem; }
-      .post small { font-size: .74rem; }
+      .post-abrir { grid-template-columns: 84px 1fr; gap: 12px; }
+      .post .thumb, .post .thumb img, .post .ico { width: 84px; }
+      .post strong { font-size: .95rem; }
+      .post small { font-size: .78rem; }
+      .copy { font-size: .86rem; -webkit-line-clamp: 4; }
+      .post-acoes .mini { flex: 1 1 0; min-height: 44px; font-size: .84rem; }
 
       /* chips de filtro: uma linha que desliza */
       .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px 20px; padding: 0 16px 4px; scrollbar-width: none; overscroll-behavior-x: contain; }
@@ -335,7 +356,8 @@
       .orient { padding-left: 28px; font-size: .88rem; }
       .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .legenda pre { max-height: none; }
-      .btn-copiar { min-height: 40px; padding: 8px 16px; }
+      .btn-copiar { min-height: 44px; padding: 8px 18px; font-size: .9rem; }
+      .postar { padding: 14px; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
   </style>
@@ -390,19 +412,19 @@
     <section class="vista" id="v-como-usar" hidden>
       <h2 class="h-sec">Passo a passo para postar</h2>
       <div class="passos">
-        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico, 2 posts por conta na segunda, quarta e sexta; domingo só data comemorativa), <strong>TikTok</strong> (Cerrado Tech e Guia Acadêmico, o mesmo vídeo do Reel no mesmo dia) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Os comerciais em vídeo saem como Reel e story, e o carrossel com as cenas do vídeo sai depois como post. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
-        <div class="passo"><b>2</b><h3>Abra a campanha</h3><p>Clique na campanha. Leia as <strong>orientações</strong> no topo: dia, rede, ordem dos slides e o link do story.</p></div>
+        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico: na segunda, quarta e sexta, um carrossel e um vídeo por conta; domingo só data comemorativa), <strong>TikTok</strong> (Cerrado Tech e Guia Acadêmico, o mesmo vídeo do Reel no mesmo dia) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Cada post já mostra a capa, o começo do texto e o botão de copiar a legenda. Os vídeos saem como Reel e story e alternam comerciais gravados ou 3D com cartoons 2D; se não houver vídeo novo no dia, saem dois carrosséis. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
+        <div class="passo"><b>2</b><h3>Abra o post</h3><p>Clique no post. No topo, o quadro <strong>O que postar</strong> traz só as peças e a legenda daquele dia e daquela rede. As <strong>orientações</strong> (ordem dos slides, link do story) e o resto da campanha vêm logo abaixo.</p></div>
         <div class="passo"><b>3</b><h3>Baixe as peças</h3><p><strong>Baixar pacote (.zip)</strong> traz todas as imagens e legendas. Os vídeos (.mp4) baixam um a um, no botão de cada vídeo.</p></div>
-        <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Clique em <strong>Copiar</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
+        <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Toque em <strong>Copiar legenda</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
       </div>
 
       <h2 class="h-sec">O que é cada arquivo</h2>
       <dl class="glossario">
         <div><dt>carrossel-01 a 06.png</dt><dd>Os slides do carrossel do feed (1080×1350). Poste na ordem dos números.</dd></div>
         <div><dt>story.png</dt><dd>O story (1080×1920). Adicione o sticker de link indicado nas orientações.</dd></div>
-        <div><dt>facebook.png</dt><dd>A arte única do Facebook (1080×1350), no lugar do carrossel. Vai com a legenda do Facebook, que já traz o link do WhatsApp clicável; no lugar dela, o carrossel-animado.mp4 pode ir como vídeo.</dd></div>
-        <div><dt>carrossel-animado.mp4</dt><dd>Os mesmos slides do carrossel em vídeo, com trilha. É o vídeo padrão das campanhas novas: use em Reels e no feed.</dd></div>
-        <div><dt>video-vertical.mp4 / video-16x9.mp4</dt><dd>Vídeos extras: o vertical vai para Reels, Stories e TikTok; o 16:9, para YouTube, LinkedIn e site.</dd></div>
+        <div><dt>facebook.png</dt><dd>A arte única do Facebook (1080×1350), no lugar do carrossel. Vai com a legenda do Facebook, que já traz o link do WhatsApp clicável.</dd></div>
+        <div><dt>video-vertical.mp4 / video-9x16.mp4</dt><dd>O vídeo do dia (1080×1920): vai para Reels, Stories e TikTok. O selo <b>Cartoon 2D</b> marca a versão em desenho; os outros são gravados ou em 3D. O video-16x9.mp4, quando existe, é para YouTube, LinkedIn e site.</dd></div>
+        <div><dt>capa-9x16.png</dt><dd>A capa do vídeo. Escolha essa imagem como capa do Reel e do TikTok na hora de postar.</dd></div>
         <div><dt>reel-*.mp4</dt><dd>Reels das primeiras campanhas (outubro).</dd></div>
         <div><dt>Legendas</dt><dd>Textos prontos por rede (Instagram, LinkedIn e Facebook), com hashtags. A do Facebook usa o link do WhatsApp que vira clicável. Ficam dentro de cada campanha e também no .zip.</dd></div>
         <div><dt>cartao-v1-90x50mm.pdf</dt><dd>Aba Formatos. Cartão de visita pronto para a gráfica: página 1 é a frente, página 2 é o verso. Tem 3 mm de sangria em cada lado (o arquivo mede 96 x 56 mm e o corte fica em 90 x 50 mm). O "88x48mm" é o mesmo cartão no tamanho 8,8 x 4,8 cm.</dd></div>
@@ -468,16 +490,59 @@
     const casa = c => !termo || normal(`${c.titulo} ${c.descricao} ${c.serie} ${frenteDe(c).nome} ${c.pasta}`).includes(termo);
 
     function aviso(texto) {
-      const a = document.getElementById('aviso-copia');
+      const a = document.getElementById('aviso-copia'), dlg = document.getElementById('detalhe');
+      // com a campanha aberta, o aviso precisa estar dentro do <dialog>: fora dele, fica escondido atrás da janela
+      (dlg.open ? dlg : document.body).append(a);
       a.textContent = texto;
+      void a.offsetWidth;
       a.classList.add('on');
       clearTimeout(aviso.t);
-      aviso.t = setTimeout(() => a.classList.remove('on'), 1600);
+      aviso.t = setTimeout(() => a.classList.remove('on'), 2200);
     }
 
-    async function copiar(texto, msg) {
-      try { await navigator.clipboard.writeText(texto); aviso(msg); }
-      catch { aviso('Não deu para copiar: selecione e copie'); }
+    // plano B para navegadores que bloqueiam a área de transferência (páginas abertas dentro do WhatsApp, Instagram etc.)
+    function copiarAntigo(texto) {
+      const dlg = document.getElementById('detalhe');
+      const t = document.createElement('textarea');
+      t.value = texto;
+      t.readOnly = true;  // não abre o teclado
+      t.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:.01;font-size:16px';
+      (dlg.open ? dlg : document.body).append(t);  // com o <dialog> aberto, o que está fora dele não recebe foco
+      t.focus({ preventScroll: true });
+      t.select();
+      t.setSelectionRange(0, texto.length);
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      t.remove();
+      return ok;
+    }
+
+    async function copiar(texto, msg, botao, bloco) {
+      let ok = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        // alguns navegadores embutidos nunca respondem: não espera mais que 700 ms
+        ok = await Promise.race([navigator.clipboard.writeText(texto).then(() => true, () => false), new Promise(f => setTimeout(f, 700, false))]);
+      }
+      if (!ok) ok = copiarAntigo(texto);
+      if (ok) {
+        aviso(msg);
+        if (botao) {
+          const antes = botao.dataset.rotulo || (botao.dataset.rotulo = botao.textContent);
+          botao.textContent = '✓ Copiado';
+          botao.classList.add('ok');
+          clearTimeout(botao._t);
+          botao._t = setTimeout(() => { botao.textContent = antes; botao.classList.remove('ok'); }, 2200);
+        }
+        return;
+      }
+      if (bloco) {  // último recurso: deixa o texto selecionado, é só tocar em Copiar no menu do celular
+        const faixa = document.createRange();
+        faixa.selectNodeContents(bloco);
+        const sel = getSelection();
+        sel.removeAllRanges();
+        sel.addRange(faixa);
+      }
+      aviso(bloco ? 'Texto selecionado: toque em Copiar' : 'Abra o post e segure o texto para copiar');
     }
 
     function tagFrente(c) {
@@ -490,16 +555,52 @@
     const nomeDia = d => `${semanaDias[d.getDay()]}, ${d.getDate()} ${meses[d.getMonth()]}`;
     const isoDe = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
-    function botaoPost(p) {
+    const redeDe = conta => (agenda.contas.find(x => x.id === conta) || {}).rede || 'instagram';
+
+    // a legenda certa para o post: depende da rede e de ser vídeo ou carrossel
+    function legendaDo(c, p) {
+      const ordem = { tiktok: ['tiktok', 'reel'], facebook: ['facebook', p.arquivo ? 'reel' : 'post'], instagram: [p.arquivo ? 'reel' : 'post'] }[redeDe(p.conta)];
+      for (const n of [...ordem, 'instagram', 'post', 'reel']) {
+        const l = c.legendas.find(x => x.arquivo === `legenda-${n}.txt`);
+        if (l) return l;
+      }
+      return null;
+    }
+
+    // só os arquivos que vão ao ar neste post
+    function pecasDo(c, p) {
+      const nomes = c.arquivos.map(a => a.nome);
+      const por = re => c.arquivos.filter(a => re.test(a.nome));
+      if (p.arquivo) return c.arquivos.filter(a => a.nome === p.arquivo || a.nome === 'capa-9x16.png').sort((a, b) => (b.tipo === 'video') - (a.tipo === 'video'));
+      if (redeDe(p.conta) === 'facebook' && /único/.test(p.peca) && nomes.includes('facebook.png')) return por(/^facebook\.png$/);
+      const imagens = por(/^(carrossel-\d+|stories-\d+|post)\.png$/);
+      return redeDe(p.conta) === 'facebook' ? imagens : imagens.concat(por(/^story\.png$/));
+    }
+
+    function tipoDo(p) {
+      if (p.arquivo) return p.formato === '2D' ? ['cartoon', 'Cartoon 2D'] : ['video', 'Vídeo'];
+      return ['', /único|comemorativa/.test(p.peca) ? 'Post' : /Stories/.test(p.peca) ? 'Stories' : 'Carrossel'];
+    }
+
+    function cartaoPost(p) {
       const c = campanhas.find(x => x.pasta === p.pasta);
-      // vídeo: a capa 9:16 do vídeo, se a campanha tiver; senão, a capa da campanha
-      const capa9 = p.arquivo && c && c.arquivos.some(a => a.nome === 'capa-9x16.png') ? base + c.pasta + '/capa-9x16.png' : '';
-      const capa = capa9 || (c ? capaUrl(c) : '');
-      const imagem = capa ? el('span', { class: 'thumb' }, el('img', { src: capa, alt: '', loading: 'lazy' }), p.arquivo ? el('i', { text: '▶' }) : null)
+      const pecas = c ? pecasDo(c, p) : [];
+      const img = pecas.find(a => a.tipo === 'imagem');
+      const capa = img ? base + c.pasta + '/' + img.nome : c ? capaUrl(c) : '';
+      const [classe, tipo] = tipoDo(p);
+      const imagem = capa ? el('span', { class: 'thumb' + (p.arquivo ? ' video' : '') }, el('img', { src: capa, alt: p.arquivo ? 'Capa do vídeo' : 'Primeiro slide', loading: 'lazy' }), p.arquivo ? el('i', { text: '▶' }) : null)
         : el('span', { class: 'ico', text: p.arquivo ? '▶' : '▦' });
-      return el('button', { class: 'post', type: 'button', onclick: () => abrir(p.pasta), title: p.titulo },
-        imagem,
-        el('span', {}, el('strong', { text: p.titulo }), el('small', { text: `${p.peca} · ${(FRENTES[p.frente] || {}).nome || ''}` })));
+      const l = c && legendaDo(c, p);
+      const acoes = el('div', { class: 'post-acoes' });
+      if (l) acoes.append(el('button', { class: 'mini copiar', type: 'button', text: 'Copiar legenda', onclick: e => copiar(l.texto.trim(), 'Legenda copiada', e.currentTarget) }));
+      if (p.arquivo && c) acoes.append(el('a', { class: 'mini', href: base + c.pasta + '/' + p.arquivo, download: `${c.pasta}.mp4`, text: 'Baixar vídeo' }));
+      else if (c) acoes.append(el('button', { class: 'mini', type: 'button', text: 'Ver peças', onclick: () => abrir(p.pasta, p) }));
+      return el('div', { class: 'post' },
+        el('button', { class: 'post-abrir', type: 'button', onclick: () => abrir(p.pasta, p) },
+          imagem,
+          el('span', {}, el('span', { class: 'tipo ' + classe, text: tipo }), el('strong', { text: p.titulo }), el('small', { text: `${p.peca} · ${(FRENTES[p.frente] || {}).nome || ''}` }))),
+        l ? el('p', { class: 'copy', text: l.texto.trim().replace(/\s+/g, ' ') }) : null,
+        acoes);
     }
 
     function renderAgenda() {
@@ -557,12 +658,12 @@
       box.append(legenda);
 
       const INTRO = {
-        instagram: 'Cada Instagram posta <b>2 vezes na segunda, quarta e sexta</b>; domingo só tem data comemorativa. Os comerciais saem como <b>Reel e story</b>, e o carrossel com as cenas do vídeo sai depois, como post. Quando o conteúdo novo de uma conta acaba, os posts se repetem (marcados como <b>repetição</b>).',
-        tiktok: 'O TikTok posta <b>no mesmo dia o mesmo vídeo do Reel</b>: suba o arquivo do comercial nas duas redes. Use a legenda de TikTok da campanha.',
-        facebook: 'O Facebook é só do <b>Guia Acadêmico</b>, com <b>1 post por dia</b>: o comercial, o carrossel dele e depois os cadernos de método, em ciclo.',
+        instagram: 'Na <b>segunda, quarta e sexta</b>, cada Instagram posta <b>um carrossel e um vídeo</b> (Reel e story); sem vídeo novo, saem dois carrosséis. Domingo só tem data comemorativa. Quando o conteúdo novo de uma conta acaba, os posts se repetem (marcados como <b>repetição</b>).',
+        tiktok: 'O TikTok posta <b>no mesmo dia o mesmo vídeo do Reel</b>: suba o mesmo arquivo nas duas redes, com a capa indicada. A legenda daqui já é a do TikTok.',
+        facebook: 'O Facebook é só do <b>Guia Acadêmico</b>, com <b>1 post por dia</b>: quase sempre um carrossel ou post único; os dois vídeos da marca entram uma vez por ciclo.',
       };
       document.getElementById('intro-agenda').innerHTML =
-        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. ${INTRO[redeAgenda] || ''} Só aparecem os dias com post. Clique num post para abrir a campanha.`;
+        `Hoje é <b>${hoje.getDate()} de ${meses[hoje.getMonth()]}</b>. ${INTRO[redeAgenda] || ''} Só aparecem os dias com post. Copie a legenda aqui mesmo ou clique no post para ver as peças.`;
 
       const cab = el('div', { class: 'cal-cab' }, el('span'));
       contas.forEach(ct => cab.append(el('span', { style: `--cor: ${ct.cor}`, text: ct.arroba })));
@@ -588,7 +689,7 @@
         contas.forEach(ct => {
           const ps = doDia.filter(p => p.conta === ct.id);
           const cel = el('div', { class: 'celula', style: `--cor: ${ct.cor}` }, el('span', { class: 'rot-conta', text: ct.arroba }));
-          if (ps.length) ps.forEach(p => cel.append(botaoPost(p)));
+          if (ps.length) ps.forEach(p => cel.append(cartaoPost(p)));
           else if (folga(ct, d, iso) || iso >= (ritmo.desde || '')) { cel.classList.add('vazia'); cel.append(el('span', { class: 'sem', text: '—' })); }
           else cel.append(el('span', { class: termo ? 'sem' : 'falta', text: termo ? '—' : 'Falta conteúdo' }));
           linha.append(cel);
@@ -734,7 +835,11 @@
     /* ---------- detalhe ---------- */
     function previa(c, a) {
       const url = base + c.pasta + '/' + a.nome;
-      if (a.tipo === 'video') return el('video', { src: url + '#t=1.5', controls: '', muted: '', playsinline: '', preload: 'metadata' });
+      if (a.tipo === 'video') {
+        // vertical com capa: mostra a capa e só carrega o vídeo no play
+        const capa = /vertical|9x16/.test(a.nome) && !/extra|lancamento/.test(a.nome) && c.arquivos.some(x => x.nome === 'capa-9x16.png');
+        return el('video', { src: capa ? url : url + '#t=1.5', controls: '', playsinline: '', preload: capa ? 'none' : 'metadata', ...(capa ? { poster: base + c.pasta + '/capa-9x16.png', style: 'aspect-ratio: 9 / 16' } : {}) });
+      }
       if (a.tipo === 'documento') return el('a', { class: 'pdf', href: url, target: '_blank', rel: 'noopener' }, el('b', { text: 'PDF' }), el('span', { text: 'Abrir o documento' }));
       if (a.tipo === 'lottie') {
         const box = el('div', { class: 'lottie' });
@@ -744,58 +849,81 @@
       return el('a', { href: url, target: '_blank', rel: 'noopener' }, el('img', { src: url, alt: a.nome, loading: 'lazy' }));
     }
 
-    function cardArquivo(c, a) {
+    function cardArquivo(c, a, rotulo) {
       const url = base + c.pasta + '/' + a.nome;
       return el('div', { class: 'arquivo' }, el('div', { class: 'previa' }, previa(c, a)),
-        el('div', { class: 'meta' }, el('span', { text: `${a.nome} · ${tamanho(a.kb)}`, title: a.nome }), el('a', { href: url, download: a.nome, text: 'Baixar' })));
+        el('div', { class: 'meta' }, el('span', { text: `${rotulo || a.nome} · ${tamanho(a.kb)}`, title: a.nome }), el('a', { href: url, download: a.nome, text: 'Baixar' })));
     }
 
-    function cardLegenda(l) {
+    function cardLegenda(l, rotulo) {
+      const pre = el('pre', { text: l.texto.trim() });
       return el('div', { class: 'legenda' },
-        el('header', {}, el('span', { text: l.rede }),
-          el('button', { class: 'btn btn-azul btn-copiar', type: 'button', text: 'Copiar', onclick: () => copiar(l.texto, `Legenda do ${l.rede} copiada`) })),
-        el('pre', { text: l.texto }));
+        el('header', {}, el('span', { text: rotulo || l.rede }),
+          el('button', { class: 'btn btn-azul btn-copiar', type: 'button', text: 'Copiar legenda', onclick: e => copiar(l.texto.trim(), 'Legenda copiada', e.currentTarget, pre) })),
+        pre);
     }
 
-    function abrir(pasta) {
-      if (location.hash !== '#c=' + pasta) { history.pushState(null, '', '#c=' + pasta); }
-      mostrarDetalhe(pasta);
+    // #c=<pasta> abre a campanha; #c=<pasta>~<conta>~<data> abre o post daquele dia, com o quadro "O que postar"
+    function abrir(pasta, p) {
+      const h = '#c=' + pasta + (p ? `~${p.conta}~${p.data}` : '');
+      if (location.hash !== h) history.pushState(null, '', h);
+      mostrarDetalhe(h.slice(3));
+    }
+
+    function quadroPostar(c, p) {
+      const pecas = pecasDo(c, p), l = legendaDo(c, p);
+      const video = p.arquivo && pecas.some(a => a.nome === p.arquivo);
+      const grade = el('div', { class: 'grade' });
+      pecas.forEach(a => grade.append(cardArquivo(c, a, video ? (a.tipo === 'video' ? 'Vídeo' : 'Capa') : '')));
+      const conta = agenda.contas.find(x => x.id === p.conta) || {};
+      return el('section', { class: 'postar' },
+        el('h3', { text: `O que postar · ${nomeDia(dataLocal(p.data))}, ${{ instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook' }[conta.rede]} ${conta.arroba}` }),
+        grade, l ? cardLegenda(l, 'Texto da postagem') : null);
     }
 
     function quando(c) {
       const ps = agenda ? agenda.posts.filter(p => p.pasta === c.pasta) : [];
       if (!ps.length) return `Sem data na agenda · ${c.serie}`;
       const conta = agenda.contas.find(x => x.id === ps[0].conta);
-      return (conta ? conta.arroba + ' · ' : '') + ps.map(p => `${p.peca} em ${dataBR(p.data)}`).join(' · ');
+      const iso = isoDe(hoje), futuros = ps.filter(p => p.data >= iso);
+      return (conta ? conta.arroba + ' · ' : '') + (futuros.length ? futuros : ps.slice(-1)).slice(0, 3).map(p => `${p.peca} em ${dataBR(p.data)}`).join(' · ');
     }
 
-    function mostrarDetalhe(pasta) {
+    function mostrarDetalhe(alvo) {
+      const [pasta, idConta, dia] = alvo.split('~');
+      const p = agenda && idConta ? agenda.posts.find(x => x.pasta === pasta && x.conta === idConta && x.data === dia) : null;
       const c = campanhas.find(x => x.pasta === pasta);
       const dlg = document.getElementById('detalhe');
       if (!c) return;
+      document.body.append(document.getElementById('aviso-copia'));  // pode estar dentro do dialog
       dlg.innerHTML = '';
       const meta = frenteDe(c);
       dlg.append(el('div', { class: 'det-cab' },
         el('div', {}, tagFrente(c), el('h2', { id: 'det-titulo', text: c.titulo }),
-          el('p', { class: 'quando', text: quando(c) })),
+          el('p', { class: 'quando', text: p ? p.peca : quando(c) })),
         el('button', { class: 'fechar', type: 'button', 'aria-label': 'Fechar', text: '×', onclick: fechar })));
-      const corpo = el('div', { class: 'det-corpo' }, el('p', { class: 'desc', text: c.descricao }),
+      const corpo = el('div', { class: 'det-corpo' });
+      if (p) corpo.append(quadroPostar(c, p));
+      // com o post escolhido, o resto da campanha fica recolhido
+      const resto = p ? el('details', { class: 'resto' }, el('summary', { text: 'Ver a campanha completa (orientações, todas as peças e legendas)' })) : corpo;
+      if (p) corpo.append(resto);
+      resto.append(el('p', { class: 'desc', text: c.descricao }),
         el('div', { class: 'det-acoes' },
           el('a', { class: 'btn btn-ouro', href: base + c.pasta + '/' + c.pacote.nome, download: c.pacote.nome, text: `⬇ Baixar pacote (.zip, ${tamanho(c.pacote.kb)})` }),
           el('button', { class: 'btn btn-linha', type: 'button', text: '🎨 Mídia kit da frente', onclick: () => { fechar(); location.hash = 'kits/' + meta.kit; } }),
-          el('button', { class: 'btn btn-linha', type: 'button', text: '🔗 Copiar link', onclick: () => copiar(location.href, 'Link da campanha copiado') })));
+          el('button', { class: 'btn btn-linha', type: 'button', text: '🔗 Copiar link', onclick: e => copiar(location.href, 'Link copiado', e.currentTarget) })));
       if (c.orientacoes && c.orientacoes.length) {
         const ul = el('ul', { class: 'orient' });
         c.orientacoes.forEach(o => ul.append(el('li', { text: o })));
-        corpo.append(el('p', { class: 'secao-titulo', text: 'Orientações' }), ul);
+        resto.append(el('p', { class: 'secao-titulo', text: 'Orientações' }), ul);
       }
       const grade = el('div', { class: 'grade' });
       c.arquivos.forEach(a => grade.append(cardArquivo(c, a)));
-      corpo.append(el('p', { class: 'secao-titulo', text: `Peças · ${c.arquivos.length}` }), grade);
+      resto.append(el('p', { class: 'secao-titulo', text: `Peças · ${c.arquivos.length}` }), grade);
       if (c.legendas.length) {
         const ls = el('div', { class: 'legendas' });
         c.legendas.forEach(l => ls.append(cardLegenda(l)));
-        corpo.append(el('p', { class: 'secao-titulo', text: 'Legendas' }), ls);
+        resto.append(el('p', { class: 'secao-titulo', text: 'Legendas' }), ls);
       }
       dlg.append(corpo);
       if (!dlg.open) dlg.showModal();
@@ -813,7 +941,7 @@
     });
     document.getElementById('detalhe').addEventListener('click', e => { if (e.target.id === 'detalhe') fechar(); });
 
-    /* ---------- rotas: #agenda, #frentes/<frente>, #kits/<kit>, #como-usar, #c=<pasta> ---------- */
+    /* ---------- rotas: #agenda, #frentes/<frente>, #kits/<kit>, #como-usar, #c=<pasta>[~conta~data] ---------- */
     let ultimaVista = 'agenda';
     function rota() {
       const h = decodeURIComponent(location.hash.slice(1));

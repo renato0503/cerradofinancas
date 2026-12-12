@@ -27,6 +27,12 @@ Regras (pedido do Renato em 28/10):
   toda a fila do @guiacademico, em ciclo.
 - **Série do Facebook (11/12):** as pastas `facebook-guiacademico-*` (tools/gerar_guiacademico_facebook.py) saem só
   no Facebook, logo depois dos comerciais: cada tema primeiro como post único e, seis dias depois, como carrossel.
+- **Vídeo + carrossel (12/12, vale sobre as regras acima):** a partir de 14/12 o dia de post do Instagram tem sempre um
+  carrossel estático e, ao lado, um vídeo de verdade: comercial gravado ou 3D, comercial em cartoon 2D (pastas
+  `comercial-*-2d`), chamada de 15 s ou Reel do curso, na ordem de ORDEM_VIDEOS (2D e 3D intercalados; o mesmo tema nas
+  duas versões fica a pelo menos uma semana de distância). O `carrossel-animado.mp4` saiu da agenda (Instagram e
+  Facebook). Sem vídeo novo, repete um que tenha saído há 28 dias ou mais; se não houver, o dia leva dois carrosséis.
+  O carrossel não precisa ter o layout do vídeo: o feito com as cenas só entra nas contas sem carrossel novo.
 
 Grava a data da primeira postagem, a conta e a orientação "Postar em..." no info.json de cada campanha, e escreve
 entregas/agenda.json (lido pela aba Agenda da Central). Rode depois dos geradores de série (eles regravam o
@@ -67,8 +73,9 @@ RITMO_DESDE = date(2026, 12, 14)
 DIAS_INSTAGRAM = {0, 2, 4}  # seg, qua, sex
 TODOS_OS_DIAS = set(range(7))
 POR_DIA_NOVO = 2
-RITMO_TEXTO = ("Agenda de 11/12: a partir de 14/12 cada Instagram posta 2 vezes seg, qua e sex; o TikTok repete no mesmo "
-               "dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.")
+RITMO_TEXTO = ("Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o "
+               "TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no "
+               "Instagram só data comemorativa.")
 
 # Comerciais em vídeo (finalizado/ das gravações): Reel + story no Instagram da marca, o mesmo vídeo no TikTok no
 # mesmo dia e, depois, o carrossel com as cenas do vídeo como post.
@@ -87,9 +94,28 @@ TIKTOK_IDS = {t["id"] for t in TIKTOKS}
 FACEBOOK = dict(id="facebook-guiacademico", nome="Facebook Guia Acadêmico", arroba="Guia Acadêmico", cor="#1877f2",
                 rede="facebook", frentes=["guiacademico"])
 EXTRAS = {t["id"] for t in TIKTOKS} | {FACEBOOK["id"]}
-# ordem de saída no Instagram (dentro de cada conta); o TikTok segue o Instagram
-ORDEM_COMERCIAIS = ["C10", "T5", "C1", "C4", "T3", "C2", "C9", "T8", "C3", "C6", "TB1", "C7", "T6", "C8", "T2", "C5",
-                    "CA1", "CA2", "CA3", "CC4", "CC2", "GA1"]
+SERIE_CHAMADA = "Chamada 15s"  # só vídeo (video-9x16.mp4), sem carrossel
+PECA_CHAMADA = "Chamada de 15 s: Reel + story"
+ANIMADO = "carrossel-animado.mp4"  # fora da agenda desde 14/12
+# ordem dos vídeos novos no Instagram de cada conta; o TikTok segue o Instagram. Id do comercial ("-2D" = cartoon)
+# ou o final do nome da pasta. A CerraClass segue a data da Turma 1 de 2027 de cada curso.
+ORDEM_VIDEOS = {
+    "cerradofinancas": ["C10", "T7-2D", "T5", "chamada-credito", "C9-2D", "C1", "TB2-2D", "C4", "C6-2D", "T3",
+                        "chamada-consultoria", "C2", "T5-2D", "C9", "chamada-cerrafood", "T8", "TB1-2D", "C3", "C7-2D",
+                        "C6", "chamada-institucional", "TB1", "T3-2D", "C7", "T6-2D", "C8", "chamada-tech", "T6", "T2",
+                        "chamada-contabilidade", "C5"],
+    "cerraai": ["CA1", "CA2", "CA3-2D", "chamada-cerraai", "CA3"],
+    # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
+    "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
+                   "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],
+    "guiacademico": ["GA1", "chamada-guiacademico"],
+}
+# contas com poucos vídeos: distância mínima, em dias, entre um vídeo e outro (nos outros dias saem dois carrosséis)
+ESPACO_VIDEO = {"cerraai": 4, "guiacademico": 7}
+REPETE_VIDEO = 28  # um vídeo só repete depois de 28 dias
+# não repetir: o carrossel antigo do IA na Farma fala com donos de farmácia, e o curso é para propagandistas (12/12)
+# nem o C10, que fala da virada de dezembro para janeiro
+NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-proposta-na-virada"}
 
 # Frentes que estrearam com a agenda já em andamento (10/11: CerraFood). Entram na fila da conta a partir da data,
 # um dia sim e outro não, sem mudar nada do que já foi postado antes dela.
@@ -107,7 +133,7 @@ def campanhas():
             frente, serie = classificar(p.name)
             info = json.loads((p / "info.json").read_text(encoding="utf-8"))
             out.append(dict(pasta=p.name, frente=frente, serie=info.get("serie") or serie, titulo=info["titulo"],
-                            id=info.get("id"), arquivos={f.name for f in p.iterdir()}))
+                            id=info.get("id"), formato=info.get("formato"), arquivos={f.name for f in p.iterdir()}))
     return out
 
 
@@ -116,7 +142,8 @@ def data_fixa(pasta):
 
 
 def post(c, peca=CARROSSEL, arquivo=None):
-    return dict(pasta=c["pasta"], frente=c["frente"], titulo=c["titulo"], peca=peca, arquivo=arquivo)
+    p = dict(pasta=c["pasta"], frente=c["frente"], titulo=c["titulo"], peca=peca, arquivo=arquivo)
+    return {**p, "formato": c["formato"]} if c.get("formato") and arquivo else p
 
 
 def fila_financas(cs):
@@ -270,9 +297,14 @@ def fila_so_facebook(cs):
     return fila + carrosseis[max(0, len(unicos) - atraso):]
 
 
-def ordenar_comerciais(cs, ordem):
-    pos = {v: i for i, v in enumerate(ordem)}
-    return sorted(cs, key=lambda c: pos.get(c["id"], len(ordem)))
+def ordenar_videos(videos, conta):
+    """videos: pares (chave, post). Quem não está em ORDEM_VIDEOS vai para o fim, e o script avisa."""
+    ordem = ORDEM_VIDEOS.get(conta, [])
+    pos = lambda chave: next((i for i, v in enumerate(ordem) if v == chave or (v.islower() and chave.endswith(v))), len(ordem))
+    for chave, _ in videos:
+        if pos(chave) == len(ordem):
+            print(f"aviso: {chave} não está em ORDEM_VIDEOS[{conta!r}]; ficou no fim")
+    return [p for _, p in sorted(videos, key=lambda v: pos(v[0]))]
 
 
 def main():
@@ -311,61 +343,85 @@ def main():
     if not congelados and inicio < RITMO_DESDE:
         sys.exit("agenda.json sem os posts anteriores a 14/12: recupere-o do git antes de rodar")
 
-    # comerciais em vídeo: um por dia de post no Instagram da marca (ao lado de um post da fila) e no TikTok
-    com_ig = {conta: ordenar_comerciais([c for c in comerciais if conta_de(c["frente"]) == conta], ORDEM_COMERCIAIS)
-              for conta in filas}
-    def fluxo(conta):
-        """Posts da conta a partir de 14/12: comercial e post da fila alternados; acabou a fila, repete desde o início."""
-        fila = filas[conta]
-        feitos = {(p["pasta"], p["peca"]) for p in congelados
-                  if p["conta"] == conta and not p.get("repeticao") and not p.get("fixa")}
-        resto = [p for p in fila if (p["pasta"], p["peca"]) not in feitos]
+    com_ig = {conta: [c for c in comerciais if conta_de(c["frente"]) == conta] for conta in filas}
+    chamadas = [c for c in cs + [c for l in estreantes.values() for c in l] if c["serie"] == SERIE_CHAMADA]
+    so_video = {c["pasta"] for c in chamadas}
 
-        # a repetição continua de onde parou antes de 14/12, sem voltar ao primeiro post
-        ja_repetidos = sum(1 for p in congelados if p["conta"] == conta and p.get("repeticao"))
+    # ---- a partir de 14/12: em cada dia de post, um vídeo e um carrossel estático ----
+    def estoque(conta):
+        """(vídeos, carrosséis, última data de cada um) da conta; a última data vem dos posts congelados."""
+        tem_imagem = {c["pasta"] for c in campanhas() if any(a.startswith(("carrossel-01", "stories-01")) for a in c["arquivos"])}
+        carrosseis = [p for p in filas[conta] if not p["arquivo"] and p["pasta"] in tem_imagem]
+        outros = [p for p in filas[conta] if p["arquivo"] and p["arquivo"] != ANIMADO]
+        ultima = {}
+        for p in congelados:
+            if p["conta"] == conta and not p.get("fixa"):
+                k = (p["pasta"], "chamada" if p["pasta"] in so_video else p["peca"].replace(" (repetição)", ""))
+                ultima[k] = max(p["data"], ultima.get(k, ""))
+        novos = [(c["id"], post(c, PECA_IG, "video-vertical.mp4")) for c in com_ig[conta]] + \
+            [(c["pasta"], post(c, PECA_CHAMADA, "video-9x16.mp4")) for c in chamadas if conta_de(c["frente"]) == conta] + \
+            [(p["pasta"], p) for p in outros if (p["pasta"], p["peca"]) not in ultima]
+        videos = ordenar_videos(novos, conta) + [p for p in outros if (p["pasta"], p["peca"]) in ultima]
+        # sem carrossel novo na fila, o das cenas do comercial entra como novidade
+        if sum((p["pasta"], p["peca"]) not in ultima for p in carrosseis) < 10:
+            carrosseis = carrosseis + [post(c, PECA_POST) for c in com_ig[conta] if "carrossel-01.png" in c["arquivos"]]
+        return videos, carrosseis, ultima
 
-        def cauda():
-            for p in resto:
-                yield p, False
-            i = ja_repetidos
-            while fila:
-                p = fila[i % len(fila)]
-                yield {**p, "peca": p["peca"] + " (repetição)", "repeticao": True}, True
-                i += 1
-        tail = cauda()
+    def montar(conta, ate):
+        """Posts da conta de 14/12 até `ate`, e a data do último post novo."""
+        videos, carrosseis, ultima = estoque(conta)
+        chave = lambda p: (p["pasta"], "chamada" if p["pasta"] in so_video else p["peca"])
+        out, ultimo_video, novo_ate = [], date(2000, 1, 1), max((v for v in ultima.values()), default=None)
 
-        def segundo():
-            """O segundo post do dia: a fila, com o carrossel de cada comercial um post sim, um não (a partir do 3º)."""
-            pend = [post(c, PECA_POST) for c in com_ig[conta] if "carrossel-01.png" in c["arquivos"]]
-            k = 0
-            while True:
-                if pend and k >= 2 and k % 2 == 0:
-                    yield pend.pop(0), False
-                else:
-                    yield next(tail, (None, True))
-                k += 1
-        seg = segundo()
-        for c in com_ig[conta]:
-            yield post(c, PECA_IG, "video-vertical.mp4"), False
-            yield next(seg)
-        yield from seg
+        def depois_do_video(p, d):
+            """O carrossel com as cenas do comercial só sai 4 dias ou mais depois do próprio vídeo."""
+            v = ultima.get((p["pasta"], PECA_IG))
+            return bool(v) and (d - date.fromisoformat(v)).days >= 4
 
-    # primeiro passo: até quando cada conta tem post novo
-    novos_ate = {}
-    for conta in filas:
-        ultimo = max((p["data"] for p in congelados if p["conta"] == conta and not p.get("repeticao") and not p.get("fixa")), default=None)
-        # olha até 300 posts à frente: os carrosséis dos comerciais podem vir depois de uma repetição
-        for _, d, (p, rep) in zip(range(300), vagas(conta, RITMO_DESDE), fluxo(conta)):
-            if p is not None and not rep:
-                ultimo = d.isoformat()
-        novos_ate[conta] = ultimo
+        def escolher(lista, d, minimo, dia):
+            nonlocal novo_ate
+            livres = [p for p in lista if p["pasta"] not in dia and (p["peca"] != PECA_POST or depois_do_video(p, d))]
+            p = next((p for p in livres if chave(p) not in ultima), None)
+            rep = p is None
+            if rep:
+                # o que saiu há mais tempo volta primeiro
+                velhos = [p for p in livres if p["pasta"] not in NAO_REPETIR
+                          and (d - date.fromisoformat(ultima[chave(p)])).days >= minimo]
+                if not velhos:
+                    return
+                p = min(velhos, key=lambda p: ultima[chave(p)])
+            else:
+                novo_ate = d.isoformat()
+            ultima[chave(p)] = d.isoformat()
+            dia.add(p["pasta"])
+            out.append({**p, "peca": p["peca"] + (" (repetição)" if rep else ""), "data": d.isoformat(), "conta": conta,
+                        **({"repeticao": True} if rep else {})})
+            return True
+
+        d = RITMO_DESDE
+        while d <= ate:
+            if d.weekday() in DIAS_INSTAGRAM:
+                dia, saiu = set(), False
+                if (d - ultimo_video).days >= ESPACO_VIDEO.get(conta, 0):
+                    saiu = escolher(videos, d, REPETE_VIDEO, dia)
+                    if saiu:
+                        ultimo_video = d
+                for _ in range(POR_DIA_NOVO - bool(saiu)):
+                    escolher(carrosseis, d, 0, dia)
+            d += timedelta(days=1)
+        return out, novo_ate
+
+    # primeiro passo: até quando cada conta tem post novo (olha um ano à frente)
+    novos_ate = {conta: montar(conta, RITMO_DESDE + timedelta(days=365))[1] for conta in filas}
     fim = max([d for d in novos_ate.values() if d] + [data_fixa(c["pasta"]) for c in fixas] + [anterior.get("fim", corte)])
 
     # Facebook do Guia Acadêmico: todo dia, os comerciais e depois a fila inteira da conta, em ciclo
     fb_fila = [post(c, PECA_IG.replace("Reel + story", "vídeo"), "video-vertical.mp4") for c in com_ig["guiacademico"]] + \
         [post(c, PECA_POST) for c in com_ig["guiacademico"] if "carrossel-01.png" in c["arquivos"]] + \
         fila_so_facebook(so_facebook) + \
-        [{**p, "peca": p["peca"].replace("Reel", "Vídeo").replace(" + story", "")} for p in filas["guiacademico"]]
+        [post(c, "Chamada de 15 s: vídeo", "video-9x16.mp4") for c in chamadas if c["frente"] == "guiacademico"] + \
+        [{**p, "peca": p["peca"].replace(" + story", "")} for p in filas["guiacademico"]
+         if p["arquivo"] != ANIMADO and p["pasta"] not in so_video]
     facebook = []
     for i, d in enumerate(vagas(FACEBOOK["id"], RITMO_DESDE)):
         if d.isoformat() > fim or not fb_fila:
@@ -380,14 +436,11 @@ def main():
     posts = list(congelados) + facebook
     tt_de = {c: t["id"] for t in TIKTOKS for c in t["contas"]}
     for conta in filas:
-        for d, (p, rep) in zip(vagas(conta, RITMO_DESDE), fluxo(conta)):
-            if d.isoformat() > fim:
-                break
-            if p is not None:
-                posts.append({**p, "data": d.isoformat(), "conta": conta})
-                # o TikTok posta no mesmo dia o mesmo vídeo do Reel
-                if p["peca"] == PECA_IG:
-                    posts.append({**p, "peca": PECA_TT, "data": d.isoformat(), "conta": tt_de[conta]})
+        for p in montar(conta, date.fromisoformat(fim))[0]:
+            posts.append(p)
+            # o TikTok posta no mesmo dia o mesmo vídeo do Reel
+            if p["peca"] in (PECA_IG, PECA_CHAMADA):
+                posts.append({**p, "peca": PECA_TT if p["peca"] == PECA_IG else "TikTok: chamada de 15 s", "conta": tt_de[conta]})
     for t in TIKTOKS:
         novos_ate[t["id"]] = max((p["data"] for p in posts if p["conta"] == t["id"]), default=None)
     # datas comemorativas: no dia fixo (domingo inclusive), além dos posts normais da conta
@@ -430,10 +483,10 @@ def main():
             "dias": {c["id"]: sorted(TODOS_OS_DIAS if c["id"] == FACEBOOK["id"] else DIAS_INSTAGRAM) for c in contas},
             "texto": {c["id"]: ("1 post por dia" if c["id"] == FACEBOOK["id"] else
                                 "o vídeo do Reel, no mesmo dia" if c["id"] in TIKTOK_IDS else
-                                f"{POR_DIA_NOVO} posts seg, qua e sex") for c in contas},
+                                "vídeo + carrossel seg, qua e sex") for c in contas},
         },
         "redes": [
-            dict(id="instagram", nome="Instagram", texto="2 posts por conta na segunda, quarta e sexta"),
+            dict(id="instagram", nome="Instagram", texto="Um carrossel e um vídeo por conta na segunda, quarta e sexta"),
             dict(id="tiktok", nome="TikTok", texto="O vídeo do Reel, no mesmo dia"),
             dict(id="facebook", nome="Facebook", texto="Guia Acadêmico, 1 post por dia"),
         ],
