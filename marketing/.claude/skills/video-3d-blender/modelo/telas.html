@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(fontes/inter.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter;background:#fff;font-variant-numeric:tabular-nums}
+#tela{position:relative;overflow:hidden}
+/* planilha */
+.pl{width:1600px;height:1000px;background:#fff;color:#1b2436}
+.pl .topo{height:100px;background:var(--c);color:#fff;font:700 46px/100px Inter;padding:0 44px}
+.pl table{border-collapse:collapse;width:1600px;table-layout:fixed}.pl td{height:88px;border:2px solid #cfd6e2;font:750 44px Inter;letter-spacing:-.02em;color:#10192c;padding:0 16px;text-align:right;white-space:nowrap;overflow:hidden}
+.pl td:first-child{text-align:center;background:#eef1f6;color:#5b6678;width:90px;padding:0}.pl tr.h td{background:#eef1f6;text-align:center;color:#5b6678;height:60px;font-size:30px}.pl td.l{text-align:left;width:330px}
+.pl .tot{position:absolute;left:0;right:0;bottom:0;height:312px;background:var(--f);border-top:8px solid var(--c);padding:30px 48px}
+.pl .tot small{display:block;font:700 54px Inter;color:#39455b}.pl .tot b{font:850 170px/1.06 Inter;letter-spacing:-.045em;color:#0d1830}
+/* painel */
+.pn,.pl,.fo{position:relative;overflow:hidden}.pn{width:1360px;height:1600px;background:#e9eef7;color:#0b1b3f}
+.card{position:absolute;background:#fff;border-radius:28px;left:50px;right:50px}
+.pn h1{position:absolute;left:60px;top:48px;font:800 60px Inter;letter-spacing:-.03em}.pn .mes{position:absolute;right:60px;top:58px;font:650 44px Inter;color:#4a5a7d}
+#tot{top:150px;height:400px;padding:38px 48px}#tot small{font:700 46px Inter;color:#4a5a7d}#tot b{display:block;font:850 176px/1.08 Inter;letter-spacing:-.05em;color:#001f5c;margin-left:-6px}
+#trilho{position:absolute;left:48px;right:480px;bottom:52px;height:34px;border-radius:17px;background:#dfe6f2}#trilho i{position:absolute;left:0;top:0;bottom:0;border-radius:17px}#trilho u{position:absolute;right:-5px;top:-14px;bottom:-14px;width:10px;border-radius:5px;background:#fecb00}
+#pct{position:absolute;right:48px;bottom:38px;font:800 52px Inter;letter-spacing:-.02em}
+#chips{top:580px;height:104px;display:flex;background:#d7dfed;padding:10px}#chips span{flex:1;text-align:center;font:750 42px/84px Inter;color:#31436b;position:relative}#marca{position:absolute;top:10px;bottom:10px;width:208.3px;border-radius:20px;background:#001f5c}
+#bar{top:714px;height:646px}#bar h2{position:absolute;left:48px;top:34px;font:750 46px Inter;color:#4a5a7d}#falta{position:absolute;right:40px;top:26px;font:800 48px/62px Inter;color:#fff;background:#d42a2a;border-radius:16px;padding:0 26px;letter-spacing:-.02em}
+.eixo{position:absolute;left:40px;right:40px;height:5px;background:#aab7d0;border-radius:3px}.u{position:absolute;width:220px;text-align:center;font:750 42px Inter;color:#31436b}.v{position:absolute;width:220px;text-align:center;font:800 42px Inter;color:#0b1b3f;letter-spacing:-.02em}
+.rod{position:absolute;top:1390px;height:170px;width:620px;background:#fff;border-radius:28px;padding:26px 36px 0 150px}.rod small{display:block;font:700 34px Inter;color:#4a5a7d}.rod b{font:800 58px/1.15 Inter;letter-spacing:-.035em;color:#001f5c;white-space:nowrap}
+.rod svg{position:absolute;left:34px;top:40px;width:90px;height:90px}
+#creme{position:absolute;inset:0;background:#fbf8ef}
+/* folha A4 */
+.fo{width:1240px;height:1754px;background:#fdfcf8;color:#141c2d;padding:120px 120px}.fo h1{font:800 92px/1 Inter;letter-spacing:-.04em}.fo p{font:600 42px Inter;margin-top:26px;color:#435069}
+.fo i{display:block;height:15px;border-radius:8px;background:#cfd3da;margin-top:34px}.fo .ass{position:absolute;left:120px;right:120px;bottom:210px;border-top:5px solid #141c2d;padding-top:20px;font:700 42px Inter}
+</style><div id="tela"></div><script>
+const T=document.getElementById('tela'),br=n=>Math.round(n).toLocaleString('pt-BR');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=(t,a,b)=>{const x=cl((t-a)/(b-a));return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const PL=[["vendas_v3.xlsx","#1b6f46","#e3f3ea",1284500],["financeiro_final.xlsx","#24508f","#e4ecf8",1197300],["comercial_FINAL_agora.xlsx","#9a5412","#f9ecdc",1341900]];
+const NM=["Pedidos","Serviços","Contratos","Balcão","Assinaturas","Outros"];
+function planilha(k){const[n,c,f,v]=PL[k];let r=(a)=>((Math.sin(a*91.7+k*17.3)*43758.5)%1+1)%1;let h='<tr class=h><td></td><td class=l>A</td><td>B</td><td>C</td><td>D</td><td>E</td></tr>';
+for(let i=0;i<6;i++){h+=`<tr><td>${i+1}</td><td class=l>${NM[i]}</td>`;for(let j=0;j<4;j++)h+=`<td>${br(9000+r(i*7+j+1)*180000)}</td>`;h+='</tr>'}
+T.innerHTML=`<div class=pl style="--c:${c};--f:${f}"><div class=topo>${n}</div><table>${h}</table><div class=tot><small>Receita · novembro</small><b>R$ ${br(v)}</b></div></div>`}
+const UN=[["Centro",312400,300000],["Norte",268700,260000],["Sul",241380,235000],["Leste",168500,240000],["Oeste",271400,265000]];
+const ESC=370/312400,BASE=1270;
+function painel(t){const fil=ez(t,18.25,18.85)*(t<21.42?1:0),lest=fil>.5;const val=1262380+(168500-1262380)*ez(t,18.6,19.3)*(t<21.42?1:0);const meta=lest?240000:1300000;
+const p=lest?.702:.971,enche=t<16.6?0:ez(t,16.7,17.7)*(lest?.971+(.702-.971)*ez(t,18.6,19.3):.971),verm=lest&&t>19.4;const mark=10+208.3*4*fil;
+const falt=t<21.42?ez(t,19.95,20.35):0,f1=ez(t,22.45,22.9),f2=ez(t,23.5,23.95),cr=ez(t,31.62,32.3);
+let u='';UN.forEach(([n,v,m],i)=>{const x=230+i*225,s=15.35+i*.14,a=ez(t,s+.5,s+.95),op=lest&&i!=3?.35:1;u+=`<div class=u style="left:${x-110-50}px;top:590px;opacity:${op}">${n}</div><div class=v style="left:${x-110-50}px;top:${BASE-714-Math.max(v,m)*ESC-74}px;opacity:${a*op};${verm&&i==3?'color:#d42a2a':''}">${br(v/1000)} mil</div>`});
+const ic=(f,d)=>`<svg viewBox="0 0 90 90"><circle cx=45 cy=45 r=42 fill="${f>0.02?'#16a34a':'#c9d3e4'}"/><path d="${d}" fill=none stroke=#fff stroke-width=10 stroke-linecap=round stroke-linejoin=round pathLength=1 stroke-dasharray=1 stroke-dashoffset="${1-f}"/></svg>`;
+T.innerHTML=`<div class=pn><h1>Painel da diretoria</h1><div class=mes>Novembro de 2026</div>
+<div class=card id=tot><small>${lest?'Receita · unidade Leste':'Receita total'}</small><b>R$ ${br(val)}</b><div id=trilho><i style="width:${enche*100}%;background:${verm?'#d42a2a':'#16a34a'}"></i><u></u></div><div id=pct style="opacity:${ez(t,17.3,17.7)};color:${verm?'#d42a2a':'#0b1b3f'}">${lest?'70,2':'97,1'}% da meta</div></div>
+<div class=card id=chips><div id=marca style="left:${mark}px"></div>${['Todas','Centro','Norte','Sul','Leste','Oeste'].map((n,i)=>`<span style="${Math.abs((mark-10)/208.3-i)<.5?'color:#fff':''}">${n}</span>`).join('')}</div>
+<div class=card id=bar><h2 style="opacity:${1-falt}">Receita por unidade</h2><div id=falta style="opacity:${falt};transform:translateY(${(1-falt)*30}px)">Faltam R$ 71.500 para a meta</div>${u}<div class=eixo style="top:${BASE-714}px"></div></div>
+<div class=rod style="left:50px">${ic(f1,'M25 47 L40 62 L66 32')}<small>Fonte oficial</small><b>ERP da empresa</b></div>
+<div class=rod style="left:690px">${ic(f2,'M25 47 L40 62 L66 32')}<small>Última atualização</small><b>Hoje, 08:42</b></div>
+<div id=creme style="clip-path:circle(${cr*110}% at 50% 46%);display:${cr>0?'block':'none'}"></div></div>`}
+function folha(){T.innerHTML=`<div class=fo><h1>Decisão da<br>diretoria</h1><p>Investimento do 1º trimestre</p>${[96,100,91,98,60,0,97,94,99,45].map(w=>`<i style="width:${w}%"></i>`).join('')}<div class=ass>Assinatura da diretoria</div></div>`}
+</script>
