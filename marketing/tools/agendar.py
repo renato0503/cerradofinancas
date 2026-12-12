@@ -62,7 +62,11 @@ FUTURAS = []
 POR_DIA = {"cerradofinancas": 1, "cerraai": 1, "cerraclass": 1, "guiacademico": 1}  # mínimo 1, máximo 2
 FORA_DA_AGENDA = {"folinha-animada", "2026-11-cerraai-material-kit-vendas",  # material de apoio, não é postagem
                   "2026-11-talita-consultora", "2026-11-felipe-marketing",  # equipe: postadas quando a equipe decidir
-                  "2026-11-renato-rosa", "2026-11-camila-anjos"}
+                  "2026-11-renato-rosa", "2026-11-camila-anjos",
+                  # Tabellia: volta quando o Instagram dela existir (decisão do Renato em 12/12)
+                  "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
+                  "2026-12-comercial-tabellia-tb1-apresentacao-tabellia-2d",
+                  "2026-12-comercial-tabellia-tb2-cartorioforms-2d"}
 
 CARROSSEL = "Carrossel + story"
 AGENDA = ENTREGAS / "agenda.json"
@@ -100,9 +104,9 @@ ANIMADO = "carrossel-animado.mp4"  # fora da agenda desde 14/12
 # ordem dos vídeos novos no Instagram de cada conta; o TikTok segue o Instagram. Id do comercial ("-2D" = cartoon)
 # ou o final do nome da pasta. A CerraClass segue a data da Turma 1 de 2027 de cada curso.
 ORDEM_VIDEOS = {
-    "cerradofinancas": ["C10", "T7-2D", "T5", "chamada-credito", "C9-2D", "C1", "TB2-2D", "C4", "C6-2D", "T3",
-                        "chamada-consultoria", "C2", "T5-2D", "C9", "chamada-cerrafood", "T8", "TB1-2D", "C3", "C7-2D",
-                        "C6", "chamada-institucional", "TB1", "T3-2D", "C7", "T6-2D", "C8", "chamada-tech", "T6", "T2",
+    "cerradofinancas": ["C10", "T7-2D", "T5", "chamada-credito", "C9-2D", "C1", "T7", "C4", "C6-2D", "T3",
+                        "chamada-consultoria", "C2", "T5-2D", "C9", "chamada-cerrafood", "T8", "C3", "C7-2D",
+                        "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D", "C8", "chamada-tech", "T6", "T2",
                         "chamada-contabilidade", "C5"],
     "cerraai": ["CA1", "CA2", "CA3-2D", "chamada-cerraai", "CA3"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim

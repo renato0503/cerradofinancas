@@ -556,71 +556,6 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
-    "frente": "contabilidade",
-    "serie": "Comerciais em vídeo",
-    "capa": "carrossel-01.png",
-    "id": "C5",
-    "titulo": "Contratação marcada. Falta documento.",
-    "data": "2027-02-22",
-    "descricao": "Comercial C5 em vídeo vertical 9:16 (23,4 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
-    "orientacoes": [
-      "Postar em 22/02 no @cerradofinancas (comercial: reel + story); 22/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
-      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 826
-      },
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 156
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 120
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 165
-      },
-      {
-        "nome": "video-vertical.mp4",
-        "tipo": "video",
-        "kb": 5159
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Post do carrossel (Instagram e Facebook)",
-        "arquivo": "legenda-post.txt",
-        "texto": "Contratação marcada. Falta documento. Quem resolve?\n\nArraste para o lado e veja cada etapa.\n\nQuando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar. A Cerrado Contabilidade organiza admissões e a rotina de folha com conferência e acompanhamento: dado recebido, pendência identificada, informação conferida e próxima etapa visível.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo #Cuiaba\n"
-      },
-      {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "Contratação marcada. Falta documento. Quem resolve?\n\nQuando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar. A Cerrado Contabilidade organiza admissões e a rotina de folha com conferência e acompanhamento: dado recebido, pendência identificada, informação conferida e próxima etapa visível.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo #Cuiaba\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "Contratação marcada, falta documento. Quem resolve?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-12-comercial-contabil-c5-folha-esocial.zip",
-      "kb": 1251
-    }
-  },
-  {
     "pasta": "2026-11-credito-consorcio-servicos",
     "frente": "credito",
     "serie": "Produto a produto",
@@ -761,52 +696,14 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-contabilidade",
+    "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
     "frente": "contabilidade",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Imposto em dia. E a gestão?",
-    "data": "2027-02-19",
-    "descricao": "Agende um diagnóstico.",
-    "orientacoes": [
-      "Postar em 19/02 no @cerradofinancas (chamada de 15 s: reel + story); 19/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 433
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1456
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Imposto em dia. E a gestão?\n\nAbertura de CNPJ, tributos, folha e eSocial no mesmo lugar, 100% digital — do MEI à média empresa.\nBPO financeiro, controladoria e dashboards para os números virarem decisão.\n\nAgende um diagnóstico no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/contabilidade\n\n#Contabilidade #ContabilidadeDigital #MEI #SimplesNacional #BPOFinanceiro #Controladoria #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-contabilidade.zip",
-      "kb": 433
-    }
-  },
-  {
-    "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
-    "frente": "tech",
     "serie": "Comerciais em vídeo",
     "capa": "carrossel-01.png",
-    "id": "T2",
-    "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+    "id": "C5",
+    "titulo": "Contratação marcada. Falta documento.",
     "data": "2027-02-17",
-    "descricao": "Comercial T2 em vídeo vertical 9:16 (23,2 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial C5 em vídeo vertical 9:16 (23,4 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 17/02 no @cerradofinancas (comercial: reel + story); 17/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -818,49 +715,49 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 1039
+        "kb": 826
       },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
-        "kb": 248
+        "kb": 156
       },
       {
         "nome": "carrossel-02.png",
         "tipo": "imagem",
-        "kb": 153
+        "kb": 120
       },
       {
         "nome": "carrossel-03.png",
         "tipo": "imagem",
-        "kb": 200
+        "kb": 165
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 6742
+        "kb": 5159
       }
     ],
     "legendas": [
       {
         "rede": "Post do carrossel (Instagram e Facebook)",
         "arquivo": "legenda-post.txt",
-        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nArraste para o lado e veja cada etapa.\n\nQuando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações. Um ERP sob medida conecta vendas, estoque e financeiro ao processo da sua empresa: o pedido entra, a reserva aparece e o recebimento fica ligado à venda.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+        "texto": "Contratação marcada. Falta documento. Quem resolve?\n\nArraste para o lado e veja cada etapa.\n\nQuando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar. A Cerrado Contabilidade organiza admissões e a rotina de folha com conferência e acompanhamento: dado recebido, pendência identificada, informação conferida e próxima etapa visível.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo #Cuiaba\n"
       },
       {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nQuando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações. Um ERP sob medida conecta vendas, estoque e financeiro ao processo da sua empresa: o pedido entra, a reserva aparece e o recebimento fica ligado à venda.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+        "texto": "Contratação marcada. Falta documento. Quem resolve?\n\nQuando a informação chega incompleta, a equipe precisa localizar a pendência antes de avançar. A Cerrado Contabilidade organiza admissões e a rotina de folha com conferência e acompanhamento: dado recebido, pendência identificada, informação conferida e próxima etapa visível.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo #Cuiaba\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+        "texto": "Contratação marcada, falta documento. Quem resolve?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #FolhaDePagamento #eSocial #DepartamentoPessoal #Empreendedorismo\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-tech-t2-erp-sob-medida.zip",
-      "kb": 1628
+      "nome": "2026-12-comercial-contabil-c5-folha-esocial.zip",
+      "kb": 1251
     }
   },
   {
@@ -933,76 +830,6 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-tech-t6-compliance",
-    "frente": "tech",
-    "serie": "Comerciais em vídeo",
-    "capa": "carrossel-01.png",
-    "id": "T6",
-    "titulo": "Compliance: quem aprovou esse pagamento?",
-    "data": "2027-02-15",
-    "descricao": "Comercial T6 em vídeo vertical 9:16 (35,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
-    "orientacoes": [
-      "Postar em 15/02 no @cerradofinancas (comercial: reel + story); 15/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
-      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 610
-      },
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 144
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 295
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 227
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 340
-      },
-      {
-        "nome": "video-vertical.mp4",
-        "tipo": "video",
-        "kb": 9740
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Post do carrossel (Instagram e Facebook)",
-        "arquivo": "legenda-post.txt",
-        "texto": "Quem aprovou esse pagamento? Em qual dia? Cadê o registro da decisão?\n\nArraste para o lado e veja cada etapa.\n\nQuando a conferência depende de procurar print antigo em grupo de mensagem, a equipe inteira trava. Na Cerrado Tech, desenhamos trilhas de auditoria dentro do próprio sistema: cada solicitação grava quem pediu, quem aprovou, o horário e o documento anexado. Para auditar uma decisão de meses atrás, basta abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
-      },
-      {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "Quem aprovou esse pagamento? Em qual dia? Cadê o registro da decisão?\n\nQuando a conferência depende de procurar print antigo em grupo de mensagem, a equipe inteira trava. Na Cerrado Tech, desenhamos trilhas de auditoria dentro do próprio sistema: cada solicitação grava quem pediu, quem aprovou, o horário e o documento anexado. Para auditar uma decisão de meses atrás, basta abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "Quem aprovou esse pagamento? Cadê o registro da decisão?\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-12-comercial-tech-t6-compliance.zip",
-      "kb": 1595
-    }
-  },
-  {
     "pasta": "2026-11-contabil-regularizacao",
     "frente": "contabilidade",
     "serie": "Para quem atendemos e o que fazemos",
@@ -1069,6 +896,109 @@
     "pacote": {
       "nome": "2026-11-contabil-regularizacao.zip",
       "kb": 228
+    }
+  },
+  {
+    "pasta": "2026-11-chamada-contabilidade",
+    "frente": "contabilidade",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Imposto em dia. E a gestão?",
+    "data": "2027-02-15",
+    "descricao": "Agende um diagnóstico.",
+    "orientacoes": [
+      "Postar em 15/02 no @cerradofinancas (chamada de 15 s: reel + story); 15/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 433
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1456
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Imposto em dia. E a gestão?\n\nAbertura de CNPJ, tributos, folha e eSocial no mesmo lugar, 100% digital — do MEI à média empresa.\nBPO financeiro, controladoria e dashboards para os números virarem decisão.\n\nAgende um diagnóstico no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/contabilidade\n\n#Contabilidade #ContabilidadeDigital #MEI #SimplesNacional #BPOFinanceiro #Controladoria #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-contabilidade.zip",
+      "kb": 433
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+    "frente": "tech",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "T2",
+    "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+    "data": "2027-02-12",
+    "descricao": "Comercial T2 em vídeo vertical 9:16 (23,2 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 12/02 no @cerradofinancas (comercial: reel + story); 12/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 1039
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 248
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 153
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 200
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 6742
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nArraste para o lado e veja cada etapa.\n\nQuando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações. Um ERP sob medida conecta vendas, estoque e financeiro ao processo da sua empresa: o pedido entra, a reserva aparece e o recebimento fica ligado à venda.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nQuando cada área controla um pedaço, localizar um pedido vira uma sequência de ligações. Um ERP sob medida conecta vendas, estoque e financeiro ao processo da sua empresa: o pedido entra, a reserva aparece e o recebimento fica ligado à venda.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Vendeu. Mas o estoque sabe? E o financeiro?\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #ERP #SoftwareSobMedida #GestaoEmpresarial #TransformacaoDigital\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-tech-t2-erp-sob-medida.zip",
+      "kb": 1628
     }
   },
   {
@@ -1141,52 +1071,14 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-tech",
+    "pasta": "2026-12-comercial-tech-t6-compliance",
     "frente": "tech",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Quantas planilhas ainda seguram o seu processo?",
-    "data": "2027-02-12",
-    "descricao": "Conte o seu processo.",
-    "orientacoes": [
-      "Postar em 12/02 no @cerradofinancas (chamada de 15 s: reel + story); 12/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 400
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1282
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Quantas planilhas ainda seguram o seu processo?\n\nERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa.\nO código é seu: sem amarras de fornecedor.\n\nConte o seu processo no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/fabrica\n\n#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-tech.zip",
-      "kb": 396
-    }
-  },
-  {
-    "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
-    "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
     "capa": "carrossel-01.png",
-    "id": "C8",
-    "titulo": "Reforma tributária: por onde começar?",
+    "id": "T6",
+    "titulo": "Compliance: quem aprovou esse pagamento?",
     "data": "2027-02-10",
-    "descricao": "Comercial C8 em vídeo vertical 9:16 (25,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial T6 em vídeo vertical 9:16 (35,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 10/02 no @cerradofinancas (comercial: reel + story); 10/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -1198,54 +1090,54 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 967
+        "kb": 610
       },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
-        "kb": 299
+        "kb": 144
       },
       {
         "nome": "carrossel-02.png",
         "tipo": "imagem",
-        "kb": 268
+        "kb": 295
       },
       {
         "nome": "carrossel-03.png",
         "tipo": "imagem",
-        "kb": 320
+        "kb": 227
       },
       {
         "nome": "carrossel-04.png",
         "tipo": "imagem",
-        "kb": 317
+        "kb": 340
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 12160
+        "kb": 9740
       }
     ],
     "legendas": [
       {
         "rede": "Post do carrossel (Instagram e Facebook)",
         "arquivo": "legenda-post.txt",
-        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nArraste para o lado e veja cada etapa.\n\nPelo caminho que a informação percorre dentro da operação. A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência: siga uma nota, identifique cada etapa, registre as dúvidas e defina quem precisa responder.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo #Cuiaba\n"
+        "texto": "Quem aprovou esse pagamento? Em qual dia? Cadê o registro da decisão?\n\nArraste para o lado e veja cada etapa.\n\nQuando a conferência depende de procurar print antigo em grupo de mensagem, a equipe inteira trava. Na Cerrado Tech, desenhamos trilhas de auditoria dentro do próprio sistema: cada solicitação grava quem pediu, quem aprovou, o horário e o documento anexado. Para auditar uma decisão de meses atrás, basta abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
       },
       {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nPelo caminho que a informação percorre dentro da operação. A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência: siga uma nota, identifique cada etapa, registre as dúvidas e defina quem precisa responder.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo #Cuiaba\n"
+        "texto": "Quem aprovou esse pagamento? Em qual dia? Cadê o registro da decisão?\n\nQuando a conferência depende de procurar print antigo em grupo de mensagem, a equipe inteira trava. Na Cerrado Tech, desenhamos trilhas de auditoria dentro do próprio sistema: cada solicitação grava quem pediu, quem aprovou, o horário e o documento anexado. Para auditar uma decisão de meses atrás, basta abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo\n"
+        "texto": "Quem aprovou esse pagamento? Cadê o registro da decisão?\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-contabil-c8-reforma-tributaria.zip",
-      "kb": 2164
+      "nome": "2026-12-comercial-tech-t6-compliance.zip",
+      "kb": 1595
     }
   },
   {
@@ -1315,52 +1207,6 @@
     "pacote": {
       "nome": "2026-11-tech-machine-learning.zip",
       "kb": 1287
-    }
-  },
-  {
-    "pasta": "2026-12-comercial-tech-t6-compliance-2d",
-    "frente": "tech",
-    "serie": "Comerciais em vídeo",
-    "capa": "capa-9x16.png",
-    "id": "T6-2D",
-    "formato": "2D",
-    "titulo": "A aprovação perdida no grupo de mensagens",
-    "data": "2027-02-08",
-    "descricao": "Comercial T6 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
-    "orientacoes": [
-      "Postar em 08/02 no @cerradofinancas (comercial: reel + story); 08/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
-      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 481
-      },
-      {
-        "nome": "video-vertical.mp4",
-        "tipo": "video",
-        "kb": 5458
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "O auditor pede uma aprovação antiga, e a equipe mergulha no grupo de mensagens, rolando print, figurinha e bom dia com florzinha. 🌼\n\nNa Cerrado Tech, a trilha de auditoria fica dentro do próprio sistema da sua operação. Cada pedido grava quem pediu, quem aprovou, a hora e o documento anexado. Para conferir uma decisão antiga, é só abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "A aprovação estava no grupo, entre a figurinha e o bom dia. 🌼\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-12-comercial-tech-t6-compliance-2d.zip",
-      "kb": 479
     }
   },
   {
@@ -1434,14 +1280,52 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+    "pasta": "2026-11-chamada-tech",
+    "frente": "tech",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Quantas planilhas ainda seguram o seu processo?",
+    "data": "2027-02-08",
+    "descricao": "Conte o seu processo.",
+    "orientacoes": [
+      "Postar em 08/02 no @cerradofinancas (chamada de 15 s: reel + story); 08/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 400
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1282
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Quantas planilhas ainda seguram o seu processo?\n\nERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa.\nO código é seu: sem amarras de fornecedor.\n\nConte o seu processo no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/fabrica\n\n#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-tech.zip",
+      "kb": 396
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
     "capa": "carrossel-01.png",
-    "id": "C7",
-    "titulo": "O pagamento de ontem já está no controle?",
+    "id": "C8",
+    "titulo": "Reforma tributária: por onde começar?",
     "data": "2027-02-05",
-    "descricao": "Comercial C7 em vídeo vertical 9:16 (38,9 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial C8 em vídeo vertical 9:16 (25,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 05/02 no @cerradofinancas (comercial: reel + story); 05/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -1453,59 +1337,54 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 401
+        "kb": 967
       },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
-        "kb": 203
+        "kb": 299
       },
       {
         "nome": "carrossel-02.png",
         "tipo": "imagem",
-        "kb": 237
+        "kb": 268
       },
       {
         "nome": "carrossel-03.png",
         "tipo": "imagem",
-        "kb": 246
+        "kb": 320
       },
       {
         "nome": "carrossel-04.png",
         "tipo": "imagem",
-        "kb": 261
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 389
+        "kb": 317
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 12020
+        "kb": 12160
       }
     ],
     "legendas": [
       {
         "rede": "Post do carrossel (Instagram e Facebook)",
         "arquivo": "legenda-post.txt",
-        "texto": "O dinheiro saiu do banco ontem, mas já entrou no controle financeiro ou ficou para a semana que vem?\n\nArraste para o lado e veja cada etapa.\n\nNo BPO financeiro e controladoria da Cerrado Contabilidade, localizamos cada pagamento, conferimos nota e valor e classificamos na categoria certa. Com a rotina conciliada, você recebe DRE gerencial e fluxo de caixa claros para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
+        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nArraste para o lado e veja cada etapa.\n\nPelo caminho que a informação percorre dentro da operação. A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência: siga uma nota, identifique cada etapa, registre as dúvidas e defina quem precisa responder.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo #Cuiaba\n"
       },
       {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "O dinheiro saiu do banco ontem, mas já entrou no controle financeiro ou ficou para a semana que vem?\n\nNo BPO financeiro e controladoria da Cerrado Contabilidade, localizamos cada pagamento, conferimos nota e valor e classificamos na categoria certa. Com a rotina conciliada, você recebe DRE gerencial e fluxo de caixa claros para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
+        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nPelo caminho que a informação percorre dentro da operação. A Cerrado Contabilidade pode mapear com você cadastros, emissão e conferência: siga uma nota, identifique cada etapa, registre as dúvidas e defina quem precisa responder.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo #Cuiaba\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "O pagamento de ontem já entrou no controle financeiro?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira\n"
+        "texto": "Reforma tributária na pauta. Por onde a sua empresa começa?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #ReformaTributaria #IBS #CBS #Empreendedorismo\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-contabil-c7-bpo-controladoria.zip",
-      "kb": 1712
+      "nome": "2026-12-comercial-contabil-c8-reforma-tributaria.zip",
+      "kb": 2164
     }
   },
   {
@@ -1578,15 +1457,15 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-tech-t3-crm-2d",
+    "pasta": "2026-12-comercial-tech-t6-compliance-2d",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
     "capa": "capa-9x16.png",
-    "id": "T3-2D",
+    "id": "T6-2D",
     "formato": "2D",
-    "titulo": "A proposta esfriou",
+    "titulo": "A aprovação perdida no grupo de mensagens",
     "data": "2027-02-03",
-    "descricao": "Comercial T3 em cartoon 2D, vertical 9:16 (27 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial T6 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 03/02 no @cerradofinancas (comercial: reel + story); 03/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -1598,29 +1477,29 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 432
+        "kb": 481
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 2999
+        "kb": 5458
       }
     ],
     "legendas": [
       {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "A proposta saiu, o retorno ficou para depois, e o cliente esperou até esfriar. 🧊\n\nO CRM da Cerrado Tech organiza o histórico e mostra quem precisa retornar, quando e com qual informação. O vendedor abre a fila, encontra a proposta, confere o combinado e faz o próximo contato.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #CRM #Vendas #SoftwareSobMedida #TransformacaoDigital\n"
+        "texto": "O auditor pede uma aprovação antiga, e a equipe mergulha no grupo de mensagens, rolando print, figurinha e bom dia com florzinha. 🌼\n\nNa Cerrado Tech, a trilha de auditoria fica dentro do próprio sistema da sua operação. Cada pedido grava quem pediu, quem aprovou, a hora e o documento anexado. Para conferir uma decisão antiga, é só abrir o histórico.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "A proposta esfriou porque ninguém retornou na hora certa. 🧊\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #CRM #Vendas #SoftwareSobMedida #TransformacaoDigital\n"
+        "texto": "A aprovação estava no grupo, entre a figurinha e o bom dia. 🌼\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #Compliance #TrilhaDeAuditoria #SoftwareSobMedida #TransformacaoDigital\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-tech-t3-crm-2d.zip",
-      "kb": 428
+      "nome": "2026-12-comercial-tech-t6-compliance-2d.zip",
+      "kb": 479
     }
   },
   {
@@ -1702,7 +1581,7 @@
     "data": "2027-02-01",
     "descricao": "Comercial TB1 em vídeo vertical 9:16 (28,1 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 01/02 no @cerradofinancas (comercial: reel + story); 01/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Aguardando: a Tabellia sai quando o Instagram próprio dela for criado. Não postar no @cerradofinancas.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1760,6 +1639,81 @@
     "pacote": {
       "nome": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia.zip",
       "kb": 2163
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+    "frente": "contabilidade",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "C7",
+    "titulo": "O pagamento de ontem já está no controle?",
+    "data": "2027-02-01",
+    "descricao": "Comercial C7 em vídeo vertical 9:16 (38,9 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 01/02 no @cerradofinancas (comercial: reel + story); 01/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 401
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 203
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 237
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 246
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 261
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 389
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 12020
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "O dinheiro saiu do banco ontem, mas já entrou no controle financeiro ou ficou para a semana que vem?\n\nArraste para o lado e veja cada etapa.\n\nNo BPO financeiro e controladoria da Cerrado Contabilidade, localizamos cada pagamento, conferimos nota e valor e classificamos na categoria certa. Com a rotina conciliada, você recebe DRE gerencial e fluxo de caixa claros para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "O dinheiro saiu do banco ontem, mas já entrou no controle financeiro ou ficou para a semana que vem?\n\nNo BPO financeiro e controladoria da Cerrado Contabilidade, localizamos cada pagamento, conferimos nota e valor e classificamos na categoria certa. Com a rotina conciliada, você recebe DRE gerencial e fluxo de caixa claros para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "O pagamento de ontem já entrou no controle financeiro?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-contabil-c7-bpo-controladoria.zip",
+      "kb": 1712
     }
   },
   {
@@ -1833,6 +1787,52 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-tech-t3-crm-2d",
+    "frente": "tech",
+    "serie": "Comerciais em vídeo",
+    "capa": "capa-9x16.png",
+    "id": "T3-2D",
+    "formato": "2D",
+    "titulo": "A proposta esfriou",
+    "data": "2027-01-29",
+    "descricao": "Comercial T3 em cartoon 2D, vertical 9:16 (27 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 29/01 no @cerradofinancas (comercial: reel + story); 29/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 432
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 2999
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "A proposta saiu, o retorno ficou para depois, e o cliente esperou até esfriar. 🧊\n\nO CRM da Cerrado Tech organiza o histórico e mostra quem precisa retornar, quando e com qual informação. O vendedor abre a fila, encontra a proposta, confere o combinado e faz o próximo contato.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/tech\n\n#CerradoTech #CRM #Vendas #SoftwareSobMedida #TransformacaoDigital\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "A proposta esfriou porque ninguém retornou na hora certa. 🧊\n\nWhatsApp (67) 99351-5206\n\n#CerradoTech #CRM #Vendas #SoftwareSobMedida #TransformacaoDigital\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-tech-t3-crm-2d.zip",
+      "kb": 428
+    }
+  },
+  {
     "pasta": "2026-11-credito-financiamento-veiculo",
     "frente": "credito",
     "serie": "Produto a produto",
@@ -1900,119 +1900,6 @@
     "pacote": {
       "nome": "2026-11-credito-financiamento-veiculo.zip",
       "kb": 269
-    }
-  },
-  {
-    "pasta": "2026-11-chamada-institucional",
-    "frente": "institucional",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Tudo no seu negócio conversa?",
-    "data": "2027-01-29",
-    "descricao": "Um só parceiro para o seu negócio crescer.",
-    "orientacoes": [
-      "Postar em 29/01 no @cerradofinancas (chamada de 15 s: reel + story); 29/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 359
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1458
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Tudo no seu negócio conversa?\n\nO software organiza a operação. O contador enxerga os números. O crédito parte deles. E a sua equipe aprende a operar.\nSoftware, contabilidade, crédito, cursos e consultorias — com um só parceiro.\n\nFale com a gente no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br\n\n#CerradoFinancas #CerradoTech #Contabilidade #Credito #Cursos #Consultoria #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-institucional.zip",
-      "kb": 355
-    }
-  },
-  {
-    "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
-    "frente": "contabilidade",
-    "serie": "Comerciais em vídeo",
-    "capa": "carrossel-01.png",
-    "id": "C6",
-    "titulo": "Trocar de contador sem perder prazo",
-    "data": "2027-01-27",
-    "descricao": "Comercial C6 em vídeo vertical 9:16 (33,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
-    "orientacoes": [
-      "Postar em 27/01 no @cerradofinancas (comercial: reel + story); 27/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
-      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 541
-      },
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 235
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 168
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 262
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 195
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 441
-      },
-      {
-        "nome": "video-vertical.mp4",
-        "tipo": "video",
-        "kb": 9867
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Post do carrossel (Instagram e Facebook)",
-        "arquivo": "legenda-post.txt",
-        "texto": "Quer trocar de contador, mas tem medo de perder um prazo ou travar a folha de pagamento?\n\nArraste para o lado e veja cada etapa.\n\nNa Cerrado Contabilidade, a migração é digital e começa sempre pelo próximo vencimento da sua empresa. Conferimos os documentos que você já tem, organizamos o que falta pedir ao escritório anterior e acompanhamos cada etapa.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
-      },
-      {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "Quer trocar de contador, mas tem medo de perder um prazo ou travar a folha de pagamento?\n\nNa Cerrado Contabilidade, a migração é digital e começa sempre pelo próximo vencimento da sua empresa. Conferimos os documentos que você já tem, organizamos o que falta pedir ao escritório anterior e acompanhamos cada etapa.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "Quer trocar de contador sem perder prazo nem travar a folha?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-12-comercial-contabil-c6-troca-de-contador.zip",
-      "kb": 1816
     }
   },
   {
@@ -2085,18 +1972,55 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
+    "pasta": "2026-11-chamada-institucional",
+    "frente": "institucional",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Tudo no seu negócio conversa?",
+    "data": "2027-01-27",
+    "descricao": "Um só parceiro para o seu negócio crescer.",
+    "orientacoes": [
+      "Postar em 27/01 no @cerradofinancas (chamada de 15 s: reel + story); 27/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 359
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1458
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Tudo no seu negócio conversa?\n\nO software organiza a operação. O contador enxerga os números. O crédito parte deles. E a sua equipe aprende a operar.\nSoftware, contabilidade, crédito, cursos e consultorias — com um só parceiro.\n\nFale com a gente no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br\n\n#CerradoFinancas #CerradoTech #Contabilidade #Credito #Cursos #Consultoria #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-institucional.zip",
+      "kb": 355
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
-    "capa": "capa-9x16.png",
-    "id": "C7-2D",
-    "formato": "2D",
-    "titulo": "O boleto foi para a gaveta",
+    "capa": "carrossel-01.png",
+    "id": "C6",
+    "titulo": "Trocar de contador sem perder prazo",
     "data": "2027-01-25",
-    "descricao": "Comercial C7 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial C6 em vídeo vertical 9:16 (33,5 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 25/01 no @cerradofinancas (comercial: reel + story); 25/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
@@ -2105,29 +2029,59 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 405
+        "kb": 541
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 235
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 168
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 262
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 195
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 441
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 5421
+        "kb": 9867
       }
     ],
     "legendas": [
       {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "Quer trocar de contador, mas tem medo de perder um prazo ou travar a folha de pagamento?\n\nArraste para o lado e veja cada etapa.\n\nNa Cerrado Contabilidade, a migração é digital e começa sempre pelo próximo vencimento da sua empresa. Conferimos os documentos que você já tem, organizamos o que falta pedir ao escritório anterior e acompanhamos cada etapa.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
+      },
+      {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "O dinheiro sai do banco, o boleto vai para a gaveta e o lançamento fica para a semana que vem, junto com os outros cinquenta. 🗄️\n\nAssim a empresa anda olhando só pelo retrovisor. No BPO financeiro e controladoria da Cerrado Contabilidade, cada pagamento é localizado no banco, conferido em data e valor e classificado na categoria certa. Você recebe o resultado do mês e o fluxo de caixa prontos para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
+        "texto": "Quer trocar de contador, mas tem medo de perder um prazo ou travar a folha de pagamento?\n\nNa Cerrado Contabilidade, a migração é digital e começa sempre pelo próximo vencimento da sua empresa. Conferimos os documentos que você já tem, organizamos o que falta pedir ao escritório anterior e acompanhamos cada etapa.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "O boleto foi para a gaveta, e o furo de caixa apareceu no fim do mês. 🗄️\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira\n"
+        "texto": "Quer trocar de contador sem perder prazo nem travar a folha?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-contabil-c7-bpo-controladoria-2d.zip",
-      "kb": 400
+      "nome": "2026-12-comercial-contabil-c6-troca-de-contador.zip",
+      "kb": 1816
     }
   },
   {
@@ -2200,17 +2154,18 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+    "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
-    "capa": "carrossel-01.png",
-    "id": "C3",
-    "titulo": "A empresa mudou. A análise tributária acompanhou?",
+    "capa": "capa-9x16.png",
+    "id": "C7-2D",
+    "formato": "2D",
+    "titulo": "O boleto foi para a gaveta",
     "data": "2027-01-22",
-    "descricao": "Comercial C3 em vídeo vertical 9:16 (23,0 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial C7 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 22/01 no @cerradofinancas (comercial: reel + story); 22/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
@@ -2219,59 +2174,29 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 497
-      },
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 212
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 314
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 192
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 251
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 273
+        "kb": 405
       },
       {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 5537
+        "kb": 5421
       }
     ],
     "legendas": [
       {
-        "rede": "Post do carrossel (Instagram e Facebook)",
-        "arquivo": "legenda-post.txt",
-        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nArraste para o lado e veja cada etapa.\n\nA revisão compara os dados da operação com premissas claras: Fator R ou outro regime entram nas contas com exemplos da sua realidade, nada genérico. E mostra o impacto antes do fechamento.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo #Cuiaba\n"
-      },
-      {
         "rede": "Reel e story (Instagram)",
         "arquivo": "legenda-reel.txt",
-        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nA revisão compara os dados da operação com premissas claras: Fator R ou outro regime entram nas contas com exemplos da sua realidade, nada genérico. E mostra o impacto antes do fechamento.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo #Cuiaba\n"
+        "texto": "O dinheiro sai do banco, o boleto vai para a gaveta e o lançamento fica para a semana que vem, junto com os outros cinquenta. 🗄️\n\nAssim a empresa anda olhando só pelo retrovisor. No BPO financeiro e controladoria da Cerrado Contabilidade, cada pagamento é localizado no banco, conferido em data e valor e classificado na categoria certa. Você recebe o resultado do mês e o fluxo de caixa prontos para decidir.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira #Cuiaba\n"
       },
       {
         "rede": "TikTok",
         "arquivo": "legenda-tiktok.txt",
-        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo\n"
+        "texto": "O boleto foi para a gaveta, e o furo de caixa apareceu no fim do mês. 🗄️\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #BPOFinanceiro #Controladoria #FluxoDeCaixa #GestaoFinanceira\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-contabil-c3-gestao-tributaria.zip",
-      "kb": 1708
+      "nome": "2026-12-comercial-contabil-c7-bpo-controladoria-2d.zip",
+      "kb": 400
     }
   },
   {
@@ -2425,7 +2350,7 @@
     "data": "2027-01-20",
     "descricao": "Comercial TB1 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 20/01 no @cerradofinancas (comercial: reel + story); 20/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Aguardando: a Tabellia sai quando o Instagram próprio dela for criado. Não postar no @cerradofinancas.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -2458,6 +2383,81 @@
     "pacote": {
       "nome": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia-2d.zip",
       "kb": 476
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+    "frente": "contabilidade",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "C3",
+    "titulo": "A empresa mudou. A análise tributária acompanhou?",
+    "data": "2027-01-20",
+    "descricao": "Comercial C3 em vídeo vertical 9:16 (23,0 s), já editado, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 20/01 no @cerradofinancas (comercial: reel + story); 20/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 497
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 212
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 314
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 192
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 251
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 273
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 5537
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nArraste para o lado e veja cada etapa.\n\nA revisão compara os dados da operação com premissas claras: Fator R ou outro regime entram nas contas com exemplos da sua realidade, nada genérico. E mostra o impacto antes do fechamento.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo #Cuiaba\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nA revisão compara os dados da operação com premissas claras: Fator R ou outro regime entram nas contas com exemplos da sua realidade, nada genérico. E mostra o impacto antes do fechamento.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo #Cuiaba\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "A empresa mudou. A análise tributária acompanhou?\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #GestaoTributaria #SimplesNacional #PlanejamentoTributario #Empreendedorismo\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-contabil-c3-gestao-tributaria.zip",
+      "kb": 1708
     }
   },
   {
@@ -3144,7 +3144,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-cerraclass-cc7-introducao-a-automacao-com-ia-2d.zip",
-      "kb": 512
+      "kb": 513
     }
   },
   {
@@ -4345,6 +4345,51 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-tech-t7-dashboards",
+    "frente": "tech",
+    "serie": "Comerciais em vídeo",
+    "capa": "capa-9x16.png",
+    "id": "T7",
+    "titulo": "Três planilhas, três números: a decisão fica parada",
+    "data": "2026-12-28",
+    "descricao": "Comercial T7 em vídeo vertical 9:16 (36,6 s), refeito em 3D realista, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 28/12 no @cerradofinancas (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 744
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 19247
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "A reunião de diretoria começou com três planilhas na mesa, e cada uma trazia um número diferente. Enquanto a equipe discute qual versão está certa, a decisão fica parada.\n\nA Cerrado Tech constrói painéis de BI sob medida, que reúnem os indicadores da gestão em uma única tela: o resultado geral, a comparação com a meta, o filtro por unidade e, em cada número, a fonte e o horário da última atualização.\n\nConverse com a Cerrado Tech no WhatsApp (67) 99351-5206\ncerradofinancas.com.br/tech\n\n#CerradoTech #BI #Dashboard #SoftwareSobMedida #GestaoEmpresarial\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Três planilhas na mesa e três números diferentes: a decisão fica parada. A Cerrado Tech constrói painéis de BI sob medida, com a fonte e o horário em cada número. WhatsApp (67) 99351-5206\n\n#BI #Dashboard #SoftwareSobMedida #Gestao\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-tech-t7-dashboards.zip",
+      "kb": 744
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tabellia-tb2-cartorioforms-2d",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -4355,7 +4400,7 @@
     "data": "2026-12-28",
     "descricao": "Comercial TB2 em cartoon 2D, vertical 9:16 (38 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 28/12 no @cerradofinancas (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Aguardando: a Tabellia sai quando o Instagram próprio dela for criado. Não postar no @cerradofinancas.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
