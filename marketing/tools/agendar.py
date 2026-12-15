@@ -104,11 +104,11 @@ ANIMADO = "carrossel-animado.mp4"  # fora da agenda desde 14/12
 # ordem dos vídeos novos no Instagram de cada conta; o TikTok segue o Instagram. Id do comercial ("-2D" = cartoon)
 # ou o final do nome da pasta. A CerraClass segue a data da Turma 1 de 2027 de cada curso.
 ORDEM_VIDEOS = {
-    "cerradofinancas": ["C10", "T7-2D", "T5", "chamada-credito", "C9-2D", "C1", "T7", "C4", "C6-2D", "T3",
-                        "chamada-consultoria", "C2", "T5-2D", "C9", "chamada-cerrafood", "T8", "C3", "C7-2D",
-                        "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D", "C8", "chamada-tech", "T6", "T2",
-                        "chamada-contabilidade", "C5"],
-    "cerraai": ["CA1", "CA2", "CA3-2D", "chamada-cerraai", "CA3"],
+    "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T7-2D", "T5",
+                        "chamada-credito", "C9-2D", "C6-2D", "T3", "chamada-consultoria", "T5-2D", "C9",
+                        "chamada-cerrafood", "C7-2D", "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D",
+                        "C8", "chamada-tech", "T6", "T2", "chamada-contabilidade", "C5"],
+    "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA3-2D", "chamada-cerraai"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
                    "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],
@@ -164,7 +164,7 @@ def fila_financas(cs):
         "consultoria": por("Pranchas das consultorias"),
     }
     # as séries já saem na ordem pensada nos geradores (pela data antiga)
-    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8"))["data"] for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
+    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8")).get("data", "9999-99-99") for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
     for g in grupos.values():
         g.sort(key=lambda c: datas[c["pasta"]])
     fila = [post(c) for c in abertura]
@@ -187,7 +187,7 @@ def fila_financas(cs):
 def fila_cerraai(cs):
     """A campanha de lançamento (carrossel e os 2 comerciais) e depois a série de conteúdo, na ordem do gerador.
     O carrossel animado de cada campanha da série sai como Reel separado, quatro posts depois do carrossel."""
-    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8"))["data"] for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
+    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8")).get("data", "9999-99-99") for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
     lancamento = [c for c in cs if c["serie"] == "Lançamento"]
     serie = sorted((c for c in cs if c["serie"] != "Lançamento"), key=lambda c: datas[c["pasta"]])
     fila = []
@@ -231,7 +231,7 @@ def fila_cerraclass(cs):
 def fila_guiacademico(cs):
     """A apresentação primeiro e depois os temas, na ordem do gerador. O carrossel animado de cada tema sai como Reel
     separado, quatro posts depois do carrossel."""
-    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8"))["data"] for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
+    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8")).get("data", "9999-99-99") for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
     ordem = sorted(cs, key=lambda c: (not c["pasta"].endswith("-lancamento"), datas[c["pasta"]]))
     reels = [post(c, "Reel: carrossel animado", "carrossel-animado.mp4") for c in ordem if "carrossel-animado.mp4" in c["arquivos"]]
     fila, atraso = [], 4
@@ -245,7 +245,7 @@ def fila_guiacademico(cs):
 def fila_estreia(cs):
     """A apresentação primeiro, depois a série na ordem do gerador; o carrossel animado de cada um sai como Reel
     separado, quatro posts depois."""
-    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8"))["data"] for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
+    datas = {p.name: json.loads((p / "info.json").read_text(encoding="utf-8")).get("data", "9999-99-99") for p in ENTREGAS.iterdir() if (p / "info.json").exists()}
     ordem = sorted(cs, key=lambda c: ("-apresentacao-" not in c["pasta"], datas[c["pasta"]]))
     reels = [post(c, "Reel: carrossel animado", "carrossel-animado.mp4") for c in ordem if "carrossel-animado.mp4" in c["arquivos"]]
     fila, atraso = [], 4

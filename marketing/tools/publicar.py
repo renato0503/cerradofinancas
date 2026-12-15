@@ -159,7 +159,7 @@ def main(alvos=()):
         atuais = {c["pasta"]: c for c in json.loads(destino.read_text(encoding="utf-8"))}
         atuais.update({c["pasta"]: c for c in campanhas})
         campanhas = list(atuais.values())
-    campanhas.sort(key=lambda c: c["data"], reverse=True)
+    campanhas.sort(key=lambda c: c.get("data", ""), reverse=True)
     destino.write_text(json.dumps(campanhas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for c in campanhas:
         print(f"{c['pasta']}: {len(c['arquivos'])} arquivos, {len(c['legendas'])} legendas, zip {c['pacote']['kb']} KB")

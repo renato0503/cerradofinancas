@@ -163,11 +163,11 @@
   "futuras": [],
   "novos_ate": {
     "cerradofinancas": "2027-03-12",
-    "cerraai": "2027-01-06",
-    "cerraclass": "2027-01-18",
+    "cerraai": "2027-01-20",
+    "cerraclass": "2027-01-20",
     "guiacademico": "2026-12-21",
     "facebook-guiacademico": "2027-01-25",
-    "tiktok-cerradotech": "2027-02-17",
+    "tiktok-cerradotech": "2027-02-19",
     "tiktok-guiacademico": "2026-12-21"
   },
   "posts": [
@@ -1847,14 +1847,13 @@
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "pasta": "2026-11-cerraai-contabilidade",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Escritório de contabilidade",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-14",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
@@ -1967,24 +1966,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-cerraai-sigilo",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Sigilo profissional",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-16",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "pasta": "2026-11-cerraai-audio-reuniao",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Perguntar a uma reunião gravada",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-16",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc8-ciencia-de-dados-aplicada-2d",
@@ -2007,12 +2004,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "pasta": "2026-12-comercial-tech-t7-dashboards",
       "frente": "tech",
-      "titulo": "Três planilhas, três números",
+      "titulo": "Três planilhas, três números: a decisão fica parada",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-16",
       "conta": "cerradofinancas"
     },
@@ -2055,12 +2051,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "pasta": "2026-12-comercial-tech-t7-dashboards",
       "frente": "tech",
-      "titulo": "Três planilhas, três números",
+      "titulo": "Três planilhas, três números: a decisão fica parada",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-16",
       "conta": "tiktok-cerradotech"
     },
@@ -2084,19 +2079,19 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-18",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-11-cerraai-advocacia-criminal",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Post: carrossel do comercial",
+      "titulo": "Cerra.AI · Escritório de advocacia criminal",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-18",
       "conta": "cerraai"
@@ -2120,9 +2115,9 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce",
-      "frente": "tech",
-      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "frente": "contabilidade",
+      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-18",
@@ -2166,18 +2161,18 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce",
-      "frente": "tech",
-      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "frente": "contabilidade",
+      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-18",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-18",
@@ -2211,24 +2206,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "pasta": "2026-11-cerraai-mito-supercomputador",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Mito: precisa de supercomputador",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-21",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-apresentacao-cerraai",
+      "pasta": "2026-11-cerraai-lgpd",
       "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Cerra.AI · LGPD",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-21",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc5-introducao-a-analise-de-dados-2d",
@@ -2251,11 +2244,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-credito",
-      "frente": "credito",
-      "titulo": "Parcela ou custo total?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "frente": "tech",
+      "titulo": "O sistema está no ar. E a revisão de segurança?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2026-12-21",
       "conta": "cerradofinancas"
     },
@@ -2297,11 +2290,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-credito",
-      "frente": "credito",
-      "titulo": "Parcela ou custo total?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "frente": "tech",
+      "titulo": "O sistema está no ar. E a revisão de segurança?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2026-12-21",
       "conta": "tiktok-cerradotech"
     },
@@ -2334,20 +2327,19 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-23",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-11-cerraai-oncologia",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Post: carrossel do comercial",
+      "titulo": "Cerra.AI · Clínica de oncologia",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-23",
       "conta": "cerraai"
@@ -2371,12 +2363,11 @@
       "conta": "cerraclass"
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
+      "pasta": "2026-12-comercial-contabil-c4-fator-r",
       "frente": "contabilidade",
-      "titulo": "A venda fatiada igual pizza",
+      "titulo": "A folha mudou. E o Fator R?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-23",
       "conta": "cerradofinancas"
     },
@@ -2419,22 +2410,20 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
+      "pasta": "2026-12-comercial-contabil-c4-fator-r",
       "frente": "contabilidade",
-      "titulo": "A venda fatiada igual pizza",
+      "titulo": "A folha mudou. E o Fator R?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-23",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2026-12-23",
       "conta": "tiktok-cerradotech"
     },
@@ -2457,24 +2446,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-cerraai-pdf-escaneado",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · PDF escaneado",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-25",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "pasta": "2026-11-cerraai-ia-escondida",
       "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · A IA que a equipe já usa",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-25",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc3-consultoria-contabil-com-ia-2d",
@@ -2497,9 +2484,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c1-consultiva",
+      "pasta": "2026-12-comercial-contabil-ac1-auditoria-da-folha",
       "frente": "contabilidade",
-      "titulo": "Vendeu bem e o caixa apertou?",
+      "titulo": "Auditoria da folha de pagamento: holerite, ponto e banco conferidos",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-25",
@@ -2554,9 +2541,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c1-consultiva",
+      "pasta": "2026-12-comercial-contabil-ac1-auditoria-da-folha",
       "frente": "contabilidade",
-      "titulo": "Vendeu bem e o caixa apertou?",
+      "titulo": "Auditoria da folha de pagamento: holerite, ponto e banco conferidos",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-25",
@@ -2591,23 +2578,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2026-12-28",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "pasta": "2026-11-cerraai-rh",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · RH e departamento pessoal",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-28",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia-2d",
@@ -2630,9 +2616,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números: a decisão fica parada",
+      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+      "frente": "contabilidade",
+      "titulo": "A empresa mudou. A análise tributária acompanhou?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-28",
@@ -2677,20 +2663,20 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números: a decisão fica parada",
+      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+      "frente": "contabilidade",
+      "titulo": "A empresa mudou. A análise tributária acompanhou?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-28",
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2026-12-28",
       "conta": "tiktok-cerradotech"
     },
@@ -2714,24 +2700,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "pasta": "2026-11-cerraai-mito-inventa",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Mito: IA sempre inventa",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-30",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "pasta": "2026-11-cerraai-relatorio-lgpd",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Relatório LGPD",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2026-12-30",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc1-ia-na-gestao-2d",
@@ -2754,9 +2738,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c4-fator-r",
+      "pasta": "2026-12-comercial-contabil-c1-consultiva",
       "frente": "contabilidade",
-      "titulo": "A folha mudou. E o Fator R?",
+      "titulo": "Vendeu bem e o caixa apertou?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-30",
@@ -2801,9 +2785,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c4-fator-r",
+      "pasta": "2026-12-comercial-contabil-c1-consultiva",
       "frente": "contabilidade",
-      "titulo": "A folha mudou. E o Fator R?",
+      "titulo": "Vendeu bem e o caixa apertou?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2026-12-30",
@@ -2829,23 +2813,23 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "Dados do cliente de brinde no chamado",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-01",
       "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-rag",
+      "pasta": "2026-11-cerraai-gestao-publica",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Gestão pública",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-01",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-11-filme-videocomia",
@@ -2867,9 +2851,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem virar mudança de casa",
+      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "frente": "tech",
+      "titulo": "Três planilhas, três números",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -2925,9 +2909,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem virar mudança de casa",
+      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "frente": "tech",
+      "titulo": "Três planilhas, três números",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -2935,11 +2919,12 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "Dados do cliente de brinde no chamado",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-01",
       "conta": "tiktok-cerradotech"
     },
@@ -2962,24 +2947,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-stories-interativos",
+      "pasta": "2026-11-cerraai-offline",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
-      "peca": "Stories interativos (1 por dia) (repetição)",
+      "titulo": "Cerra.AI · Funciona sem internet",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-04",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-ocr",
+      "pasta": "2026-11-cerraai-anonimizar",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Anonimizar um texto",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-04",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia-2d",
@@ -3002,9 +2985,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce",
       "frente": "tech",
-      "titulo": "CRM: nenhuma proposta esfriando",
+      "titulo": "E-commerce: o mesmo estoque na loja e no site",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-04",
@@ -3049,9 +3032,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce",
       "frente": "tech",
-      "titulo": "CRM: nenhuma proposta esfriando",
+      "titulo": "E-commerce: o mesmo estoque na loja e no site",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-04",
@@ -3077,20 +3060,19 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-06",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-11-cerraai-juridico-corporativo",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
-      "peca": "Post: carrossel do comercial",
+      "titulo": "Cerra.AI · Jurídico e compliance corporativo",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-06",
       "conta": "cerraai"
@@ -3116,9 +3098,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-consultoria",
-      "frente": "consultorias",
-      "titulo": "A empresa cresceu. A estrutura acompanhou?",
+      "pasta": "2026-11-chamada-credito",
+      "frente": "credito",
+      "titulo": "Parcela ou custo total?",
       "peca": "Chamada de 15 s: Reel + story",
       "arquivo": "video-9x16.mp4",
       "data": "2027-01-06",
@@ -3163,9 +3145,18 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-consultoria",
-      "frente": "consultorias",
-      "titulo": "A empresa cresceu. A estrutura acompanhou?",
+      "pasta": "2026-11-chamada-credito",
+      "frente": "credito",
+      "titulo": "Parcela ou custo total?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
+      "data": "2027-01-06",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-chamada-cerraai",
+      "frente": "cerraai",
+      "titulo": "Seus documentos vão para a nuvem?",
       "peca": "TikTok: chamada de 15 s",
       "arquivo": "video-9x16.mp4",
       "data": "2027-01-06",
@@ -3191,24 +3182,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "pasta": "2026-11-cerraai-mito-ti",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Mito: precisa de equipe de TI",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-08",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "pasta": "2026-11-cerraai-fonte",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Resposta com fonte",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-08",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc10-bi-e-dashboards-com-ia-2d",
@@ -3231,11 +3220,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
       "frente": "contabilidade",
-      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
+      "titulo": "A venda fatiada igual pizza",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-08",
       "conta": "cerradofinancas"
     },
@@ -3278,11 +3268,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
       "frente": "contabilidade",
-      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
+      "titulo": "A venda fatiada igual pizza",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-08",
       "conta": "tiktok-cerradotech"
     },
@@ -3318,21 +3309,20 @@
       "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
       "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "peca": "Reel: comercial (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-11",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-cerraai-cartorios",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Cartórios",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-11",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc7-introducao-a-automacao-com-ia-2d",
@@ -3355,9 +3345,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
-      "frente": "tech",
-      "titulo": "Uma caneca, dois clientes",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem virar mudança de casa",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -3403,9 +3393,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
-      "frente": "tech",
-      "titulo": "Uma caneca, dois clientes",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem virar mudança de casa",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -3432,24 +3422,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "pasta": "2026-11-cerraai-workspaces",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Uma base por cliente",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-13",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-11-cerraai-home-care",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Cerra.AI · Saúde e home care",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-13",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc12-videos-com-ia-na-pratica-2d",
@@ -3472,9 +3460,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment",
-      "frente": "contabilidade",
-      "titulo": "Split Payment: quanto chega ao caixa?",
+      "pasta": "2026-12-comercial-tech-t3-crm",
+      "frente": "tech",
+      "titulo": "CRM: nenhuma proposta esfriando",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-13",
@@ -3519,9 +3507,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment",
-      "frente": "contabilidade",
-      "titulo": "Split Payment: quanto chega ao caixa?",
+      "pasta": "2026-12-comercial-tech-t3-crm",
+      "frente": "tech",
+      "titulo": "CRM: nenhuma proposta esfriando",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-13",
@@ -3547,24 +3535,23 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
       "data": "2027-01-15",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-apresentacao-cerraai",
+      "pasta": "2026-11-cerraai-arquivos-esquecidos",
       "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Cerra.AI · Arquivos esquecidos",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-15",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc11-prototipacao-de-apps-com-ia-2d",
@@ -3587,9 +3574,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerrafood",
-      "frente": "cerrafood",
-      "titulo": "Quanto custa cada prato?",
+      "pasta": "2026-11-chamada-consultoria",
+      "frente": "consultorias",
+      "titulo": "A empresa cresceu. A estrutura acompanhou?",
       "peca": "Chamada de 15 s: Reel + story",
       "arquivo": "video-9x16.mp4",
       "data": "2027-01-15",
@@ -3634,9 +3621,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerrafood",
-      "frente": "cerrafood",
-      "titulo": "Quanto custa cada prato?",
+      "pasta": "2026-11-chamada-consultoria",
+      "frente": "consultorias",
+      "titulo": "A empresa cresceu. A estrutura acompanhou?",
       "peca": "TikTok: chamada de 15 s",
       "arquivo": "video-9x16.mp4",
       "data": "2027-01-15",
@@ -3671,24 +3658,22 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "pasta": "2026-11-cerraai-mito-tudo-igual",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Mito: IA é tudo igual",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-18",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-11-cerraai-esquecimento",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Cerra.AI · Direito ao esquecimento",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-18",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-12-comercial-cerraclass-cc9-ia-na-farma-2d",
@@ -3711,11 +3696,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
       "frente": "tech",
-      "titulo": "O sistema está no ar. E a revisão de segurança?",
+      "titulo": "Uma caneca, dois clientes",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-18",
       "conta": "cerradofinancas"
     },
@@ -3758,11 +3744,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
       "frente": "tech",
-      "titulo": "O sistema está no ar. E a revisão de segurança?",
+      "titulo": "Uma caneca, dois clientes",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-18",
       "conta": "tiktok-cerradotech"
     },
@@ -3786,9 +3773,9 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-20",
@@ -3796,24 +3783,22 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-cerraai-industria",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Indústria e operação",
+      "peca": "Carrossel + story",
       "arquivo": null,
       "data": "2027-01-20",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
-      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "pasta": "2026-11-filme-videocomia-v3",
       "frente": "cerraclass",
-      "titulo": "Curso Consultoria Contábil com IA",
-      "peca": "Reel do curso (repetição)",
+      "titulo": "O Claude dirige. O HyperFrames filma.",
+      "peca": "Reel do curso",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-20",
-      "conta": "cerraclass",
-      "repeticao": true
+      "conta": "cerraclass"
     },
     {
       "pasta": "2026-10-curso-analise-de-dados",
@@ -3826,9 +3811,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
       "frente": "contabilidade",
-      "titulo": "A empresa mudou. A análise tributária acompanhou?",
+      "titulo": "Split Payment: quanto chega ao caixa?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-20",
@@ -3873,9 +3858,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
       "frente": "contabilidade",
-      "titulo": "A empresa mudou. A análise tributária acompanhou?",
+      "titulo": "Split Payment: quanto chega ao caixa?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-20",
@@ -3891,9 +3876,9 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "pasta": "2026-11-cerraai-pergunte-inventa",
       "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-22",
@@ -3901,9 +3886,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "pasta": "2026-11-cerraai-glossario-anonimizacao",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "titulo": "Cerra.AI · Glossário · Anonimização",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-22",
@@ -3911,9 +3896,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-consultoria-financeira-ia",
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Consultoria Financeira com IA",
+      "titulo": "Curso Consultoria Contábil com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-22",
@@ -3931,12 +3916,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
-      "frente": "contabilidade",
-      "titulo": "O boleto foi para a gaveta",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-cerrafood",
+      "frente": "cerrafood",
+      "titulo": "Quanto custa cada prato?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-22",
       "conta": "cerradofinancas"
     },
@@ -3979,12 +3963,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
-      "frente": "contabilidade",
-      "titulo": "O boleto foi para a gaveta",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-cerrafood",
+      "frente": "cerrafood",
+      "titulo": "Quanto custa cada prato?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-22",
       "conta": "tiktok-cerradotech"
     },
@@ -4007,20 +3990,19 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-25",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "pasta": "2026-11-cerraai-pergunte-arquivos",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-25",
@@ -4028,9 +4010,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-analise-de-dados",
+      "pasta": "2026-10-curso-consultoria-financeira-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Análise de Dados",
+      "titulo": "Curso Consultoria Financeira com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-25",
@@ -4048,11 +4030,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
       "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
+      "titulo": "O boleto foi para a gaveta",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-25",
       "conta": "cerradofinancas"
     },
@@ -4095,11 +4078,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
       "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
+      "titulo": "O boleto foi para a gaveta",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-25",
       "conta": "tiktok-cerradotech"
     },
@@ -4114,9 +4098,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "titulo": "Cerra.AI · Glossário · Trecho consultado",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-27",
@@ -4124,19 +4108,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-rag",
+      "pasta": "2026-11-apresentacao-cerraai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Apresentação institucional · Cerra.AI",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
       "arquivo": null,
       "data": "2027-01-27",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-bpmn-com-ia",
+      "pasta": "2026-10-curso-analise-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso Processos Empresariais BPMN com IA",
+      "titulo": "Curso Introdução à Análise de Dados",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-27",
@@ -4154,11 +4138,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-institucional",
-      "frente": "institucional",
-      "titulo": "Tudo no seu negócio conversa?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-27",
       "conta": "cerradofinancas"
     },
@@ -4202,11 +4186,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-institucional",
-      "frente": "institucional",
-      "titulo": "Tudo no seu negócio conversa?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-27",
       "conta": "tiktok-cerradotech"
     },
@@ -4221,29 +4205,29 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-29",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-stories-interativos",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
-      "peca": "Stories interativos (1 por dia) (repetição)",
+      "titulo": "Cerra.AI",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-29",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-automacao-com-ia",
+      "pasta": "2026-10-curso-bpmn-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Introdução à Automação com IA",
+      "titulo": "Curso Processos Empresariais BPMN com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-29",
@@ -4261,12 +4245,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm-2d",
-      "frente": "tech",
-      "titulo": "A proposta esfriou",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-institucional",
+      "frente": "institucional",
+      "titulo": "Tudo no seu negócio conversa?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-29",
       "conta": "cerradofinancas"
     },
@@ -4310,12 +4293,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm-2d",
-      "frente": "tech",
-      "titulo": "A proposta esfriou",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-institucional",
+      "frente": "institucional",
+      "titulo": "Tudo no seu negócio conversa?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-29",
       "conta": "tiktok-cerradotech"
     },
@@ -4340,9 +4322,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-ocr",
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
+      "titulo": "IA da semana · edição 01",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-01",
@@ -4350,19 +4332,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-11-cerraai-glossario-modelo-local",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-01",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ciencia-de-dados",
+      "pasta": "2026-10-curso-automacao-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
+      "titulo": "Curso Introdução à Automação com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-01",
@@ -4370,9 +4352,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-bi-dashboards-ia",
+      "pasta": "2026-10-curso-ciencia-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso BI e Dashboards com IA",
+      "titulo": "Curso Ciência de Dados Aplicada",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-01",
@@ -4380,11 +4362,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
+      "pasta": "2026-12-comercial-tech-t3-crm-2d",
+      "frente": "tech",
+      "titulo": "A proposta esfriou",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-01",
       "conta": "cerradofinancas"
     },
@@ -4428,11 +4411,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
+      "pasta": "2026-12-comercial-tech-t3-crm-2d",
+      "frente": "tech",
+      "titulo": "A proposta esfriou",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-01",
       "conta": "tiktok-cerradotech"
     },
@@ -4457,9 +4441,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
+      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-03",
@@ -4467,9 +4451,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-bi-dashboards-ia",
+      "pasta": "2026-10-curso-ciencia-de-dados",
       "frente": "cerraclass",
-      "titulo": "Curso BI e Dashboards com IA",
+      "titulo": "Curso Ciência de Dados Aplicada",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-03",
@@ -4477,9 +4461,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ciencia-de-dados",
+      "pasta": "2026-10-curso-bi-dashboards-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
+      "titulo": "Curso BI e Dashboards com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-03",
@@ -4487,12 +4471,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
-      "frente": "tech",
-      "titulo": "A aprovação perdida no grupo de mensagens",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+      "frente": "contabilidade",
+      "titulo": "O pagamento de ontem já está no controle?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-03",
       "conta": "cerradofinancas"
     },
@@ -4536,12 +4519,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
-      "frente": "tech",
-      "titulo": "A aprovação perdida no grupo de mensagens",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
+      "frente": "contabilidade",
+      "titulo": "O pagamento de ontem já está no controle?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-03",
       "conta": "tiktok-cerradotech"
     },
@@ -4556,9 +4538,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "pasta": "2026-11-cerraai-comparativo-nuvem",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-05",
@@ -4566,9 +4548,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-cerraai-glossario-rag",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "titulo": "Cerra.AI · Glossário · RAG",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-05",
@@ -4576,9 +4558,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-prototipacao-apps-ia",
+      "pasta": "2026-10-curso-bi-dashboards-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Prototipação de Apps com IA",
+      "titulo": "Curso BI e Dashboards com IA",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-05",
@@ -4586,21 +4568,22 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-apresentacao-cerraclass",
+      "pasta": "2026-10-curso-prototipacao-apps-ia",
       "frente": "cerraclass",
-      "titulo": "Apresentação institucional · CerraClass",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Curso Prototipação de Apps com IA",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-05",
       "conta": "cerraclass",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
-      "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
+      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
+      "frente": "tech",
+      "titulo": "A aprovação perdida no grupo de mensagens",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-05",
       "conta": "cerradofinancas"
     },
@@ -4644,11 +4627,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
-      "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
+      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
+      "frente": "tech",
+      "titulo": "A aprovação perdida no grupo de mensagens",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-05",
       "conta": "tiktok-cerradotech"
     },
@@ -4673,51 +4657,52 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-08",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "pasta": "2026-11-cerraai-stories-interativos",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
-      "peca": "Carrossel + story (repetição)",
+      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
+      "peca": "Stories interativos (1 por dia) (repetição)",
       "arquivo": null,
       "data": "2027-02-08",
       "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-10-cursos",
-      "frente": "cerraclass",
-      "titulo": "Cursos Cerraclass",
-      "peca": "Reel: o app da CerraClass (repetição)",
-      "arquivo": "video-extra-app-vertical.mp4",
-      "data": "2027-02-08",
-      "conta": "cerraclass",
       "repeticao": true
     },
     {
       "pasta": "2026-10-curso-prototipacao-apps-ia",
       "frente": "cerraclass",
       "titulo": "Curso Prototipação de Apps com IA",
-      "peca": "Carrossel + story (repetição)",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-02-08",
+      "conta": "cerraclass",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-11-apresentacao-cerraclass",
+      "frente": "cerraclass",
+      "titulo": "Apresentação institucional · CerraClass",
+      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
       "arquivo": null,
       "data": "2027-02-08",
       "conta": "cerraclass",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-tech",
-      "frente": "tech",
-      "titulo": "Quantas planilhas ainda seguram o seu processo?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma tributária: por onde começar?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-08",
       "conta": "cerradofinancas"
     },
@@ -4761,11 +4746,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-tech",
-      "frente": "tech",
-      "titulo": "Quantas planilhas ainda seguram o seu processo?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma tributária: por onde começar?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-08",
       "conta": "tiktok-cerradotech"
     },
@@ -4780,39 +4765,39 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-11-cerraai-glossario-ocr",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Cerra.AI · Glossário · OCR",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-10",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-apresentacao-cerraai",
+      "pasta": "2026-11-cerraai-material-checklist-lgpd",
       "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-10",
       "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-10-curso-ia-na-pratica",
-      "frente": "cerraclass",
-      "titulo": "Curso IA na Prática",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-02-10",
-      "conta": "cerraclass",
       "repeticao": true
     },
     {
       "pasta": "2026-10-cursos",
       "frente": "cerraclass",
       "titulo": "Cursos Cerraclass",
+      "peca": "Reel: o app da CerraClass (repetição)",
+      "arquivo": "video-extra-app-vertical.mp4",
+      "data": "2027-02-10",
+      "conta": "cerraclass",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-curso-ia-na-pratica",
+      "frente": "cerraclass",
+      "titulo": "Curso IA na Prática",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-10",
@@ -4820,11 +4805,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance",
+      "pasta": "2026-11-chamada-tech",
       "frente": "tech",
-      "titulo": "Compliance: quem aprovou esse pagamento?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Quantas planilhas ainda seguram o seu processo?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-10",
       "conta": "cerradofinancas"
     },
@@ -4868,11 +4853,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance",
+      "pasta": "2026-11-chamada-tech",
       "frente": "tech",
-      "titulo": "Compliance: quem aprovou esse pagamento?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Quantas planilhas ainda seguram o seu processo?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-10",
       "conta": "tiktok-cerradotech"
     },
@@ -4887,19 +4872,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Chamada de 15 s: Reel + story (repetição)",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-12",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
+      "pasta": "2026-11-cerraai-contabilidade",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "titulo": "Cerra.AI · Escritório de contabilidade",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-12",
@@ -4907,9 +4892,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ia-farma",
+      "pasta": "2026-10-curso-ia-na-pratica",
       "frente": "cerraclass",
-      "titulo": "Curso IA em Ação Farma",
+      "titulo": "Curso IA na Prática",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-12",
@@ -4917,9 +4902,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ia-na-pratica",
+      "pasta": "2026-10-cursos",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Prática",
+      "titulo": "Cursos Cerraclass",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-12",
@@ -4927,9 +4912,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "pasta": "2026-12-comercial-tech-t6-compliance",
       "frente": "tech",
-      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "titulo": "Compliance: quem aprovou esse pagamento?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-12",
@@ -4975,9 +4960,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "pasta": "2026-12-comercial-tech-t6-compliance",
       "frente": "tech",
-      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "titulo": "Compliance: quem aprovou esse pagamento?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-12",
@@ -5004,19 +4989,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-11-cerraai-sigilo",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Post: carrossel do comercial (repetição)",
-      "arquivo": null,
-      "data": "2027-02-15",
-      "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-10-cerra-ai",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI",
+      "titulo": "Cerra.AI · Sigilo profissional",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-15",
@@ -5024,9 +4999,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ia-na-gestao",
+      "pasta": "2026-11-cerraai-audio-reuniao",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Perguntar a uma reunião gravada",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "data": "2027-02-15",
+      "conta": "cerraai",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-curso-ia-farma",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Gestão",
+      "titulo": "Curso IA em Ação Farma",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-15",
@@ -5034,9 +5019,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ia-farma",
+      "pasta": "2026-10-curso-ia-na-gestao",
       "frente": "cerraclass",
-      "titulo": "Curso IA em Ação Farma",
+      "titulo": "Curso IA na Gestão",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-15",
@@ -5044,11 +5029,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-contabilidade",
-      "frente": "contabilidade",
-      "titulo": "Imposto em dia. E a gestão?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "frente": "tech",
+      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-15",
       "conta": "cerradofinancas"
     },
@@ -5092,11 +5077,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-contabilidade",
-      "frente": "contabilidade",
-      "titulo": "Imposto em dia. E a gestão?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
+      "frente": "tech",
+      "titulo": "ERP sob medida: vendeu, e o estoque sabe?",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-15",
       "conta": "tiktok-cerradotech"
     },
@@ -5111,19 +5096,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Comercial: Reel + story (repetição)",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: comercial (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-17",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "pasta": "2026-11-cerraai-advocacia-criminal",
       "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
+      "titulo": "Cerra.AI · Escritório de advocacia criminal",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-17",
@@ -5131,9 +5116,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-excel-com-ia",
+      "pasta": "2026-10-curso-ia-na-gestao",
       "frente": "cerraclass",
-      "titulo": "Curso Excel com IA",
+      "titulo": "Curso IA na Gestão",
       "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-17",
@@ -5141,9 +5126,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ia-na-gestao",
+      "pasta": "2026-10-curso-ia-farma",
       "frente": "cerraclass",
-      "titulo": "Curso IA na Gestão",
+      "titulo": "Curso IA em Ação Farma",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-17",
@@ -5151,11 +5136,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "pasta": "2026-11-chamada-contabilidade",
       "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Imposto em dia. E a gestão?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-17",
       "conta": "cerradofinancas"
     },
@@ -5199,11 +5184,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "pasta": "2026-11-chamada-contabilidade",
       "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Imposto em dia. E a gestão?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-17",
       "conta": "tiktok-cerradotech"
     },
@@ -5218,9 +5203,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-modelo-local",
+      "pasta": "2026-11-cerraai-mito-supercomputador",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Modelo local",
+      "titulo": "Cerra.AI · Mito: precisa de supercomputador",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-19",
@@ -5228,29 +5213,29 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-mande-sua-duvida",
+      "pasta": "2026-11-cerraai-lgpd",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Mande a sua dúvida",
+      "titulo": "Cerra.AI · LGPD",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-19",
       "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
-      "frente": "cerraclass",
-      "titulo": "Consultoria Financeira com IA: o caixa da próxima semana",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-02-19",
-      "conta": "cerraclass",
       "repeticao": true
     },
     {
       "pasta": "2026-10-curso-excel-com-ia",
       "frente": "cerraclass",
       "titulo": "Curso Excel com IA",
+      "peca": "Reel do curso (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-02-19",
+      "conta": "cerraclass",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "frente": "cerraclass",
+      "titulo": "Curso Consultoria Contábil com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-19",
@@ -5258,15 +5243,13 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números",
-      "peca": "Comercial: Reel + story (repetição)",
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Contratação marcada. Falta documento.",
+      "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-19",
-      "conta": "cerradofinancas",
-      "repeticao": true
+      "conta": "cerradofinancas"
     },
     {
       "pasta": "2026-11-contabil-sabia-certidao-negativa",
@@ -5308,6 +5291,15 @@
       "repeticao": true
     },
     {
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Contratação marcada. Falta documento.",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-02-19",
+      "conta": "tiktok-cerradotech"
+    },
+    {
       "pasta": "2026-12-facebook-guiacademico-orientador",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
@@ -5328,19 +5320,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
       "data": "2027-02-22",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-comparativo-nuvem",
+      "pasta": "2026-11-cerraai-oncologia",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Comparativo · IA na nuvem × Cerra.AI",
+      "titulo": "Cerra.AI · Clínica de oncologia",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-22",
@@ -5348,20 +5340,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc8-ciencia-de-dados-aplicada-2d",
+      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia",
       "frente": "cerraclass",
-      "titulo": "Ciência de Dados: o modelo que decorou o gabarito",
+      "titulo": "Consultoria Financeira com IA: o caixa da próxima semana",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-22",
       "conta": "cerraclass",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-consultoria-contabil-ia",
+      "pasta": "2026-10-curso-excel-com-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Consultoria Contábil com IA",
+      "titulo": "Curso Excel com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-22",
@@ -5369,9 +5360,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce",
+      "pasta": "2026-12-comercial-tech-t7-dashboards",
       "frente": "tech",
-      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "titulo": "Três planilhas, três números: a decisão fica parada",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-22",
@@ -5428,9 +5419,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-rag",
+      "pasta": "2026-11-cerraai-pdf-escaneado",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · RAG",
+      "titulo": "Cerra.AI · PDF escaneado",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-24",
@@ -5438,21 +5429,22 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-stories-interativos",
+      "pasta": "2026-11-cerraai-ia-escondida",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Stories interativos · enquetes, quiz e caixinhas",
-      "peca": "Stories interativos (1 por dia) (repetição)",
+      "titulo": "Cerra.AI · A IA que a equipe já usa",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-24",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia",
+      "pasta": "2026-12-comercial-cerraclass-cc8-ciencia-de-dados-aplicada-2d",
       "frente": "cerraclass",
-      "titulo": "Excel com IA: o total sumiu da planilha",
+      "titulo": "Ciência de Dados: o modelo que decorou o gabarito",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-24",
       "conta": "cerraclass",
       "repeticao": true
@@ -5468,11 +5460,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-credito",
-      "frente": "credito",
-      "titulo": "Parcela ou custo total?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c2-abertura-de-cnpj",
+      "frente": "contabilidade",
+      "titulo": "Primeiro cliente chegando. A empresa está pronta?",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-24",
       "conta": "cerradofinancas",
       "repeticao": true
@@ -5527,20 +5519,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-26",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-ocr",
+      "pasta": "2026-11-cerraai-rh",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · OCR",
+      "titulo": "Cerra.AI · RH e departamento pessoal",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-26",
@@ -5548,12 +5539,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc5-introducao-a-analise-de-dados-2d",
+      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia",
       "frente": "cerraclass",
-      "titulo": "Análise de Dados: os trigêmeos da planilha",
+      "titulo": "Excel com IA: o total sumiu da planilha",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-26",
       "conta": "cerraclass",
       "repeticao": true
@@ -5569,12 +5559,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
-      "frente": "contabilidade",
-      "titulo": "A venda fatiada igual pizza",
+      "pasta": "2026-12-comercial-tech-t8-cyberseguranca",
+      "frente": "tech",
+      "titulo": "O sistema está no ar. E a revisão de segurança?",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-26",
       "conta": "cerradofinancas",
       "repeticao": true
@@ -5639,19 +5628,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-11-cerraai-mito-inventa",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
-      "peca": "Post: carrossel do comercial (repetição)",
-      "arquivo": null,
-      "data": "2027-03-01",
-      "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-11-cerraai-material-checklist-lgpd",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Material · Checklist IA e LGPD (PDF)",
+      "titulo": "Cerra.AI · Mito: IA sempre inventa",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-01",
@@ -5659,11 +5638,22 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerraclass",
+      "pasta": "2026-11-cerraai-relatorio-lgpd",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Relatório LGPD",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "data": "2027-03-01",
+      "conta": "cerraai",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-12-comercial-cerraclass-cc5-introducao-a-analise-de-dados-2d",
       "frente": "cerraclass",
-      "titulo": "Sua equipe aprende IA fazendo?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Análise de Dados: os trigêmeos da planilha",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-03-01",
       "conta": "cerraclass",
       "repeticao": true
@@ -5679,9 +5669,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c1-consultiva",
+      "pasta": "2026-12-comercial-contabil-c4-fator-r",
       "frente": "contabilidade",
-      "titulo": "Vendeu bem e o caixa apertou?",
+      "titulo": "A folha mudou. E o Fator R?",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-01",
@@ -5738,19 +5728,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-03-03",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-inventa",
+      "pasta": "2026-11-cerraai-gestao-publica",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Se a informação não estiver nos documentos, ele inventa?",
+      "titulo": "Cerra.AI · Gestão pública",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-03",
@@ -5758,12 +5748,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc3-consultoria-contabil-com-ia-2d",
+      "pasta": "2026-11-chamada-cerraclass",
       "frente": "cerraclass",
-      "titulo": "Consultoria Contábil com IA: a DRE que virou leque",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "titulo": "Sua equipe aprende IA fazendo?",
+      "peca": "Chamada de 15 s: Reel + story (repetição)",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-03-03",
       "conta": "cerraclass",
       "repeticao": true
@@ -5779,9 +5768,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números: a decisão fica parada",
+      "pasta": "2026-12-comercial-contabil-ac1-auditoria-da-folha",
+      "frente": "contabilidade",
+      "titulo": "Auditoria da folha de pagamento: holerite, ponto e banco conferidos",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-03",
@@ -5838,9 +5827,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-glossario-anonimizacao",
+      "pasta": "2026-11-cerraai-offline",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Anonimização",
+      "titulo": "Cerra.AI · Funciona sem internet",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-05",
@@ -5848,9 +5837,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-pergunte-arquivos",
+      "pasta": "2026-11-cerraai-anonimizar",
       "frente": "cerraai",
-      "titulo": "Cerra.AI · Pergunte ao Cerra.AI · Quais arquivos ele consegue ler?",
+      "titulo": "Cerra.AI · Anonimizar um texto",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-05",
@@ -5858,9 +5847,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia-2d",
+      "pasta": "2026-12-comercial-cerraclass-cc3-consultoria-contabil-com-ia-2d",
       "frente": "cerraclass",
-      "titulo": "Consultoria Financeira com IA: a bola de cristal do caixa",
+      "titulo": "Consultoria Contábil com IA: a DRE que virou leque",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -5879,9 +5868,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c4-fator-r",
+      "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
       "frente": "contabilidade",
-      "titulo": "A folha mudou. E o Fator R?",
+      "titulo": "A empresa mudou. A análise tributária acompanhou?",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-05",
@@ -5948,9 +5937,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-08",
@@ -5958,19 +5947,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-apresentacao-cerraai",
+      "pasta": "2026-11-cerraai-juridico-corporativo",
       "frente": "cerraai",
-      "titulo": "Apresentação institucional · Cerra.AI",
-      "peca": "Apresentação: carrossel + story (fixar no perfil) (repetição)",
+      "titulo": "Cerra.AI · Jurídico e compliance corporativo",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-08",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc1-ia-na-gestao-2d",
+      "pasta": "2026-12-comercial-cerraclass-cc4-consultoria-financeira-com-ia-2d",
       "frente": "cerraclass",
-      "titulo": "IA na Gestão: a reunião que marcou outra reunião",
+      "titulo": "Consultoria Financeira com IA: a bola de cristal do caixa",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -5989,12 +5978,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+      "pasta": "2026-12-comercial-contabil-c1-consultiva",
       "frente": "contabilidade",
-      "titulo": "Trocar de contador sem virar mudança de casa",
+      "titulo": "Vendeu bem e o caixa apertou?",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-03-08",
       "conta": "cerradofinancas",
       "repeticao": true
@@ -6049,19 +6037,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-11-cerraai-mito-ti",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Post: carrossel do comercial (repetição)",
-      "arquivo": null,
-      "data": "2027-03-10",
-      "conta": "cerraai",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-11-cerraai-glossario-trecho-consultado",
-      "frente": "cerraai",
-      "titulo": "Cerra.AI · Glossário · Trecho consultado",
+      "titulo": "Cerra.AI · Mito: precisa de equipe de TI",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-10",
@@ -6069,31 +6047,43 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-filme-videocomia",
-      "frente": "cerraclass",
-      "titulo": "Estes vídeos não têm estúdio",
-      "peca": "Reel do curso (repetição)",
-      "arquivo": "video-vertical.mp4",
-      "data": "2027-03-10",
-      "conta": "cerraclass",
-      "repeticao": true
-    },
-    {
-      "pasta": "2026-10-curso-bi-dashboards-ia",
-      "frente": "cerraclass",
-      "titulo": "Curso BI e Dashboards com IA",
+      "pasta": "2026-11-cerraai-fonte",
+      "frente": "cerraai",
+      "titulo": "Cerra.AI · Resposta com fonte",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-10",
-      "conta": "cerraclass",
+      "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm",
-      "frente": "tech",
-      "titulo": "CRM: nenhuma proposta esfriando",
+      "pasta": "2026-12-comercial-cerraclass-cc1-ia-na-gestao-2d",
+      "frente": "cerraclass",
+      "titulo": "IA na Gestão: a reunião que marcou outra reunião",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
+      "data": "2027-03-10",
+      "conta": "cerraclass",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-10-curso-ciencia-de-dados",
+      "frente": "cerraclass",
+      "titulo": "Curso Ciência de Dados Aplicada",
+      "peca": "Carrossel + story (repetição)",
+      "arquivo": null,
+      "data": "2027-03-10",
+      "conta": "cerraclass",
+      "repeticao": true
+    },
+    {
+      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "frente": "tech",
+      "titulo": "Três planilhas, três números",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-03-10",
       "conta": "cerradofinancas",
       "repeticao": true
@@ -6148,40 +6138,39 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-12",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-11-cerraai-cartorios",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Post: carrossel do comercial (repetição)",
+      "titulo": "Cerra.AI · Cartórios",
+      "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-12",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraclass-cc2-excel-com-ia-2d",
+      "pasta": "2026-11-filme-videocomia",
       "frente": "cerraclass",
-      "titulo": "Excel com IA: o fantasma da planilha",
-      "peca": "Comercial: Reel + story (repetição)",
+      "titulo": "Estes vídeos não têm estúdio",
+      "peca": "Reel do curso (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-03-12",
       "conta": "cerraclass",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-curso-ciencia-de-dados",
+      "pasta": "2026-10-curso-bi-dashboards-ia",
       "frente": "cerraclass",
-      "titulo": "Curso Ciência de Dados Aplicada",
+      "titulo": "Curso BI e Dashboards com IA",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-03-12",
@@ -6189,11 +6178,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-consultoria",
-      "frente": "consultorias",
-      "titulo": "A empresa cresceu. A estrutura acompanhou?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce",
+      "frente": "tech",
+      "titulo": "E-commerce: o mesmo estoque na loja e no site",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-03-12",
       "conta": "cerradofinancas",
       "repeticao": true
