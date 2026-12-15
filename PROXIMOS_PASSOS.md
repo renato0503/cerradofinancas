@@ -1,4 +1,48 @@
-﻿# Próximos passos: Cerrado Finanças & Tech
+# Próximos passos: Cerrado Finanças & Tech
+
+**Auditoria, série nova da Cerrado Contabilidade, 12/12/2026 (sem publicar e sem commit).**
+- **AC1 Auditoria da folha pronto** em 3D realista: `marketing/gravacaoes-comerciais-tech-contabilidade/finalizado/AC1-auditoria-da-folha-reel3d.mp4` (39,3 s). Aprovado em 12/12 (só a música não agradou, sem refazer). Falta entrar na agenda.
+- **AC2 (pagamentos a fornecedores, 38,64 s) e T2 (ERP sob medida, 42,36 s) aprovados e publicados na Central de Marketing em 15/12** (`commit c0b5118`, junto com os demais 12 vídeos 3D do Blender).
+- **AC3 (conciliação bancária, 35,33 s) pronto em 15/12 no padrão Blender 3D** em `marketing/gravacaoes-comerciais-tech-contabilidade/finalizado/AC3-conciliacao-bancaria-reel3d.mp4` (+ `.srt` e capa). Aguardando aprovação do Renato (sem publicar e sem commit). AC4 a AC6 continuam em rascunho em [auditoria/](marketing/gravacaoes-comerciais-tech-contabilidade/auditoria/README.md).
+- **Frente Cerra.AI 100% fechada em 3D realista no Blender (`CA1` a `CA4`):** **CA4** (37,5 s, aprovado em 12/12), **CA2** (27,4 s, 14/12), **CA1** (28,8 s, 14/12) e **CA3** (44,0 s, 15/12) em `finalizado/*-reel3d.mp4`. Falta entrar na agenda (sem publicar e sem commit).
+- **Todos os 8 gravados de 09/12 com o Renato falando dentro da cena 3D no Blender estão prontos** em `marketing/gravacaoes-comerciais-tech-contabilidade/finalizado/*-reel3d.mp4` (+ `.srt` e capa): **C1** (26 s), **C10** (30 s), **C4** (24,2 s), **C2** (24,4 s), **CA2** (27,4 s), **C3** (27,1 s), **T8** (23,9 s) e **CA1** (28,8 s, pronto em 14/12). Aguardando revisão final de áudio no celular, decisão de commit e agendamento (sem publicar e sem commit). O C10 perde o sentido depois de 31/12.
+
+**Agenda de marketing com vídeos 2D, 12/12/2026 (publicada, commit 89f3e66).**
+- **Regra nova, desde 14/12:** em cada dia de post (seg, qua, sex), cada Instagram tem um carrossel estático e um vídeo. Os 22 cartoons 2D alternam com os comerciais gravados e 3D; a ordem está em `ORDEM_VIDEOS`, no `marketing/tools/agendar.py`.
+- **Carrossel animado saiu** da agenda e do site (`exclude` no `_config.yml`). Os arquivos continuam no repositório.
+- **Vídeo novo acaba em:** @cerra.ai 01/01, @cerraclass 18/01, @cerradofinancas 22/02, @guiacademico 21/12. Depois disso, um vídeo só repete após 28 dias.
+- **CC9 (IA na Farma) está marcado para 18/01:** publicar a página nova do curso em cerraclass.com.br antes dessa data.
+- **T7 refeito em 3D realista (Blender) e na agenda em 28/12** (commit 1491584). Como gerar: `marketing/gravacaoes-comerciais-tech-contabilidade/tech/T7-dashboards/edicao/blender/README.md`. **Aprovado pelo Renato como padrão de todo vídeo 3D**, sempre de 33 a 44 s: skill `marketing/.claude/skills/video-3d-blender`.
+- **Tabellia fora da agenda até ter Instagram próprio** (decisão de 12/12): TB1, TB1-2D, TB2-2D e os 3D TB2 a TB5. Para voltar: tirar as pastas de `FORA_DA_AGENDA` no `agendar.py` e criar a conta dela.
+- Último vídeo novo do @cerradofinancas agora é 17/02.
+
+**CerraClass: cartoons dos 12 cursos e site, 12/12/2026 (vídeos sem publicar e sem commit; site só em prévia).**
+- **Vídeos prontos:** `marketing/gravacaoes-comerciais-tech-contabilidade/finalizados_2d/` tem um cartoon cômico por curso, CC1 a CC12, com `.srt` e capa. Como gerar: [README da pasta](marketing/gravacaoes-comerciais-tech-contabilidade/finalizados_2d/README.md).
+- **IA na Farma é para propagandistas** (representantes que visitam médicos), não para farmácias. O CC9 e a página do curso foram refeitos. Versão antiga do vídeo em `_anteriores/CC9-farmacia/`.
+- **Site CerraClass** (`D:\Dev\CerraClass`): a página do IA na Farma e a reforma de `/presenciais` estão na [prévia](https://cerraclass--farma-propagandista-3l9mn8y8.web.app/presencial/pres-ia-farma), que vale até 11/01/2027. Detalhes em `D:\Dev\CerraClass\ESTADO_ATUAL.md`, §0.
+
+Para continuar:
+1. Renato confere a ementa do IA na Farma e autoriza publicar a prévia em cerraclass.com.br. **Publicar o site antes do vídeo CC9**, porque a página no ar ainda fala de farmácia.
+2. Renato ouve a entonação da voz nos 11 vídeos novos (só imagem e volume foram conferidos).
+3. Corrigir os roteiros 3D de CC8 a CC11 antes de gravar: dizem "um sábado", mas são 4 encontros.
+4. Atualizar `marketing/dados/cerraclass-cursos.json`: falta o curso Vídeos com IA e a ementa nova do IA na Farma.
+5. Definir a data da Turma 2 de IA na Farma e de BI e Dashboards.
+6. TB3 e TB4 (Tabellia em cartoon) estão pausados a pedido do Renato.
+
+
+**GA1 do Guia Acadêmico: v1 renderizado em 09/12/2026 e assistido pelo Renato (sem publicar, sem commit).** O Reel tem **63,2 s** e o Story **29,53 s**, entregues em `marketing/entregas/2026-12-mestrado-doutorado-analise-quantitativa/`. O Renato aprovou conteúdo e voz, mas pediu **mais dinamismo e mais elementos em cena** — as imagens “pareceram transição de slide” — e que o trecho em que ele **lê o celular (T09) seja somente áudio**. A revisão está registrada em [FEEDBACK-RENATO.md](marketing/gravacaoes-comerciais-tech-contabilidade/guiacademico/GA1-mestrado-doutorado-analise-quantitativa/edicao/FEEDBACK-RENATO.md); o handoff completo segue em [HANDOFF-GEMINI-NEON.md](marketing/gravacaoes-comerciais-tech-contabilidade/guiacademico/GA1-mestrado-doutorado-analise-quantitativa/edicao/HANDOFF-GEMINI-NEON.md). Também chegaram gravações novas de **C1, C2, C3, C4, C10, CA1, CA2 e T8**, já guardadas em `brutos/2026-12-09/`; a revisão de takes dos demais ainda não foi feita.
+
+**Regravações dos comerciais, 07/12/2026.** Em `marketing/gravacaoes-comerciais-tech-contabilidade/`: **CC4** excluído, regravar inteiro (garantir a frase "Na Consultoria Financeira com IA da CerraClass, você pratica diagnóstico, fluxo de caixa e cenários"). **T1 e T4**: visual aprovado, áudio ruim (WhatsApp 62 kbps, ruído alto); regravar a fala dos dois, por dublagem frase a frase (gravador do celular a um palmo da boca, cômodo pequeno, sem ventilador) ou regravando os planos de rosto grande; a montagem é reaproveitada. Em todas: mandar os arquivos originais (Drive/cabo), nunca pelo WhatsApp. **C2** (`finalizado/C2-abertura-de-cnpj.mp4`, 33,6 s): vaza a voz do Felipe (quem filmava) dizendo algo como "um" entre 9 e 10 s e entre 15 e 16 s; em ~20 s a Camila alonga demais o "Cada". Corrigir na edição (cortar/abafar os vazamentos e encurtar o "Cada") ou, se não der, regravar esses trechos.
+
+**Comerciais gravados (33 vídeos), 03/12/2026 (sem commit).** Em `marketing/gravacaoes-comerciais-tech-contabilidade/`, cada vídeo (T1–T8, C1–C8, TB1–TB6, CC1–CC11) tem direção própria (`DIRECAO.md`: linguagem D01–D16, paleta da marca, câmera, 3D, som, B-roll, gravação, pós e distribuição), storyboards de 20 e 60 planos e `timeline.json`. Os documentos da raiz viraram índices. Tudo sai de `_producao/gerar.py` + `_producao/dados_*.py` (editar a direção lá e regenerar). Falta: Renato revisar as direções; C4 e C8 com o responsável contábil; preparar telas fictícias; gravar a partir de 11/12 (plano em 7 dias no `GRAVACAO.md`). **Oficina 3D** em `_3d/`: 34 cenas Three.js (uma por vídeo + CC-FECHO das 10 cadeiras), pranchas aprovadas em `_3d/pranchas/`; 10 modelos CC0 da Poly Haven (baixar com `python -X utf8 _3d/preparar.py`; ficam fora do git); falta gerar as sequências RGBA (`_3d/pranchas.py --seq ID`) quando cada vídeo for editado. Sequências RGBA das 34 cenas prontas em `_3d/render/` (PNG + ProRes 4444), renderizadas na RTX 4060. **Kit de elementos** em `_kit/SPRINTS.md` (S1 ícones → S6 ensaio; interações com mão, dedos e cabeça via MediaPipe na GPU): S1 feita (49 ícones, 4 famílias), próxima é a S2 (animações de assinatura).
+
+**Estúdio de vídeo, 02/12/2026.** O [guia de séries híbridas](skills_video/SERIES-HIBRIDAS.md) inclui uma cena-base local com duas ações. O próximo teste liga o palco à timeline do HyperFrames e mede o reaproveitamento em um segundo episódio.
+
+**Biblioteca de estilos de vídeo, 02/12/2026 (sem commit).** [`skills_video/estilos/`](skills_video/estilos/README.md) tem 14 estilos em HTML, um por arquivo, todos já no formato de composição do HyperFrames:
+- **Os estilos:** 01 manchete, 02 tela em foco, 03 caderno, 05 painel, 06 trilho, 07 antes×depois, 08 ficha, 09 conversa, 10 terminal, 11 editorial, 12 rede, 13 número, 14 assinatura e 15 faixa. O número 04 é da outra frente: não mexer.
+- **Formatos e marcas:** cada estilo sai em 16:9 e 9:16 e veste as 7 marcas por `?tema=`.
+- **Galeria e conferência:** a galeria é `index.html`. As miniaturas e pranchas saem de `capturar.py`.
+- **Atenção no render:** `onUpdate` não roda no `seek` do HyperFrames. Por isso o `contar` faz um `set` por quadro.
 
 Ponto de partida para retomar o trabalho. Última atualização: 27/11/2026.
 
@@ -14,6 +58,54 @@ ela tem o resumo do que foi feito, o que falta e um prompt pronto para colar.
 | [`marketing/HISTORICO.md`](marketing/HISTORICO.md) | O que foi produzido em marketing, decisões de conteúdo e pendências |
 
 Nenhum desses arquivos é publicado no site (estão no `exclude` do `_config.yml`).
+
+## Sessão de 27/11/2026 (celular da /fabrica, pasta skills_video e comercial Cerrado Tech)
+
+**/fabrica no celular (publicado, `eb221ca`):**
+- **O que mudou:** o celular **não roda mais 3D ao vivo**, porque renderizava mal no navegador do celular. Cada seção mostra
+  um painel com um vídeo curto do objeto (`assets/fabrica/videos/<id>.mp4`, ~70 KB cada, gerados por
+  `fabrica-estudio/videos.py`), que toca quando o painel entra na tela.
+- **Monte o seu sistema:** desenha a tela 2D do ERP numa moldura de notebook.
+- **Leveza:** sem desfoque nem fundo fixo. O Three.js nem é baixado no celular.
+- **No PC:** nada mudou.
+
+**Pasta `skills_video/` na raiz (sem commit):**
+- É o "coringa" para qualquer IA produzir vídeo da Cerrado. Começa pelo `README.md` e pelo `AGENTS.md`.
+- Tem regras, processo, receitas, todos os comandos, o dicionário de motion, o catálogo dos objetos 3D, as identidades
+  de marca, os modelos e exemplos, e 47 skills copiadas.
+- `ferramentas/sincronizar_skills.py` atualiza tudo a partir das fontes. `verificar_ambiente.py` confere a máquina.
+  `alinhar_roteiro.py` cruza o texto do roteiro com os tempos da voz.
+- Está no `exclude` do `_config.yml`.
+
+**Comercial Cerrado Tech "A empresa que não para" (pronto, aguardando aprovação; não publicado, sem commit):**
+- **Roteiro v2:** gravado pelo Renato (`marketing/conteudo/2026-11-comercial-cerrado-tech/`).
+- **Voz e tempos:** voz tratada (DeepFilterNet + portão + equalização) e tempos por palavra em `timeline.json`.
+- **Versão da outra IA (Kimi), reprovada:** está em `marketing/filmes/comercial-tech/`.
+- **Versão do Claude:** está em `marketing/filmes/comercial-tech-v2/` (README lá):
+  - 3D gravado à parte com os objetos do site;
+  - 2D num só documento HyperFrames;
+  - efeitos CC0;
+  - −14 LUFS.
+- **Entrega:** `marketing/entregas/2026-11-comercial-cerrado-tech/`, com:
+  - `video-16x9.mp4` e `video-vertical.mp4` (11 MB cada, 69,5 s);
+  - capas, `legenda.srt` e `info.json`;
+  - textos prontos para LinkedIn e Instagram.
+
+**Próximo:**
+- [ ] Renato aprovar o comercial. Depois: `python marketing/tools/publicar.py 2026-11-comercial-cerrado-tech` e commit
+      **só** destes caminhos:
+  - `marketing/entregas/2026-11-comercial-cerrado-tech/`;
+  - `marketing/conteudo/2026-11-comercial-cerrado-tech/` (sem `audio/voz-final-antes.wav`);
+  - `marketing/filmes/comercial-tech-v2/`, sem `out/` nem os clipes grandes de `hf/assets/3d/` (se for commitar os
+    clipes, conferir o tamanho);
+  - `skills_video/`;
+  - `assets/fabrica/telas.js`, `assets/fabrica/objetos/celular.js` e `assets/fabrica/escritorio.js` (a tela `bot`, feita
+    pela outra IA e mantida).
+- [ ] Decidir se apaga `marketing/filmes/comercial-tech/` (a versão reprovada).
+- [ ] Opcional: se a voz ainda soar "de celular", testar reconstrução de agudos local. Para os próximos: gravar a ~15 cm
+      e sem a redução de ruído do gravador.
+- [ ] A ferramenta de voz roda num ambiente fora do repositório (`D:\Dev\_ferramentas\voz-venv`, torch CPU +
+      DeepFilterNet). O `df/io.py` foi corrigido à mão para o torchaudio 2.x (instruções em `audio/tratar_voz.py`).
 
 ## Sessão de 26 e 27/11/2026 (nova /fabrica com escritório 3D)
 
@@ -39,6 +131,29 @@ Nenhum desses arquivos é publicado no site (estão no `exclude` do `_config.yml
 (86 x 48 mm + 3 mm de sangria), ao lado de 9 x 5 e 8,8 x 4,8 cm. São 10 cartões, frente e verso, em
 `marketing/formatos/<frente>/cartao-vN-86x48mm.pdf`, já listados na aba Formatos e nos zips. Tamanhos em `TAMANHOS`
 no `marketing/tools/gerar_formatos.py`. Detalhes em `marketing/HISTORICO.md`.
+
+## Sessão de 24/11/2026 (curso "Vídeo com IA" v3)
+
+**Pronto, sem commit:** o curso foi reestruturado do zero em `marketing/conteudo/v3-video-com-ia/`.
+A fonte da verdade é `ESTRUTURA.md`; os demais documentos são `README.md`, `ROTEIRO-AULAS.md`, `KIT-ALUNO.md`,
+`MATERIAIS.md`, `PROMPTS.md`, `CHECKLISTS.md` e `LEGADO.md`.
+
+- **Eixo novo:** Claude + HyperFrames. Aluno instala Node/HyperFrames (~10 min); grade **4 h + 1 h + 4 h**.
+- **Áudio:** voz própria como caminho principal; TTS local como alternativa.
+- **Pagos:** HeyGen/Genjutsu/ElevenLabs viram apêndice opcional.
+- **Cenário:** 2.5D no básico; 3D (Three.js) no avançado (N3 assíncrono).
+- **Promessa:** "sem escrever código à mão" (o Claude escreve), não "sem programar".
+- **Legado, sem apagar:** `v2-video-com-ia/`, `template-video/`, apostila/slides v2, filme de 36 s
+  (`frente-videocomia-v2`), os seis protótipos `frente-videocomia*`, `curso-video-ia/` e, no CerraClass,
+  `marketing/curso-video-ia/` e `marketing/videocomia/`. Inventário em `LEGADO.md`.
+
+**Pronto, sem commit (24/11):**
+- **Trailer oficial do curso v3 ("O Claude dirige. O HyperFrames filma."):** renderizado em 16:9 e 9:16 (36 s, 30 fps,
+  SFX local a -14,1 LUFS), auditado com `checar_texto3d.py`, `revisar`, `pops` e `qa` (0 falhas) e publicado na Central
+  em `marketing/entregas/2026-11-filme-videocomia-v3/`. Fontes em `marketing/filmes/frente-videocomia-v3/fonte/` e
+  `marketing/conteudo/2026-11-filme-videocomia-v3/`. O filme anterior (`2026-11-filme-videocomia`) permanece intacto como legado.
+
+**Próximo:** construir o kit do aluno (P0) e o vídeo-exemplo "Café do Cerrado" (15 s). Depois: deck + apostila em cima do kit; por último, atualizar a landing/campanha do CerraClass para a promessa nova.
 
 ## Sessão de 23/11/2026 (arquitetura de motion)
 
@@ -613,3 +728,7 @@ rascunho barato, Grok Imagine 2.0 (US$ 0,04).
 5. **Avaliar Tech v2 e Escritório** para entrarem (ou não) na lista de referência de qualidade.
 6. Se o filme for para o site, avaliar uma versão sem o aviso de curso na tela (a mesma cena serve de prova de
    portfólio em `/portfolio/`).
+
+## Direções de arte de vídeo (03/12/2026)
+
+- Rotina: pesquisar estilos no CSS Design Awards → criar direção (kit + filme) → pranchas → revisar. 16 direções feitas (D16 em ajuste). Continuar por `skills_video/HANDOFF-DIRECOES.md`.

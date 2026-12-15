@@ -1,4 +1,49 @@
-﻿# Histórico do estúdio de marketing
+# Histórico do estúdio de marketing
+
+**15/12/2026 (AC3 conciliação bancária em 3D + T2 e AC2 na agenda).** [AC3 conciliação bancária](gravacaoes-comerciais-tech-contabilidade/finalizado/AC3-conciliacao-bancaria-reel3d.mp4) (35,33 s, −14,0 LUFS, −2,8 dBTP, voz Faber sem perguntas, trilha `the-complex`, 932 quadros em 58m09s na RTX 4060, com `.srt` e capa em `finalizado/capas/AC3-conciliacao-bancaria-capa-9x16.png`). Estúdio Cerrado Contabilidade com balança de dois pratos em latão e madeira modelada no Sculta (`conciliacao.glb`): começa desequilibrada (`SISTEMA R$ 48.200` × `BANCO R$ 46.950`), o painel na parede cruza o extrato com o sistema, os 3 cartões `SEM PAR` (`TARIFA SEM LANÇ.`, `PIX SEM ID`, `BOLETO SEM BAIXA`) avançam na frente, as 3 fichas entram no prato do banco nivelando a balança (`R$ 48.200 ✓`) e o carimbo pousa na base com o letreiro acendendo. Na mesma data, **T2** e **AC2** entraram na Central de Marketing (`commit c0b5118`). **AC3** aguarda aprovação (sem publicar e sem commit).
+
+**15/12/2026 (T2 ERP sob medida em 3D).** [T2 ERP sob medida](gravacaoes-comerciais-tech-contabilidade/finalizado/T2-erp-reel3d.mp4) (42,36 s, −14,0 LUFS, −3,1 dBTP, voz Faber sem perguntas, trilha `inspired`, 1.144 quadros em ~1h11 na RTX 4060 via `fila.sh`, com `.srt` e capa em `finalizado/capas/T2-erp-capa-9x16.png`). Estúdio Cerrado Tech em azul-marinho, aço e dourado modelado no Sculta (`erp.glb`): 3 módulos físicos (`VENDAS`, `ESTOQUE`, `FINANCEIRO`) começam desconectados, encaixam no hub dourado do ERP, o bloco dourado do pedido (`PED-2048`) percorre os 3 módulos em sequência e o monitor exibe o painel consolidado e depois o logo oficial da Cerrado Tech. Aguardando aprovação para entrar na Central de Marketing junto com o **AC2**.
+
+**15/12/2026 (AC2 pagamentos a fornecedores em 3D + agenda publicada).** [AC2 pagamentos a fornecedores](gravacaoes-comerciais-tech-contabilidade/finalizado/AC2-pagamentos-a-fornecedores-reel3d.mp4) (38,64 s, −14,0 LUFS, −2,6 dBTP, voz Faber sem perguntas, trilha `the-complex`, 1.032 quadros em 1h03m42s na RTX 4060, com `.srt` e capa em `finalizado/capas/AC2-pagamentos-a-fornecedores-capa-9x16.png`). Esteira de conferência em madeira e latão modelada no Sculta (`pagamentos.glb`), caixas duplicadas `NF-4821`, painel iluminado de cruzamento (Nota Fiscal × Pedido × Extrato), 3 cartões de indícios (`NF-4821 DUPLICADA`, `CONTA NÃO CADASTRADA`, `SEM PEDIDO VINCULADO`), cancela de latão e carimbo `EM DIA`. Na mesma data, a agenda da Central de Conteúdos foi publicada (`commit 0dfdb66`) priorizando os novos vídeos 3D do Blender (`C10`, `T7`, `C2`, `T8`, `C4`, `AC1`, `C3`, `C1` no `@cerradofinancas` e `CA1`, `CA4`, `CA2`, `CA3` no `@cerra.ai`).
+
+**15/12/2026 (CA3 em 3D + preparo de AC2 e T2).** [CA3 revisar antes de encaminhar](gravacaoes-comerciais-tech-contabilidade/finalizado/CA3-revisar-antes-de-encaminhar-reel3d.mp4) (44,0 s, −14,0 LUFS, −3,2 dBTP, voz Faber sem perguntas começando em 0,45 s, trilha `inspired`, 1.194 quadros em 1h50m43s na RTX 4060, com `.srt` e capa em `finalizado/capas/CA3-revisar-antes-de-encaminhar-capa-9x16.png`; versão anterior arquivada em `_anteriores/`). Escritório executivo em carvalho escuro, concreto e cobre (padrão `CA4`), peças no Sculta (`anonimiza.glb`): bandejas `ATENDIMENTO` e `SUPORTE`, 3 tarjas de cobre (`[PESSOA_1]`, `[EMAIL_1]`, `[TEL_1]`), monitor local com varredura em cobre e revisão humana lado a lado com régua de cobre. Fecha **100% da frente Cerra.AI** (`CA1` a `CA4`) no padrão Blender. Na mesma rodada, **AC2 (Pagamentos a fornecedores, 38,6 s)** e **T2 (ERP sob medida, 42,4 s)** foram 100% preparados (vozes Faber, modelos Sculta, texturas, `cena.py`, `finalizar.py` e pranchas conferidas), prontos para disparar `render.sh` + `terminar.sh`. Sem publicar e sem commit.
+
+**14/12/2026 (CA1 prazo no manual em 3D).** Último dos 8 vídeos gravados em 09/12 virado em cena 3D realista no Blender (Cycles/OptiX, 72 amostras, 726 quadros em 54m59s na RTX 4060): [CA1 prazo no manual](gravacaoes-comerciais-tech-contabilidade/finalizado/CA1-prazo-no-manual-reel3d.mp4) (28,8 s, −14,1 LUFS, −2,6 dBTP, trilha `the-complex`, com `.srt` e capa em `finalizado/capas/CA1-prazo-no-manual-capa-9x16.png`; versão anterior de 08/12 arquivada em `finalizado/_anteriores/CA1-prazo-no-manual-reel3d-v1.mp4`). Identidade Silício Local da Cerra.AI (grafite + cobre, logo oficial `cerra-ai.png`): estação de OCR local modelada no Sculta (`manual.glb`) com barra de varredura luminosa em cobre sobre `manual_demo.pdf`, placas `24h` e `48h` reagindo à fala (`48h` recua quando `24h` é confirmado na Pág. 12), lupa de cobre e ficha física `MANUAL · PÁG. 12` carimbada. Todos os 8 gravados de 09/12 (`C1`, `C2`, `C3`, `C4`, `C10`, `CA1`, `CA2` e `T8`) agora têm versão 3D realista no Blender. Sem publicar e sem commit.
+
+**14/12/2026 (T8 segurança de software em 3D).** Último vídeo gravado em 09/12 (ordem dos takes corrigida `T5→T4→T3→T2→T1`) virado em cena 3D realista no Blender (Cycles/OptiX, 72 amostras, 578 quadros em 50m38s na RTX 4060): [T8 segurança de software](gravacaoes-comerciais-tech-contabilidade/finalizado/T8-cyberseguranca-reel3d.mp4) (23,9 s, −14,0 LUFS, −2,0 dBTP, trilha `the-complex`, com `.srt` e capa em `finalizado/capas/T8-cyberseguranca-capa-9x16.png`). Estúdio Cerrado Tech em azul-marinho, aço e dourado: torre de 4 lâminas de vidro modelada no Sculta (`seguranca.glb`), barra de varredura dourada percorrendo as camadas, 3 cartões de prioridade fictícios (`SEC-01 ALTA`, `SEC-02 MÉDIA`, `SEC-03 BAIXA`) pousando em sequência e virada para `CONFERIDO ✓`. Todos os gravados de 09/12 (`C1`, `C2`, `C3`, `C4`, `C10`, `CA2` e `T8`) agora têm versão 3D realista no Blender. Sem publicar e sem commit.
+
+**14/12/2026 (C3 gestão tributária em 3D).** Gravação de 09/12 do Renato virada em cena 3D realista no Blender (Cycles/OptiX, 72 amostras, 676 quadros em 50m03s na RTX 4060): [C3 gestão tributária](gravacaoes-comerciais-tech-contabilidade/finalizado/C3-gestao-tributaria-reel3d.mp4) (27,1 s, −14,0 LUFS, −1,9 dBTP, trilha `the-complex`, com `.srt` e capa em `finalizado/capas/C3-gestao-tributaria-capa-9x16.png`). Mesa de luz em madeira e latão modelada no Sculta (`camadas.glb`): duas lâminas de cenários (`Cenário A` e `Cenário B`) descem e se alinham sobre a base iluminada de premissas, 3 placas de regime (`Simples`, `Fator R`, `Outro regime`) pousam na frente, a régua de latão desliza e o carimbo trava a revisão. Fecha o bloco inteiro da Cerrado Contabilidade gravado em 09/12 (`C1`, `C2`, `C3`, `C4`, `C10`). Sem publicar e sem commit.
+
+**14/12/2026 (CA2 em 3D + preparo de C3 e T8).** Gravação de 09/12 do Renato virada em cena 3D realista no Blender (Cycles/OptiX, 72 amostras, 684 quadros em 50m05s na RTX 4060): [CA2 reunião sexta ou segunda](gravacaoes-comerciais-tech-contabilidade/finalizado/CA2-reuniao-sexta-ou-segunda-reel3d.mp4) (27,4 s, −14,0 LUFS, −2,6 dBTP, trilha `inspired`, com `.srt` e capa em `finalizado/capas/CA2-reuniao-sexta-ou-segunda-capa-9x16.png`). Identidade Silício Local da Cerra.AI (grafite + cobre, logo oficial `cerra-ai.png`): console de transcrição local com 12 barras de cobre pulsando, placas `SEXTA` e `SEGUNDA` se movendo com a fala (`SEXTA` recua quando `SEGUNDA` é confirmada) e `ATA DA REUNIÃO` carimbada em cobre. Na mesma rodada, **C3 (Gestão Tributária)** e **T8 (Segurança de Software, com ordem dos takes corrigida T5→T1)** foram 100% preparados (RVM, `voz.wav`, `meta.json`, modelos Sculta `camadas.glb` e `seguranca.glb`, texturas, `cena.py`, `finalizar.py` e pranchas de stills conferidas), prontos para disparar `render.sh` + `terminar.sh`. Sem publicar e sem commit.
+
+**14/12/2026 (C2 abertura de CNPJ em 3D).** Nova gravação de 09/12 do Renato virada em cena 3D realista no Blender (Cycles/OptiX, 72 amostras, 594 quadros em 49m29s na RTX 4060): [C2 abertura de CNPJ](gravacaoes-comerciais-tech-contabilidade/finalizado/C2-abertura-de-cnpj-reel3d.mp4) (24,4 s, −14,0 LUFS, −2,5 dBTP, trilha `the-complex`, com `.srt` e capa em `finalizado/capas/C2-abertura-de-cnpj-capa-9x16.png`). Maquete arquitetônica de fachada modelada no Sculta (`fachada.sculta` → `fachada.glb`): 4 placas de etapa (`1 Etapas`, `2 Docs`, `3 Regime`, `4 CNAE`) encaixam no tempo da fala acendendo a luz interna, documentos e ficha pousam organizados, a chave de latão gira na fechadura, a placa `EM BREVE` vira `ABERTO` e as portas duplas se abrem com luz quente. Sem publicar e sem commit; aguardando aprovação do Renato.
+
+**12/12/2026 (gravados em 3D).** Três gravações do Renato viraram cena 3D no Blender, com ele recortado do fundo (Robust Video Matting) dentro do cenário: [C1 guichê](gravacaoes-comerciais-tech-contabilidade/finalizado/C1-consultiva-reel3d.mp4) (26 s, trilha `the-complex`), [C10 virada do ano](gravacaoes-comerciais-tech-contabilidade/finalizado/C10-proposta-na-virada-reel3d.mp4) (30 s, `inspired`) e [C4 Fator R](gravacaoes-comerciais-tech-contabilidade/finalizado/C4-fator-r-reel3d.mp4) (24,2 s, `the-complex`, balança de latão com mostrador Anexo III/V). Mais curtos que o padrão de 33 a 44 s porque seguem a fala gravada. No C4 foi testado o Sculta (modelagem por texto): modelou a balança 6× mais rápido que o Blender, mas o Jolteon, renderizador do mesmo grupo, ainda não serve (o modo realista falha no Vulkan e os modos rápidos estouram os metais). Render continua no Blender.
+
+**12/12/2026 (AC1).** Primeiro vídeo da série de auditoria da Cerrado Contabilidade, no padrão Blender: a pilha de holerites vira uma parede de 12 meses, os comprovantes do banco encaixam e três divergências viram cartões. 39,3 s, −14,1 LUFS, 1.036 quadros em 1h50. Parte do escopo real do serviço, sem citar cliente. Roteiros AC2 a AC6 em rascunho.
+
+**12/12/2026 (calendário 2027).** Dois filmes do calendário da CerraClass, com linguagem própria e voz Faber: [2D Depois do Carnaval](conteudo/2026-12-calendario-cerraclass-2027/README.md) (três tintas, 1min26) e 3D O livro que salta da página (livro pop-up em Three.js, 1min29). Cada um dos 12 cursos aparece na voz e na tela com data, nome e o que se aprende. Prontos em `finalizado/`, não publicados; valem até 25/02/2027.
+
+**12/12/2026 (T7 refeito).** Primeiro comercial feito no Blender (Cycles/OptiX, path tracing): uma sala de reunião em que as células de três planilhas divergentes voam e montam o painel de BI. 36,6 s, voz Faber já aprovada, títulos e legenda em HyperFrames. Render de 990 quadros em 1h40 na RTX 4060 (cerca de 6 s por quadro). A versão anterior está em `finalizado/_anteriores/`. Aprovado pelo Renato como novo padrão de 3D (33 a 44 s), registrado na skill `video-3d-blender`. Entrou na agenda em 28/12; a Tabellia saiu até ter Instagram próprio.
+
+**12/12/2026 (agenda).** A pedido do Renato, a agenda passou a ter sempre um carrossel estático e um vídeo por dia de post. Entraram os 22 cartoons 2D (`entregas/2026-12-comercial-*-2d/`, criados por `tools/criar_comerciais_2d.py`), intercalados com os comerciais gravados e 3D, e saíram todos os carrosséis animados. As chamadas de 15 s, que apareciam como "carrossel" sem ter imagens, agora contam como vídeo. Na Central, cada post mostra a capa, o começo da legenda e os botões de copiar e baixar, e abre no quadro "O que postar". O copiar parecia quebrado no celular porque o aviso aparecia atrás da janela aberta; também ganhou um plano B para navegadores embutidos que bloqueiam a área de transferência. Os pacotes .zip de 21 comerciais estavam antigos (sem o carrossel) e foram refeitos.
+
+**12/12/2026.** Série cartoon 2D da CerraClass completa: CC1, CC2, CC3 e CC5 a CC12 produzidos (33 a 36 s, −14 LUFS, voz Faber, legenda e capa), somando-se ao CC4. Roteiros cômicos próprios, sem perguntas, com as promessas tiradas do catálogo do site. Kit novo: `_base/cerraclass.py` e `_base/stills.py` em [finalizados_2d](gravacaoes-comerciais-tech-contabilidade/finalizados_2d/README.md). O **CC9 IA na Farma** foi refeito no mesmo dia: o Renato corrigiu o público para **propagandistas da indústria farmacêutica**. A nova história é a sala de espera do consultório (três horas de espera para trinta segundos com o médico), com base na campanha "IA em Ação Farma". A pasta `roteiros-cerraclass/` tem 12 roteiros alternativos feitos pelo Codex, que não foram usados. Nada publicado.
+
+
+**09/12/2026.** GA1 do Guia Acadêmico (“Mestrado e doutorado: análise quantitativa”, D13 Camadas) recebido, inventariado, montado e renderizado. São 11 MP4 de fundo verde, 1024×576/30 fps, 68,833 s brutos e **58,6 s de voz útil**; o v1 saiu com **Reel de 63,2 s** e **Story de 29,53 s** em `marketing/entregas/2026-12-mestrado-doutorado-analise-quantitativa/`. O Renato aprovou conteúdo e voz, mas pediu **mais dinamismo e mais elementos em cena** — as imagens “pareceram transição de slide” — e que o trecho em que ele **lê o celular (T09, Reel 35,52–47,39 s; Story 10,90–17,57 s) seja somente áudio**. A revisão está em [FEEDBACK-RENATO.md](gravacaoes-comerciais-tech-contabilidade/guiacademico/GA1-mestrado-doutorado-analise-quantitativa/edicao/FEEDBACK-RENATO.md). Os brutos do GA1 foram copiados para `brutos/GA1_T01.mp4` a `GA1_T11.mp4` e os originais seguem no Downloads. Também chegaram gravações novas de **C1, C2, C3, C4, C10, CA1, CA2 e T8** (4, 4, 5, 4, 5, 5, 4 e 5 arquivos), guardadas em `brutos/2026-12-09/`; a revisão de takes dos demais ainda não foi feita.
+
+**07/12/2026.** Análise das 9 montagens de 05/12 e ajustes pedidos pelo Renato. **C5 v2** e **T2 v3** refeitos: janela da fala muda de lugar a cada bloco, 3D das sequências `_3d/render/C5` e `T2` remapeado no tempo da fala (sem loop), ficha de admissão com a pendência (C5) e telefones tocando (T2), timecode andando, cartela opaca (sem fade fantasma), cabeçalho do T2 "ERP SOB MEDIDA" e sem o nome "Camila" nas legendas do C5. **C1**: livro 3D entra só depois do título e a moldura em arco vazia (~19,6 s) sumiu. **CC4 excluído** a pedido do Renato ("ficou muito ruim"): será regravado do zero (faltava a frase "diagnóstico, fluxo de caixa e cenários"); o vídeo final e os intermediários foram apagados, ficam as tomadas brutas em Downloads/CC4 e o script `_kit/montar_cc4_c1.py`. Versões anteriores em `finalizado/_anteriores/`. **T1 e T4 com áudio ruim** (Renato aprovou o visual do T1, "excelente"): tomadas do WhatsApp em AAC 62 kbps e voz só ~12 dB acima do ruído (piso −44 dB × fala −32 dB), o tratamento não salva; regravar a fala dos dois (dublagem frase a frase alinhada às palavras originais, ou regravação dos planos de rosto grande). **C2**: o Renato apontou vazamento da voz do Felipe (quem filmava), um "um" entre 9–10 s e outro entre 15–16 s do vídeo final, e o "Cada" da Camila arrastado em ~20 s. Pendente para 11/12: tomadas originais (não pelo WhatsApp), regravar o CC4 inteiro e o áudio do T1 e do T4, decidir a voz da Contabilidade (Camila × roteiro), Reels e P0 não gravados (C6, TB1, TB2, CC1, CC2).
+
+**05/12/2026 (tarde).** Pedido do Renato: "cortar os silêncios e deixar a fala dinâmica" e legenda nunca na frente do rosto. Novo `_edicao/silencios.py` (detecta fala por energia, corta pausas, punch-in esconde o corte). C3 v2 (25,7 s): sem a contagem "três, vai" do take 1 e sem pausas; legendas do modo grande passaram para baixo do rosto também no C1 e no C2 (re-renderizados). Montados [T4 IA offline](gravacaoes-comerciais-tech-contabilidade/tech/T4-ia-offline/edicao/LEIA-ME.md) (26,4 s, D07 Terminal, cubo de vidro 3D com cabo puxado e cláusula em dourado) e [C8 reforma tributária](gravacaoes-comerciais-tech-contabilidade/contabilidade/C8-reforma-tributaria/edicao/LEIA-ME.md) (25,5 s, D11 Galeria curva, anel de painéis 3D e régua 2026–2033). Todos em finalizado/; sem publicar.
+
+**05/12/2026.** Primeiro Story montado com gravação real da Contabilidade: [C1 consultiva](gravacaoes-comerciais-tech-contabilidade/contabilidade/C1-consultiva/edicao/LEIA-ME.md), 29,2 s, HyperFrames + 3D de papel (livro-razão, fichas Resultado/Prazos/Caixa, linha do tempo das datas, carimbo EM DIA) e a fala numa janela em arco que muda de tamanho para nunca cobrir o rosto nem o 3D. Tomadas vieram pelo WhatsApp (480×864); aguardando aprovação, sem publicar.
+
+**05/12/2026.** Montados os Stories [C2 abertura de CNPJ](gravacaoes-comerciais-tech-contabilidade/contabilidade/C2-abertura-de-cnpj/edicao/LEIA-ME.md) (33,6 s, D16 Névoa: loja 3D, placa com 4 braços, porta que abre) e [C3 gestão tributária](gravacaoes-comerciais-tech-contabilidade/contabilidade/C3-gestao-tributaria/edicao/LEIA-ME.md) (29,3 s, D13 Camadas: acetatos 3D sobre premissas, halo em "o que muda", carimbo EM DIA). A pedido do Renato, efeitos bem mais baixos (0,22×) e voz tratada (redução de ruído pelo perfil das pausas, EQ, compressão; ruído de fundo ~11 dB menor). Pipeline compartilhado em gravacaoes-comerciais-tech-contabilidade/_edicao/ (prep.py + mixar.py + config.json). Cópias em finalizado/ como código-tema; sem publicar.
+
+**03/12/2026.** Os 33 comerciais de [gravacaoes-comerciais-tech-contabilidade](gravacaoes-comerciais-tech-contabilidade/README.md) ganharam direção individual por vídeo (linguagem visual diferente em cada um dentro da frente, sempre com cores e logo da marca), storyboards plano a plano refeitos sem repetição mecânica e plano de gravação por set. Os acentos quebrados (`a??o`) dos roteiros e do teleprompter foram consertados. Na mesma data, a oficina `_3d/` ganhou os elementos 3D de cada vídeo: 34 cenas de 2,8 s em Three.js (procedurais, com modelos CC0 da Poly Haven e objetos da /fabrica onde cabem), cada uma na paleta da sua frente e revisada em prancha.
+
+**02/12/2026.** O [guia de séries híbridas](../skills_video/SERIES-HIBRIDAS.md) compara a aula do LABS com o fluxo da Cerrado e registra o protótipo de duas cenas e os critérios para testar um lote.
 
 Registro do que foi produzido, das decisões tomadas e do que ficou pendente. Para o passo a passo
 técnico (como exportar, renderizar e publicar), veja o [README](README.md).
@@ -1209,6 +1254,35 @@ enquanto as telas atrás rodam a 5 fps (câmera lenta) e o resto do quadro segue
   `conteudo/2026-11-filme-videocomia/`.
 - **Aprovação:** "esse vídeo ficou bom" (Renato, 23/11).
 
+## Curso "Vídeo com IA" reestruturado no v3 (24/11)
+
+O curso antigo (`conteudo/v2-video-com-ia/`) foi repensado do zero. O eixo deixa de ser "3 caminhos + HeyGen/
+Genjutsu" e passa a ser **Claude + HyperFrames**, com o pipeline real do estúdio: brief → roteiro → timeline →
+cena → áudio → render → revisão/QA → entrega.
+
+- **Decisões do Renato:** aluno instala Node + HyperFrames (guia de 10 min); grade **4 h + 1 h + 4 h**
+  (08:00–12:00 · 12:00–13:00 · 13:00–17:00); áudio com **voz própria** como caminho principal e TTS local como
+  alternativa; ferramentas pagas viram **apêndice opcional**; cenário **2.5D no básico** e **3D no avançado**.
+- **Promessa ajustada:** "sem escrever código à mão" (o Claude escreve), não "sem programar". Setup de ~10 min,
+  não "sem instalar".
+- **Estrutura:** 11 módulos (M0 setup, M1 briefing, M2 roteiro, M3 storyboard em números, M4 arte/cenário,
+  M4b prova de movimento, M5 Claude+HyperFrames, M6 áudio, M7 movimento, M8 legenda/QA, M9 publicação/direitos,
+  M10 projeto final). Escada **N1 template → N2 Claude Code → N3 3D**, em vez de A/B/C paralelos.
+- **Fio condutor:** vídeo-exemplo "Café do Cerrado" (15 s, 37 palavras), que cresce na tela e o aluno replica.
+- **Documentos novos** em `conteudo/v3-video-com-ia/`: `ESTRUTURA.md` (fonte da verdade), `ROTEIRO-AULAS.md`,
+  `KIT-ALUNO.md`, `MATERIAIS.md`, `PROMPTS.md`, `CHECKLISTS.md`, `LEGADO.md` e este `README.md`.
+- **Legado, sem apagar nada:** `v2-video-com-ia/` (pacote antigo), `template-video/`, apostila/slides v2, o filme
+  de 36 s (`frente-videocomia-v2` + `entregas/2026-11-filme-videocomia`), os seis protótipos `frente-videocomia*`,
+  o filme `curso-video-ia/` e, no projeto CerraClass, `marketing/curso-video-ia/` e `marketing/videocomia/`.
+  A identidade "Mesa de edição" continua valendo.
+- **Próximo passo:** construir o kit do aluno (P0) e o vídeo-exemplo.
+- **Trailer oficial do curso v3 (24/11):** criado e renderizado em `filmes/frente-videocomia-v3/` (36 s, 16:9 e 9:16,
+  30 fps, SFX local normalizado a -14,1 LUFS), com direção e roteiro em `conteudo/2026-11-filme-videocomia-v3/`,
+  revisão por batidas em `filmes/out/revisao-videocomia-v3/REVISAO.md` (todas as notas >= 9,0), `checar_texto3d.py` ok
+  e `video.py qa` 100% aprovado nos dois formatos. Entregue e publicado na Central em
+  `entregas/2026-11-filme-videocomia-v3/` (`video-16x9.mp4`, `video-vertical.mp4`, `capa-16x9.png`, `capa-9x16.png`,
+  `info.json` e legendas). O vídeo anterior (`2026-11-filme-videocomia`) permanece intacto como legado.
+
 ## Cartões de visita também em 8,6 x 4,8 cm (25/11)
 
 Pedido do Renato: uma nova versão dos cartões de visita no formato **86 x 48 mm**. Entrou como **terceiro tamanho**, ao
@@ -1224,3 +1298,54 @@ lado de 9 x 5 e 8,8 x 4,8 cm, que continuam iguais.
 - **Cuidado ao re-renderizar:** o `--render` refaz todos os PDFs e PNGs, que mudam só nos bytes. Para não inchar o
   GitHub Pages, voltar os arquivos que não mudaram com `git checkout` e refazer só os zips e o JSON (função `indice`).
 - **Commit:** `486c92d`.
+
+## Comercial Cerrado Tech "A empresa que não para" e a pasta skills_video (27/11)
+
+Pedido do Renato: um comercial "lindo e muito único" da Cerrado Tech em HyperFrames, usando os objetos 3D do site, com
+a voz dele. Primeiro o planejamento, depois a execução.
+
+- **Roteiro:**
+  - **v1 reprovada:** "Uma venda só", que parecia software de loja.
+  - **v2 aprovada e gravada:** "São onze da noite. Quem está atendendo o seu cliente agora?". Cobre bot de atendimento,
+    digitalização, IA offline, automação, ERP/CRM sob medida, BI automático e segurança, com cada afirmação tirada do
+    site.
+- **Design** (`DIRECAO.md`):
+  - a hora como tipografia e cor do céu (23:00 → 08:00);
+  - uma pílula dourada que atravessa o filme (as costuras 2D ↔ 3D);
+  - corrente para cima e uma só família de easing;
+  - 3D só com os objetos do site e o resto em 2D.
+  - **Pesquisa** (`REFERENCIAS.md`): os lançamentos open source da HeyGen, com o ledger de vetores, a velocidade
+    casada nos cortes, o elemento carregador e a escada de zoom.
+- **Voz:**
+  - transcrição por palavra (faster-whisper) e alinhamento com o texto exato do roteiro
+    (`skills_video/ferramentas/alinhar_roteiro.py`);
+  - `audio/montar_timeline.py` gera o `timeline.json` (planos, marcas e palavras-chave presos às palavras) e o
+    `cues.json` (29 efeitos).
+- **Execução da outra IA (Kimi K3), reprovada:**
+  - o resultado foi "uma bosta" na avaliação do Renato: texto cortado, objetos pequenos, texto sobre os móveis e
+    retângulos dourados soltos;
+  - a causa foi a arquitetura: 11 sub-composições isoladas e 3D ao vivo num canvas compartilhado;
+  - fica em `filmes/comercial-tech/`.
+- **Execução do Claude (v2)**, em `filmes/comercial-tech-v2/`:
+  - **3D gravado à parte:** `cena3d/estudio.js` + `filmar.py`. A câmera é presa às marcas da voz, o enquadramento é
+    calculado pelo tamanho real e a luz e o céu seguem a hora. O retângulo da tela 3D é gravado em cada quadro.
+  - **2D num só `index.html`** (`hf/modelo.html` + `montar.py`). Os cartões dourados pousam exatamente nas telas 3D.
+    O 9:16 tem legenda karaokê.
+  - **Revisão:** quadro a quadro com snapshots antes do render. O check do HyperFrames e o QA do kit passaram nos dois
+    formatos.
+  - **Ajustes do Renato:**
+    - tirar o círculo amarelo antes da folinha: o sol agora sai no corte e a folinha abre direto;
+    - tirar o ruído da voz. O ruído vinha do tratamento, que levantava as pausas para −42 dB. Agora é DeepFilterNet +
+      corte acima de 10,5 kHz + portão nas pausas antes do ganho, e as pausas ficam em −69 dB (`audio/tratar_voz.py`).
+- **Entrega** (`entregas/2026-11-comercial-cerrado-tech/`, ainda não publicada):
+  - 69,5 s, 16:9 e 9:16, −14 LUFS, 11 MB cada;
+  - capas e `legenda.srt`;
+  - textos de LinkedIn e Instagram.
+- **Pasta `skills_video/`** (raiz): o kit para qualquer IA. Tem README/AGENTS, regras, processo, receitas,
+  ferramentas, dicionário de motion, objetos 3D, marca, modelos, exemplos e 47 skills, sincronizadas por script.
+- **/fabrica no celular:** trocado o 3D ao vivo por vídeos curtos dos objetos, por renderizar mal no navegador do
+  celular (`eb221ca`, publicado).
+- **Lições:**
+  - **3D do site em vídeo:** grave os clipes 3D separados e componha o 2D por cima, num documento só.
+  - **Voz do celular:** quase não tem ruído. Quem cria o chiado é o ganho; meça a pausa no arquivo final.
+  - **Teste de MP4:** use o Chrome real (o Chromium do Playwright não toca H.264).
