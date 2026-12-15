@@ -104,10 +104,10 @@ ANIMADO = "carrossel-animado.mp4"  # fora da agenda desde 14/12
 # ordem dos vídeos novos no Instagram de cada conta; o TikTok segue o Instagram. Id do comercial ("-2D" = cartoon)
 # ou o final do nome da pasta. A CerraClass segue a data da Turma 1 de 2027 de cada curso.
 ORDEM_VIDEOS = {
-    "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T7-2D", "T5",
+    "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T2", "AC2", "T7-2D", "T5",
                         "chamada-credito", "C9-2D", "C6-2D", "T3", "chamada-consultoria", "T5-2D", "C9",
                         "chamada-cerrafood", "C7-2D", "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D",
-                        "C8", "chamada-tech", "T6", "T2", "chamada-contabilidade", "C5"],
+                        "C8", "chamada-tech", "T6", "chamada-contabilidade", "C5"],
     "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA3-2D", "chamada-cerraai"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
