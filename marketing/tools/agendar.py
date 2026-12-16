@@ -108,7 +108,7 @@ ORDEM_VIDEOS = {
                         "chamada-credito", "C9-2D", "C6-2D", "chamada-consultoria", "T5-2D", "C9",
                         "chamada-cerrafood", "C7-2D", "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D",
                         "C8", "chamada-tech", "chamada-contabilidade", "C5"],
-    "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA3-2D", "chamada-cerraai"],
+    "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA5", "CA3-2D", "chamada-cerraai"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
                    "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],

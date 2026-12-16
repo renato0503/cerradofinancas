@@ -2813,12 +2813,11 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Múltiplos especialistas na mesma conversa",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-01",
       "conta": "cerraai"
     },
@@ -2917,12 +2916,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Múltiplos especialistas na mesma conversa",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-01",
       "conta": "tiktok-cerradotech"
     },
@@ -3058,11 +3056,12 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-06",
       "conta": "cerraai"
     },
@@ -3152,11 +3151,12 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-06",
       "conta": "tiktok-cerradotech"
     },
@@ -3302,14 +3302,13 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-11",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-11-cerraai-cartorios",
@@ -3393,6 +3392,15 @@
       "titulo": "Conferência de estoque: venda o que você realmente tem",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
+      "data": "2027-01-11",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-chamada-cerraai",
+      "frente": "cerraai",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-11",
       "conta": "tiktok-cerradotech"
     },
@@ -3532,8 +3540,8 @@
       "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
       "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "peca": "Reel: comercial (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-15",
       "conta": "cerraai",
       "repeticao": true
@@ -3765,11 +3773,11 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
       "data": "2027-01-20",
       "conta": "cerraai",
       "repeticao": true
@@ -3984,9 +3992,9 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-25",
@@ -4199,9 +4207,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-29",
@@ -4425,9 +4433,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-03",
@@ -4651,12 +4659,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Revisar antes de encaminhar ao suporte",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-08",
       "conta": "cerraai",
       "repeticao": true
@@ -4868,11 +4875,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Múltiplos especialistas na mesma conversa",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-12",
       "conta": "cerraai",
       "repeticao": true
@@ -5092,11 +5099,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-17",
       "conta": "cerraai",
       "repeticao": true
@@ -5318,11 +5326,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Chamada de 15 s: Reel + story (repetição)",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-22",
       "conta": "cerraai",
       "repeticao": true
@@ -5535,10 +5543,10 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Comercial: Reel + story (repetição)",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: comercial (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-26",
       "conta": "cerraai",
@@ -5760,11 +5768,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
       "data": "2027-03-03",
       "conta": "cerraai",
       "repeticao": true
@@ -5977,9 +5985,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-08",
@@ -6177,9 +6185,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-12",

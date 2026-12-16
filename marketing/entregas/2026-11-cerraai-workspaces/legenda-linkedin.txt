@@ -1,0 +1,15 @@
+Uma base por cliente.
+
+O que está num workspace nunca aparece na resposta do outro.
+
+Passo a passo:
+1. Crie o workspace: "+ Novo Workspace" e o nome
+2. Escolha um cenário, se quiser: Já nasce com base e regras
+3. Envie os documentos: Eles ficam só naquela base
+Exemplo: “Qual é o valor do contrato do Cliente A?”
+→ Essa informação não consta nos documentos deste workspace.
+(Trechos consultados: nenhum trecho deste workspace)
+
+Cerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.
+
+Demonstração com o seu caso de uso: cerradofinancas.com.br/cerraai

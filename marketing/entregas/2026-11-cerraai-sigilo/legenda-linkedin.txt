@@ -1,0 +1,16 @@
+O sigilo do cliente cabe num chat da internet?
+
+Advogado, contador e médico têm dever de sigilo. A IA precisa respeitar isso.
+
+Colar é enviar.
+▪️ Ao colar um documento num chat da internet, ele sai do seu ambiente
+▪️ Você não controla onde ele fica guardado
+▪️ O dever de sigilo continua sendo seu
+Sigilo por arquitetura.
+▪️ Zero requisições externas, conferido em teste
+▪️ Base isolada para cada cliente ou área
+▪️ Auditoria com o conteúdo mascarado
+
+Cerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.
+
+Demonstração com o seu caso de uso: cerradofinancas.com.br/cerraai

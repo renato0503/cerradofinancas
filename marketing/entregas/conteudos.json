@@ -3838,6 +3838,44 @@
     }
   },
   {
+    "pasta": "2026-11-chamada-cerraai",
+    "frente": "cerraai",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Seus documentos vão para a nuvem?",
+    "data": "2027-01-11",
+    "descricao": "Peça uma demonstração.",
+    "orientacoes": [
+      "Postar em 11/01 no @cerra.ai (chamada de 15 s: reel + story); 11/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerra.ai",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 300
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1650
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Seus documentos vão para a nuvem?\n\nO Cerra.AI roda no computador da empresa e responde com base nos seus arquivos: PDF (também escaneado), Word, Excel, áudio e vídeo.\nMostra o arquivo e a página de onde tirou a informação, anonimiza o dado pessoal antes do modelo e funciona sem internet depois de instalado.\n\nPeça uma demonstração com os seus documentos no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/cerraai\n\n#CerraAI #IALocal #IAOffline #LGPD #Documentos #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-cerraai.zip",
+      "kb": 297
+    }
+  },
+  {
     "pasta": "2026-11-cerraai-cartorios",
     "frente": "cerraai",
     "serie": "Na sua área",
@@ -4394,41 +4432,49 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-cerraai",
+    "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
     "frente": "cerraai",
-    "serie": "Chamada 15s",
+    "serie": "Comerciais em vídeo",
     "capa": "capa-9x16.png",
-    "titulo": "Seus documentos vão para a nuvem?",
+    "id": "CA3-2D",
+    "formato": "2D",
+    "titulo": "Dados do cliente de brinde no chamado",
     "data": "2027-01-06",
-    "descricao": "Peça uma demonstração.",
+    "descricao": "Comercial CA3 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 06/01 no @cerra.ai (chamada de 15 s: reel + story); 06/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+      "Postar em 06/01 no @cerra.ai (comercial: reel + story); 06/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerra.ai",
     "arquivos": [
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 300
+        "kb": 348
       },
       {
-        "nome": "video-9x16.mp4",
+        "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 1650
+        "kb": 4626
       }
     ],
     "legendas": [
       {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Seus documentos vão para a nuvem?\n\nO Cerra.AI roda no computador da empresa e responde com base nos seus arquivos: PDF (também escaneado), Word, Excel, áudio e vídeo.\nMostra o arquivo e a página de onde tirou a informação, anonimiza o dado pessoal antes do modelo e funciona sem internet depois de instalado.\n\nPeça uma demonstração com os seus documentos no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/cerraai\n\n#CerraAI #IALocal #IAOffline #LGPD #Documentos #Cuiaba #MatoGrosso\n"
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "Chega um chamado e, na pressa, alguém encaminha tudo, com nome, e-mail e telefone do cliente de brinde. 🎁\n\nNa Cerra.AI, a anonimização roda na sua máquina: os dados pessoais viram etiquetas neutras e o problema técnico continua lá. Depois vem a revisão humana, com original e cópia lado a lado. O suporte recebe só a cópia limpa.\n\nPeça uma demonstração local no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/cerraai\n\n#CerraAI #LGPD #Anonimizacao #PrivacidadeDeDados #IAOffline\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Foi o relatório, e os dados do cliente foram de brinde. 🎁\n\nWhatsApp (67) 99351-5206\n\n#CerraAI #LGPD #Anonimizacao #PrivacidadeDeDados #IAOffline\n"
       }
     ],
     "pacote": {
-      "nome": "2026-11-chamada-cerraai.zip",
-      "kb": 297
+      "nome": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d.zip",
+      "kb": 343
     }
   },
   {
@@ -4972,15 +5018,14 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+    "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
     "frente": "cerraai",
     "serie": "Comerciais em vídeo",
     "capa": "capa-9x16.png",
-    "id": "CA3-2D",
-    "formato": "2D",
-    "titulo": "Dados do cliente de brinde no chamado",
+    "id": "CA5",
+    "titulo": "Múltiplos especialistas na mesma conversa",
     "data": "2027-01-01",
-    "descricao": "Comercial CA3 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "descricao": "Comercial CA5 em vídeo vertical 9:16 (39,9 s), feito em 3D realista no Blender com notebook e interface em modo escuro, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 01/01 no @cerra.ai (comercial: reel + story); 01/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -4992,29 +5037,18 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 348
+        "kb": 436
       },
       {
-        "nome": "video-vertical.mp4",
+        "nome": "video-9x16.mp4",
         "tipo": "video",
-        "kb": 4626
+        "kb": 12013
       }
     ],
-    "legendas": [
-      {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "Chega um chamado e, na pressa, alguém encaminha tudo, com nome, e-mail e telefone do cliente de brinde. 🎁\n\nNa Cerra.AI, a anonimização roda na sua máquina: os dados pessoais viram etiquetas neutras e o problema técnico continua lá. Depois vem a revisão humana, com original e cópia lado a lado. O suporte recebe só a cópia limpa.\n\nPeça uma demonstração local no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/cerraai\n\n#CerraAI #LGPD #Anonimizacao #PrivacidadeDeDados #IAOffline\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "Foi o relatório, e os dados do cliente foram de brinde. 🎁\n\nWhatsApp (67) 99351-5206\n\n#CerraAI #LGPD #Anonimizacao #PrivacidadeDeDados #IAOffline\n"
-      }
-    ],
+    "legendas": [],
     "pacote": {
-      "nome": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d.zip",
-      "kb": 343
+      "nome": "2026-12-comercial-cerraai-ca5-multiplos-especialistas.zip",
+      "kb": 435
     }
   },
   {
