@@ -1,0 +1,28 @@
+{
+  "id": "GA1",
+  "titulo": "Mestrado e doutorado: análise quantitativa",
+  "conta": "@guiacademico",
+  "linguagem": "D13 Camadas",
+  "contato": "(67) 99351-5206 · guiacademico.com.br",
+  "reel": {
+    "duracao_s": 63.2,
+    "lufs": -14.0,
+    "peak_dbfs": -4.2
+  },
+  "story": {
+    "duracao_s": 29.53,
+    "lufs": -14.0,
+    "peak_dbfs": -4.2
+  },
+  "arquivos": [
+    "reel.mp4",
+    "story.mp4",
+    "capa-9x16.png",
+    "reel.srt",
+    "story.srt",
+    "legenda-reel.txt",
+    "legenda-story.txt",
+    "info.json"
+  ],
+  "descricao": "Reel GA1 refeito em 3D realista no Blender (42,0 s, T09 somente áudio sem celular), com legenda no vídeo e identidade D13 do Guia Acadêmico."
+}

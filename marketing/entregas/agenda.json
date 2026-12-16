@@ -163,7 +163,7 @@
   "futuras": [],
   "novos_ate": {
     "cerradofinancas": "2027-03-12",
-    "cerraai": "2027-01-20",
+    "cerraai": "2027-01-25",
     "cerraclass": "2027-01-20",
     "guiacademico": "2026-12-21",
     "facebook-guiacademico": "2027-01-25",
@@ -3056,12 +3056,11 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca6-documentos-com-fonte-citada",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Documentos locais com fonte citada",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-06",
       "conta": "cerraai"
     },
@@ -3151,12 +3150,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca6-documentos-com-fonte-citada",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Documentos locais com fonte citada",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-06",
       "conta": "tiktok-cerradotech"
     },
@@ -3302,11 +3300,11 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca7-comparacao-de-versoes",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Comparação de versões de contrato",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-11",
       "conta": "cerraai"
     },
@@ -3396,11 +3394,11 @@
       "conta": "tiktok-cerradotech"
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca7-comparacao-de-versoes",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Comparação de versões de contrato",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-11",
       "conta": "tiktok-cerradotech"
     },
@@ -3537,14 +3535,13 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca8-contexto-por-projeto",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
+      "titulo": "Contexto separado por projeto",
+      "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-15",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-11-cerraai-arquivos-esquecidos",
@@ -3626,6 +3623,15 @@
       "pasta": "2026-12-comercial-contabil-ac5-reembolsos-e-despesas",
       "frente": "contabilidade",
       "titulo": "Conferência de despesas: reembolse com regra clara",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-15",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-12-comercial-cerraai-ca8-contexto-por-projeto",
+      "frente": "cerraai",
+      "titulo": "Contexto separado por projeto",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-15",
@@ -3773,14 +3779,14 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-01-20",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-11-cerraai-industria",
@@ -3867,6 +3873,16 @@
       "conta": "tiktok-cerradotech"
     },
     {
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "frente": "cerraai",
+      "titulo": "Dados do cliente de brinde no chamado",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
+      "data": "2027-01-20",
+      "conta": "tiktok-cerradotech"
+    },
+    {
       "pasta": "2026-11-guiacademico-tamanho-da-amostra",
       "frente": "guiacademico",
       "titulo": "Guia Acadêmico · Tamanho da amostra",
@@ -3916,12 +3932,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números",
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Folha e eSocial: admissão organizada",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-22",
       "conta": "cerradofinancas"
     },
@@ -3964,12 +3979,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
-      "frente": "tech",
-      "titulo": "Três planilhas, três números",
+      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "frente": "contabilidade",
+      "titulo": "Folha e eSocial: admissão organizada",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-01-22",
       "conta": "tiktok-cerradotech"
     },
@@ -3992,14 +4006,13 @@
       "conta": "facebook-guiacademico"
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-11-chamada-cerraai",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Seus documentos vão para a nuvem?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-25",
-      "conta": "cerraai",
-      "repeticao": true
+      "conta": "cerraai"
     },
     {
       "pasta": "2026-11-cerraai-pergunte-arquivos",
@@ -4032,11 +4045,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-credito",
-      "frente": "credito",
-      "titulo": "Parcela ou custo total?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma Tributária: por onde começar",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-01-25",
       "conta": "cerradofinancas"
     },
@@ -4079,9 +4092,18 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-credito",
-      "frente": "credito",
-      "titulo": "Parcela ou custo total?",
+      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "frente": "contabilidade",
+      "titulo": "Reforma Tributária: por onde começar",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "data": "2027-01-25",
+      "conta": "tiktok-cerradotech"
+    },
+    {
+      "pasta": "2026-11-chamada-cerraai",
+      "frente": "cerraai",
+      "titulo": "Seus documentos vão para a nuvem?",
       "peca": "TikTok: chamada de 15 s",
       "arquivo": "video-9x16.mp4",
       "data": "2027-01-25",
@@ -4138,9 +4160,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
-      "frente": "contabilidade",
-      "titulo": "A venda fatiada igual pizza",
+      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "frente": "tech",
+      "titulo": "Três planilhas, três números",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -4187,9 +4209,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
-      "frente": "contabilidade",
-      "titulo": "A venda fatiada igual pizza",
+      "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
+      "frente": "tech",
+      "titulo": "Três planilhas, três números",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -4207,19 +4229,19 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
-      "peca": "Comercial: Reel + story (repetição)",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: comercial (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-01-29",
       "conta": "cerraai",
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-11-cerraai-ia-da-semana-01",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
+      "titulo": "IA da semana · edição 01",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-01-29",
@@ -4247,12 +4269,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem virar mudança de casa",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-credito",
+      "frente": "credito",
+      "titulo": "Parcela ou custo total?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-29",
       "conta": "cerradofinancas"
     },
@@ -4296,12 +4317,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem virar mudança de casa",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
-      "formato": "2D",
+      "pasta": "2026-11-chamada-credito",
+      "frente": "credito",
+      "titulo": "Parcela ou custo total?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-01-29",
       "conta": "tiktok-cerradotech"
     },
@@ -4326,9 +4346,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-cerraai-ia-da-semana-01",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "IA da semana · edição 01",
+      "titulo": "Cerra.AI",
       "peca": "Carrossel + story (repetição)",
       "arquivo": null,
       "data": "2027-02-01",
@@ -4366,11 +4386,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-consultoria",
-      "frente": "consultorias",
-      "titulo": "A empresa cresceu. A estrutura acompanhou?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
+      "frente": "contabilidade",
+      "titulo": "A venda fatiada igual pizza",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-01",
       "conta": "cerradofinancas"
     },
@@ -4414,11 +4435,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-consultoria",
-      "frente": "consultorias",
-      "titulo": "A empresa cresceu. A estrutura acompanhou?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment-2d",
+      "frente": "contabilidade",
+      "titulo": "A venda fatiada igual pizza",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-01",
       "conta": "tiktok-cerradotech"
     },
@@ -4433,11 +4455,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
+      "pasta": "2026-10-cerra-ai",
       "frente": "cerraai",
-      "titulo": "Sexta ou segunda? O que ficou combinado",
-      "peca": "Comercial: Reel + story (repetição)",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Cerra.AI",
+      "peca": "Reel: lançamento (repetição)",
+      "arquivo": "video-lancamento-vertical.mp4",
       "data": "2027-02-03",
       "conta": "cerraai",
       "repeticao": true
@@ -4473,9 +4495,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
-      "frente": "tech",
-      "titulo": "Uma caneca, dois clientes",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem virar mudança de casa",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -4522,9 +4544,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
-      "frente": "tech",
-      "titulo": "Uma caneca, dois clientes",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem virar mudança de casa",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -4582,11 +4604,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment",
-      "frente": "contabilidade",
-      "titulo": "Split Payment: quanto chega ao caixa?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-consultoria",
+      "frente": "consultorias",
+      "titulo": "A empresa cresceu. A estrutura acompanhou?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-05",
       "conta": "cerradofinancas"
     },
@@ -4630,11 +4652,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c9-split-payment",
-      "frente": "contabilidade",
-      "titulo": "Split Payment: quanto chega ao caixa?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-consultoria",
+      "frente": "consultorias",
+      "titulo": "A empresa cresceu. A estrutura acompanhou?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-05",
       "conta": "tiktok-cerradotech"
     },
@@ -4659,9 +4681,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
+      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
       "frente": "cerraai",
-      "titulo": "Revisar antes de encaminhar ao suporte",
+      "titulo": "24 ou 48 horas? O prazo está no manual",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-08",
@@ -4699,11 +4721,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerrafood",
-      "frente": "cerrafood",
-      "titulo": "Quanto custa cada prato?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
+      "frente": "tech",
+      "titulo": "Uma caneca, dois clientes",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-08",
       "conta": "cerradofinancas"
     },
@@ -4747,11 +4770,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerrafood",
-      "frente": "cerrafood",
-      "titulo": "Quanto custa cada prato?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-tech-t5-ecommerce-2d",
+      "frente": "tech",
+      "titulo": "Uma caneca, dois clientes",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-08",
       "conta": "tiktok-cerradotech"
     },
@@ -4806,12 +4830,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
       "frente": "contabilidade",
-      "titulo": "O boleto foi para a gaveta",
+      "titulo": "Split Payment: quanto chega ao caixa?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-10",
       "conta": "cerradofinancas"
     },
@@ -4855,12 +4878,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
+      "pasta": "2026-12-comercial-contabil-c9-split-payment",
       "frente": "contabilidade",
-      "titulo": "O boleto foi para a gaveta",
+      "titulo": "Split Payment: quanto chega ao caixa?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-10",
       "conta": "tiktok-cerradotech"
     },
@@ -4875,9 +4897,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
+      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
       "frente": "cerraai",
-      "titulo": "Múltiplos especialistas na mesma conversa",
+      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-12",
@@ -4915,11 +4937,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-cerrafood",
+      "frente": "cerrafood",
+      "titulo": "Quanto custa cada prato?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-12",
       "conta": "cerradofinancas"
     },
@@ -4963,11 +4985,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
-      "frente": "contabilidade",
-      "titulo": "Trocar de contador sem perder prazo",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-cerrafood",
+      "frente": "cerrafood",
+      "titulo": "Quanto custa cada prato?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-12",
       "conta": "tiktok-cerradotech"
     },
@@ -5032,11 +5054,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-institucional",
-      "frente": "institucional",
-      "titulo": "Tudo no seu negócio conversa?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
+      "frente": "contabilidade",
+      "titulo": "O boleto foi para a gaveta",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-15",
       "conta": "cerradofinancas"
     },
@@ -5080,11 +5103,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-institucional",
-      "frente": "institucional",
-      "titulo": "Tudo no seu negócio conversa?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria-2d",
+      "frente": "contabilidade",
+      "titulo": "O boleto foi para a gaveta",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-15",
       "conta": "tiktok-cerradotech"
     },
@@ -5099,12 +5123,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar-2d",
+      "pasta": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda",
       "frente": "cerraai",
-      "titulo": "Dados do cliente de brinde no chamado",
+      "titulo": "Sexta ou segunda? O que ficou combinado",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-17",
       "conta": "cerraai",
       "repeticao": true
@@ -5140,12 +5163,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm-2d",
-      "frente": "tech",
-      "titulo": "A proposta esfriou",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-17",
       "conta": "cerradofinancas"
     },
@@ -5189,12 +5211,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t3-crm-2d",
-      "frente": "tech",
-      "titulo": "A proposta esfriou",
+      "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
+      "frente": "contabilidade",
+      "titulo": "Trocar de contador sem perder prazo",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
-      "formato": "2D",
       "data": "2027-02-17",
       "conta": "tiktok-cerradotech"
     },
@@ -5249,11 +5270,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-institucional",
+      "frente": "institucional",
+      "titulo": "Tudo no seu negócio conversa?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-19",
       "conta": "cerradofinancas"
     },
@@ -5297,11 +5318,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
-      "frente": "contabilidade",
-      "titulo": "O pagamento de ontem já está no controle?",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "pasta": "2026-11-chamada-institucional",
+      "frente": "institucional",
+      "titulo": "Tudo no seu negócio conversa?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-02-19",
       "conta": "tiktok-cerradotech"
     },
@@ -5326,11 +5347,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-cerraai",
+      "pasta": "2026-12-comercial-cerraai-ca3-revisar-antes-de-encaminhar",
       "frente": "cerraai",
-      "titulo": "Seus documentos vão para a nuvem?",
-      "peca": "Chamada de 15 s: Reel + story (repetição)",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "Revisar antes de encaminhar ao suporte",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-02-22",
       "conta": "cerraai",
       "repeticao": true
@@ -5366,9 +5387,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
+      "pasta": "2026-12-comercial-tech-t3-crm-2d",
       "frente": "tech",
-      "titulo": "A aprovação perdida no grupo de mensagens",
+      "titulo": "A proposta esfriou",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -5415,9 +5436,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
+      "pasta": "2026-12-comercial-tech-t3-crm-2d",
       "frente": "tech",
-      "titulo": "A aprovação perdida no grupo de mensagens",
+      "titulo": "A proposta esfriou",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "formato": "2D",
@@ -5476,9 +5497,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
       "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
+      "titulo": "O pagamento de ontem já está no controle?",
       "peca": "Comercial: Reel + story",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-24",
@@ -5524,9 +5545,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
+      "pasta": "2026-12-comercial-contabil-c7-bpo-controladoria",
       "frente": "contabilidade",
-      "titulo": "Reforma tributária: por onde começar?",
+      "titulo": "O pagamento de ontem já está no controle?",
       "peca": "TikTok: comercial",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-24",
@@ -5543,10 +5564,10 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca5-multiplos-especialistas",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: comercial (repetição)",
+      "titulo": "Múltiplos especialistas na mesma conversa",
+      "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-02-26",
       "conta": "cerraai",
@@ -5583,11 +5604,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-tech",
+      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
       "frente": "tech",
-      "titulo": "Quantas planilhas ainda seguram o seu processo?",
-      "peca": "Chamada de 15 s: Reel + story",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "A aprovação perdida no grupo de mensagens",
+      "peca": "Comercial: Reel + story",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-26",
       "conta": "cerradofinancas"
     },
@@ -5631,11 +5653,12 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-tech",
+      "pasta": "2026-12-comercial-tech-t6-compliance-2d",
       "frente": "tech",
-      "titulo": "Quantas planilhas ainda seguram o seu processo?",
-      "peca": "TikTok: chamada de 15 s",
-      "arquivo": "video-9x16.mp4",
+      "titulo": "A aprovação perdida no grupo de mensagens",
+      "peca": "TikTok: comercial",
+      "arquivo": "video-vertical.mp4",
+      "formato": "2D",
       "data": "2027-02-26",
       "conta": "tiktok-cerradotech"
     },
@@ -5701,9 +5724,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-contabilidade",
-      "frente": "contabilidade",
-      "titulo": "Imposto em dia. E a gestão?",
+      "pasta": "2026-11-chamada-tech",
+      "frente": "tech",
+      "titulo": "Quantas planilhas ainda seguram o seu processo?",
       "peca": "Chamada de 15 s: Reel + story",
       "arquivo": "video-9x16.mp4",
       "data": "2027-03-01",
@@ -5749,9 +5772,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-11-chamada-contabilidade",
-      "frente": "contabilidade",
-      "titulo": "Imposto em dia. E a gestão?",
+      "pasta": "2026-11-chamada-tech",
+      "frente": "tech",
+      "titulo": "Quantas planilhas ainda seguram o seu processo?",
       "peca": "TikTok: chamada de 15 s",
       "arquivo": "video-9x16.mp4",
       "data": "2027-03-01",
@@ -5768,11 +5791,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-10-cerra-ai",
+      "pasta": "2026-12-comercial-cerraai-ca6-documentos-com-fonte-citada",
       "frente": "cerraai",
-      "titulo": "Cerra.AI",
-      "peca": "Reel: lançamento (repetição)",
-      "arquivo": "video-lancamento-vertical.mp4",
+      "titulo": "Documentos locais com fonte citada",
+      "peca": "Comercial: Reel + story (repetição)",
+      "arquivo": "video-vertical.mp4",
       "data": "2027-03-03",
       "conta": "cerraai",
       "repeticao": true
@@ -5808,11 +5831,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "pasta": "2026-11-chamada-contabilidade",
       "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "Comercial: Reel + story",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Imposto em dia. E a gestão?",
+      "peca": "Chamada de 15 s: Reel + story",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-03-03",
       "conta": "cerradofinancas"
     },
@@ -5856,11 +5879,11 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-contabil-c5-folha-esocial",
+      "pasta": "2026-11-chamada-contabilidade",
       "frente": "contabilidade",
-      "titulo": "Contratação marcada. Falta documento.",
-      "peca": "TikTok: comercial",
-      "arquivo": "video-vertical.mp4",
+      "titulo": "Imposto em dia. E a gestão?",
+      "peca": "TikTok: chamada de 15 s",
+      "arquivo": "video-9x16.mp4",
       "data": "2027-03-03",
       "conta": "tiktok-cerradotech"
     },
@@ -5985,9 +6008,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca1-prazo-no-manual",
+      "pasta": "2026-12-comercial-cerraai-ca7-comparacao-de-versoes",
       "frente": "cerraai",
-      "titulo": "24 ou 48 horas? O prazo está no manual",
+      "titulo": "Comparação de versões de contrato",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-08",
@@ -6185,9 +6208,9 @@
       "repeticao": true
     },
     {
-      "pasta": "2026-12-comercial-cerraai-ca4-ia-sem-internet",
+      "pasta": "2026-12-comercial-cerraai-ca8-contexto-por-projeto",
       "frente": "cerraai",
-      "titulo": "IA rodando dentro da sua empresa, mesmo sem internet",
+      "titulo": "Contexto separado por projeto",
       "peca": "Comercial: Reel + story (repetição)",
       "arquivo": "video-vertical.mp4",
       "data": "2027-03-12",

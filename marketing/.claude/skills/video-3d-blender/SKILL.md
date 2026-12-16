@@ -65,3 +65,12 @@ Todo vídeo 3D novo parte daqui. Three.js fica para 3D dentro de página web.
 - `cena.py`: a sala do T7 e seus 9 planos (`PLANOS` traz os quadros de cada um; `camera(t)` e `luz_t(t)` mandam no resto).
 - `telas.html` e `telas.py`: telas animadas. `finalizar.py`: títulos, legenda, som e cartão. `planos.py`: lê `PLANOS`.
 - Ferramenta: Blender 5.0 em `C:/Program Files/Blender Foundation/Blender 5.0/blender.exe`.
+
+## Aprendizados de 12/12/2026
+
+- **Objeto que se move e para de vez escurece** (dados persistentes + desfoque de movimento). Em `animar()`, somar `4e-5*(f % 2)` ao eixo X de `location`/`rotation_euler`: nunca deixa o objeto 100% parado.
+- **Trilha:** `the-complex` aprovada no CA4; `move-forward` reprovada na Contabilidade (AC1).
+- **Apresentador gravado dentro do 3D:** recorte com Robust Video Matting (`D:/cache/rvm/rvm.torchscript`), plano com alfa atrás de uma moldura da cena que esconde onde a câmera cortou os braços. Modelos: C1 (guichê) e C10 (calendários) em `contabilidade/*/edicao/blender`, com `preparar.py` (voz, palavras e recorte) e `ajuste.py` (posição da cabeça). Títulos só nos closes; com o rosto em cena, legenda no peito.
+- **Identidade 3D única por frente (regra de 16/12):** NUNCA reaproveitar o mesmo cenário, mesa ou layout 3D de uma frente em outra. Cada marca tem alma, arquitetura, objetos 3D e linguagem comercial próprios: **Tabellia** (cartório com janela, livros de protocolo, carimbo e arquivos), **Cerrado Contabilidade** (mecanismos físicos próprios por tema: balança, fachada, mesa de luz, estante de estoque, bobinas), **Cerrado Tech** (hubs, trilhos, torres de vidro e painéis tecnológicos), **Cerra.AI** (estúdio escuro de alto contraste com laptop em titânio + UI emulada) e **Guia Acadêmico** (instrumentos acadêmicos, camadas de papel D13 e visualizações estatísticas).
+- **Física e zero colisões (regra de 16/12):** nenhum objeto 3D pode atravessar o tampo, outro objeto, cartão ou moldura. Sempre conferir distâncias e stills antes do render completo.
+- **Corte de respirações sem comer palavras (regra de 15/12):** guiar o corte de silêncios pelos timestamps reais do Whisper (`pad_fim >= 0.11s`, `min_gap ~ 0.24s`), nunca por limiar de RMS cego.

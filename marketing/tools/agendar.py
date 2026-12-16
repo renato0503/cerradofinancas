@@ -65,6 +65,7 @@ FORA_DA_AGENDA = {"folinha-animada", "2026-11-cerraai-material-kit-vendas",  # m
                   "2026-11-renato-rosa", "2026-11-camila-anjos",
                   # Tabellia: volta quando o Instagram dela existir (decisão do Renato em 12/12)
                   "2026-12-comercial-tabellia-tb1-apresentacao-tabellia",
+                  "2026-12-comercial-tabellia-tb2-cartorioforms",
                   "2026-12-comercial-tabellia-tb1-apresentacao-tabellia-2d",
                   "2026-12-comercial-tabellia-tb2-cartorioforms-2d"}
 
@@ -104,11 +105,11 @@ ANIMADO = "carrossel-animado.mp4"  # fora da agenda desde 14/12
 # ordem dos vídeos novos no Instagram de cada conta; o TikTok segue o Instagram. Id do comercial ("-2D" = cartoon)
 # ou o final do nome da pasta. A CerraClass segue a data da Turma 1 de 2027 de cada curso.
 ORDEM_VIDEOS = {
-    "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T2", "AC2", "AC3", "T3", "AC4", "T5", "AC5", "T6", "AC6", "T7-2D",
+    "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T2", "AC2", "AC3", "T3", "AC4", "T5", "AC5", "T6", "AC6", "C5", "C8", "T7-2D",
                         "chamada-credito", "C9-2D", "C6-2D", "chamada-consultoria", "T5-2D", "C9",
                         "chamada-cerrafood", "C7-2D", "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D",
-                        "C8", "chamada-tech", "chamada-contabilidade", "C5"],
-    "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA5", "CA3-2D", "chamada-cerraai"],
+                        "chamada-tech", "chamada-contabilidade"],
+    "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA5", "CA6", "CA7", "CA8", "CA3-2D", "chamada-cerraai"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
                    "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],
