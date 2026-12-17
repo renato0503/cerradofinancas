@@ -1,0 +1,1 @@
+(()=>{const K=[...document.querySelectorAll(".viz [data-k]")],base=K.filter(a=>a.classList.contains("on")),liga=(k,v)=>K.forEach(a=>a.classList.toggle("on",v?a.dataset.k==k:base.includes(a)));K.forEach(a=>{a.onpointerenter=a.onfocus=()=>liga(a.dataset.k,1);a.onpointerleave=a.onblur=()=>liga(a.dataset.k,0)})})();
