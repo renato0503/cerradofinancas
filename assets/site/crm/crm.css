@@ -1,0 +1,5 @@
+:root{--fundo:#ffc81f;--tinta:#17140a;--cor:#17140a;--cor2:#3a3317;--foco:#17140a;--curso:640svh;--bg2:#17140a;--t2:#fff;--bg3:#fff;--t3:#17140a;--bg4:#ff5a36;--t4:#17140a}
+.calc{background:#fff3c4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,90px)}.calc .tx p{margin-top:1em;max-width:25em}.calc form{display:grid;gap:4px}.calc label{font-weight:600;display:flex;justify-content:space-between;gap:20px;margin-top:10px}.calc output{font:900 1.6em/1 Shoulders,sans-serif}.calc .res{margin-top:22px;padding-top:20px;border-top:4px solid;min-height:6.4em}.calc .res b{font-size:clamp(54px,6vw,110px)}
+.faz dl{grid-template-columns:repeat(3,minmax(0,1fr))}.faz dl div{grid-template-columns:minmax(0,1fr);align-content:start}.faz dt{color:#ffc81f}
+@media(max-width:1000px){.faz dl{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.faz dl{grid-template-columns:minmax(0,1fr)}}
+@media(hover:hover){.topo nav a:not(.bt):hover{color:#17140a;box-shadow:inset 0 -3px}}
