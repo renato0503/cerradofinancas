@@ -1,298 +1,199 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cerra.AI | IA Corporativa Offline e Soberana para sua Organização</title>
-    <meta name="description" content="Plataforma de IA 100% offline com RAG avançado, conformidade LGPD e soberania de dados. Transforme documentos sensíveis em inteligência estratégica sem enviar dados à nuvem.">
-    
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="{{ '/css/global.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/css/menu.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/css/footer.css' | relative_url }}">
-
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            margin: 0;
-            padding: 0;
-            padding-top: 80px;
-            background-color: #020617;
-            color: #ffffff;
-            line-height: 1.6;
-        }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-
-        .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-        .fade-up.visible { opacity: 1; transform: translateY(0); }
-        .delay-1 { transition-delay: 0.1s; }
-        .delay-2 { transition-delay: 0.2s; }
-
-        .hero {
-            background: linear-gradient(135deg, #020617 0%, #1a1000 100%);
-            padding: 120px 0 100px;
-            position: relative;
-            overflow: hidden;
-            border-bottom: 2px solid #ca8a04;
-        }
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: radial-gradient(circle at 70% 30%, rgba(202, 138, 4, 0.12) 0%, transparent 60%);
-            pointer-events: none;
-        }
-        .hero-grid {
-            display: flex;
-            align-items: center;
-            gap: 60px;
-            position: relative;
-            z-index: 2;
-        }
-        @media (max-width: 992px) { .hero-grid { flex-direction: column; text-align: center; } }
-
-        .hero-text { flex: 1.2; }
-
-        .app-branding {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            margin-bottom: 30px;
-        }
-        .app-big-icon {
-            width: 120px;
-            height: 120px;
-            background: linear-gradient(135deg, #1a1000, #2a1800);
-            border-radius: 28px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6), inset 0 2px 4px rgba(255,255,255,0.05);
-            margin-bottom: 20px;
-            border: 1px solid rgba(202, 138, 4, 0.4);
-            color: #facc15;
-            font-size: 3rem;
-        }
-
-        .hero-badge {
-            background: linear-gradient(135deg, rgba(202, 138, 4, 0.1), rgba(202, 138, 4, 0.2));
-            color: #facc15;
-            border: 1px solid rgba(202, 138, 4, 0.4);
-            padding: 8px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            display: inline-block;
-        }
-
-        .hero-text h1 { font-size: clamp(2.5rem, 5vw, 4.2rem); font-weight: 900; line-height: 1.1; margin-bottom: 20px; letter-spacing: -1px; }
-        .hero-text p { font-size: 1.15rem; color: #cbd5e1; margin-bottom: 40px; line-height: 1.7; max-width: 600px; }
-
-        .btn-accent {
-            background: #ca8a04;
-            color: #ffffff;
-            padding: 16px 32px;
-            border-radius: 12px;
-            font-weight: 800;
-            font-size: 1.1rem;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-            box-shadow: 0 10px 25px rgba(202, 138, 4, 0.3);
-            border: none;
-        }
-        .btn-accent:hover { background: #a16207; transform: translateY(-3px); box-shadow: 0 15px 35px rgba(202, 138, 4, 0.5); }
-
-        @media (max-width: 992px) { .app-branding { align-items: center; } }
-
-        /* Features Section */
-        .features-section { padding: 100px 0; background: #020617; border-top: 1px solid #1e293b; }
-        .sec-title { text-align: center; margin-bottom: 60px; }
-        .sec-title h2 { font-size: 2.5rem; font-weight: 900; color: #fff; margin-bottom: 15px; }
-        .sec-title p { font-size: 1.15rem; color: #94a3b8; max-width: 700px; margin: 0 auto; }
-
-        .f-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-        }
-
-        .f-card {
-            background: #0f172a;
-            border: 1px solid #1e293b;
-            padding: 40px 30px;
-            border-radius: 24px;
-            transition: 0.3s;
-        }
-        .f-card:hover { transform: translateY(-5px); border-color: #ca8a04; box-shadow: 0 10px 30px rgba(202, 138, 4, 0.1); }
-
-        .fc-icon { width: 50px; height: 50px; background: #1e293b; color: #facc15; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 1.5rem; border: 1px solid #334155; }
-        .f-card h3 { font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: 15px; }
-        .f-card p { font-size: 1.05rem; color: #94a3b8; line-height: 1.6; margin: 0; }
-
-        /* CTA */
-        .cta-bottom { background: linear-gradient(135deg, #ca8a04 0%, #854d0e 100%); padding: 80px 0; text-align: center; color: #fff; }
-        .cta-bottom h2 { font-size: 2.5rem; font-weight: 900; margin-bottom: 20px; }
-        .cta-bottom p { font-size: 1.15rem; color: #fef3c7; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
-
-        /* Use Cases */
-        .usecases-section { padding: 100px 0; background: #0a0f1e; border-top: 1px solid #1e293b; }
-        .uc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .uc-card { background: #020617; border: 1px solid #1e293b; padding: 40px 30px; border-radius: 24px; transition: 0.3s; position: relative; overflow: hidden; }
-        .uc-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: #ca8a04; border-radius: 0 4px 4px 0; }
-        .uc-card:hover { transform: translateY(-5px); border-color: #ca8a04; box-shadow: 0 10px 30px rgba(202, 138, 4, 0.1); }
-        .uc-card h3 { font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: 15px; display: flex; align-items: center; gap: 12px; }
-        .uc-card p { font-size: 1.05rem; color: #94a3b8; line-height: 1.6; margin: 0; }
-        .uc-card .uc-icon { color: #facc15; font-size: 1.5rem; }
-    </style>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cerra.AI: a inteligência artificial que funciona sem internet | Cerrado Tech</title>
+<meta name="description" content="A Cerra.AI roda no computador da sua empresa. Lê seus documentos, responde em português, mostra a página de onde tirou a resposta e não manda nada para fora.">
+<link rel="canonical" href="https://www.cerradofinancas.com.br/cerraai.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cerra.AI. Puxe o cabo: ela continua respondendo.">
+<meta property="og:description" content="Inteligência artificial que roda dentro da sua empresa, sem internet, e mostra a página de cada resposta.">
+<meta property="og:url" content="https://www.cerradofinancas.com.br/cerraai.html">
+<meta property="og:image" content="https://www.cerradofinancas.com.br/assets/site/cerraai/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0f0e">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/site/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/cerraai/cerraai.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cerra.AI","applicationCategory":"BusinessApplication","description":"Inteligência artificial que roda no computador da empresa, sem internet, e cita o documento e a página de cada resposta.","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"Cerrado Finanças & Tech","url":"https://www.cerradofinancas.com.br","email":"comercial@cerradofinancas.com.br","telephone":"+55 67 99351-5206"}}</script>
 </head>
 <body>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
 
-{% include header.html titulo="Cerrado Tech" %}
+<header class="topo" id="topo">
+  <a class="marca" href="#conteudo"><img src="/assets/site/cerraai/logo.webp" width="44" height="44" alt="">CERRA.AI</a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#pagina">Como responde</a><a href="#tarja">Privacidade</a><a href="#areas">Para quem</a><a href="#duvidas">Dúvidas</a><a href="/">Cerrado Finanças ↗</a>
+    <a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206&text=Ol%C3%A1!%20Quero%20ver%20a%20Cerra.AI%20funcionando." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </nav>
+  <button class="hb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
 
-<section class="hero">
-    <div class="container">
-        <div class="hero-grid">
-            <div class="hero-text fade-up">
-                <div class="app-branding">
-                    <div class="app-big-icon">
-                        <img src="img/logo_cerraai-icone.png" alt="Cerra.AI Logo" style="width:80px; height:auto;">
-                    </div>
-                    <div class="hero-badge">IA Corporativa e Governamental | 100% Offline e Segura</div>
-                </div>
-                <h1>Inteligência Artificial Soberana, Offline e 100% Gerenciada para sua Organização.</h1>
-                <p>O <strong>Cerra.AI</strong> é a plataforma de inteligência artificial que transforma seus dados sensíveis em vantagem estratégica e operacional. Com tecnologia RAG avançada e execução 100% local, garantimos sigilo absoluto, conformidade com a LGPD e controle total, sem que um único byte de dado seja enviado à nuvem.</p>
-                <div class="fade-up delay-1">
-                    <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Gostaria de uma demonstração personalizada do Cerra.AI." target="_blank" class="btn-accent">
-                        Solicitar Demonstração Personalizada
-                        <i class="ph ph-whatsapp-logo"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
+<main id="conteudo">
+
+<!-- 1. o cabo -->
+<section class="palco" id="cabo" aria-labelledby="h1">
+  <div class="cena">
+    <div class="foto" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio:1/1)" srcset="/assets/site/cerraai/cabo-m/00.webp" width="720" height="1296"><img id="poster" src="/assets/site/cerraai/cabo-w/00.webp" width="1728" height="1080" alt="" fetchpriority="high"></picture>
+      <canvas id="filme"></canvas>
     </div>
+    <div class="ab">
+      <h1 id="h1">Puxe<br>o cabo.</h1>
+      <p>A inteligência artificial da sua empresa roda dentro da sua empresa. Sem internet, ela continua respondendo.</p>
+      <div class="acoes"><button class="bt so-js" id="puxar" type="button">Puxar o cabo</button><a class="lk" href="#fim">Pedir demonstração</a></div>
+    </div>
+    <div class="pega so-js" id="pega" aria-hidden="true"><span>arraste</span></div>
+    <p class="estado" id="luz" role="status"><i></i><span>internet: ligada</span></p>
+    <div class="conversa" id="conversa">
+      <p class="estado desl"><i></i>internet: desligada</p>
+      <div class="chat">
+        <div class="pergs" role="group" aria-label="Escolha uma pergunta">
+          <button type="button" data-q="0" aria-pressed="true">Contrato</button><button type="button" data-q="1" aria-pressed="false">Manual</button><button type="button" data-q="2" aria-pressed="false">Reunião</button>
+        </div>
+        <p class="quem">Você</p><p class="per" id="per">Qual é a multa se a gente encerrar o contrato antes?</p>
+        <p class="quem ia">Cerra.AI</p><p class="res" id="res" aria-live="polite">Dois por cento ao mês sobre o saldo devedor, com aviso de 30 dias. Está na cláusula 8.2.</p>
+        <a class="cita" id="cita" href="#pagina">contrato.pdf, p. 12</a>
+        <small>Exemplo ilustrativo</small>
+      </div>
+      <h2>Sem internet.<br>Com resposta.</h2>
+    </div>
+  </div>
 </section>
 
-<section id="funcionalidades" class="features-section">
-    <div class="container">
-        <div class="sec-title fade-up">
-            <h2>O Arsenal Tecnológico: 6 Pilares de Segurança e Inteligência</h2>
-            <p>Seis pilares que transformam o Cerra.AI no copiloto operacional e estratégico mais seguro para empresas, órgãos públicos e instituições de saúde.</p>
-        </div>
-        <div class="f-grid fade-up delay-1">
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-file-text"></i></div>
-                <h3>RAG Avançado com ChromaDB e Upload de Documentos</h3>
-                <p>Faça upload de PDFs, manuais, processos, diários oficiais ou protocolos clínicos. O motor RAG indexa tudo localmente e responde com citações precisas e rastreáveis, extraídas diretamente da sua base de conhecimento.</p>
-            </div>
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-stack"></i></div>
-                <h3>LLM Cascading Automático (Orquestração Inteligente)</h3>
-                <p>Roteador que escala automaticamente entre múltiplos níveis de modelos de linguagem locais. Otimiza o processamento e garante a máxima precisão para tarefas complexas, sem depender de APIs externas.</p>
-            </div>
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-shield-check"></i></div>
-                <h3>Soberania de Dados: 100% Offline (Zero Nuvem)</h3>
-                <p>Aplicação nativa que roda em ambiente controlado. Seus dados, regras de negócio e segredos industriais jamais saem da sua infraestrutura, eliminando riscos de vazamento.</p>
-            </div>
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-lock-key"></i></div>
-                <h3>Mascaramento e Conformidade LGPD Nativa</h3>
-                <p>Motor de anonimização que detecta e protege dados pessoais sensíveis antes de qualquer processamento, garantindo conformidade total com a LGPD e normas rigorosas de governança.</p>
-            </div>
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-buildings"></i></div>
-                <h3>Adaptabilidade Multissetorial</h3>
-                <p>Configurado para entender o vocabulário e os fluxos específicos do seu setor: desde regras cartorárias e editais públicos até protocolos de saúde e compliance corporativo.</p>
-            </div>
-
-            <div class="f-card">
-                <div class="fc-icon"><i class="ph ph-wrench"></i></div>
-                <h3>Gestão e Implementação 100% Dedicada</h3>
-                <p>Do deploy à manutenção contínua, nossa equipe cuida de toda a infraestrutura. Implementação rápida, personalização completa e sem custo adicional de desenvolvimento, sem sobrecarregar sua TI.</p>
-            </div>
-
-        </div>
+<!-- 2. a página -->
+<section class="pagina" id="pagina" aria-labelledby="h-pag">
+  <div class="txt">
+    <h2 id="h-pag">Toda resposta mostra a página</h2>
+    <p>Toque na etiqueta e o documento abre no trecho certo, aceso. Você confere antes de decidir.</p>
+    <div class="etiq" role="tablist" aria-label="Documentos de exemplo">
+      <button class="cita" role="tab" id="t0" aria-controls="d0" aria-selected="true">contrato.pdf, p. 12</button>
+      <button class="cita" role="tab" id="t1" aria-controls="d1" aria-selected="false">manual.docx, p. 5</button>
+      <button class="cita" role="tab" id="t2" aria-controls="d2" aria-selected="false">reuniao.m4a, 12:40</button>
     </div>
+    <p class="mono">PDF, Word, planilha, imagem e áudio.<br>A pasta continua onde está.</p>
+  </div>
+  <div class="docs">
+    <article class="doc" id="d0" role="tabpanel" aria-labelledby="t0" data-n="0">
+      <span class="pg">p. 12</span><h3>Cláusula 8. Rescisão</h3>
+      <p>8.1 O contrato pode ser encerrado por qualquer das partes, com aviso por escrito.</p>
+      <p><mark>8.2 O encerramento antes do prazo gera multa de 2% ao mês sobre o saldo devedor, com aviso prévio de 30 dias.</mark></p>
+      <p>8.3 A multa não se aplica quando a outra parte deixa de cumprir obrigação prevista neste contrato.</p>
+      <h3>Cláusula 9. Sigilo</h3><p>9.1 As informações trocadas entre as partes são confidenciais.</p>
+    </article>
+    <article class="doc manual" id="d1" role="tabpanel" aria-labelledby="t1" data-n="1">
+      <span class="pg">p. 5</span><h3>Troca e devolução</h3>
+      <p>Antes de abrir a troca, confira o número do pedido e o estado da embalagem.</p>
+      <ol><li>Peça a nota fiscal.</li><li>Registre o motivo no sistema.</li><li><mark>O cliente tem 7 dias corridos, contados da entrega, para devolver a peça.</mark></li><li>Combine a coleta ou a entrega na loja.</li></ol>
+      <p>Peça feita sob medida segue a página 6.</p>
+    </article>
+    <article class="doc audio" id="d2" role="tabpanel" aria-labelledby="t2" data-n="2">
+      <span class="pg">12:40</span><h3>Reunião de segunda</h3>
+      <div class="onda" aria-hidden="true"></div>
+      <p><b>12:21</b> Então o orçamento ficou para esta semana?</p>
+      <p><b>12:40</b> <mark>A Ana manda o orçamento até quinta e o Paulo confirma o prazo com o fornecedor.</mark></p>
+      <p><b>12:58</b> Combinado. Na próxima a gente fecha.</p>
+    </article>
+  </div>
 </section>
 
-<section id="casos-de-uso" class="usecases-section">
-    <div class="container">
-        <div class="sec-title fade-up">
-            <h2>Soluções sob Medida para Setores de Alta Criticidade</h2>
-            <p>O Cerra.AI se adapta ao vocabulário, aos fluxos e às exigências normativas de cada segmento, entregando inteligência contextual onde a confidencialidade é inegociável.</p>
-        </div>
-        <div class="uc-grid fade-up delay-1">
-
-            <div class="uc-card">
-                <h3><i class="ph ph-buildings uc-icon"></i> Gestão Pública e LegalTech</h3>
-                <p>Análise automatizada de editais, processos administrativos e provimentos. Atende a rigorosos critérios de governança, controle social e à Nova Lei de Licitações.</p>
-            </div>
-
-            <div class="uc-card">
-                <h3><i class="ph ph-heartbeat uc-icon"></i> Saúde e Home Care</h3>
-                <p>Gestão de protocolos clínicos e normas operacionais com confidencialidade total dos dados sensíveis de pacientes, integrando-se perfeitamente a ecossistemas como o CerraCare.</p>
-            </div>
-
-            <div class="uc-card">
-                <h3><i class="ph ph-briefcase uc-icon"></i> Estratégia Corporativa e Compliance</h3>
-                <p>Due diligence, análise de contratos e relatórios financeiros. Transforma milhares de páginas de documentos estáticos em inteligência acionável e segura para a diretoria.</p>
-            </div>
-
-        </div>
-    </div>
+<!-- 3. a tarja -->
+<section class="tarja" id="tarja" aria-labelledby="h-tar">
+  <div class="txt">
+    <h2 id="h-tar">Nome e CPF ficam cobertos</h2>
+    <p>Antes de o texto passar para outra pessoa, a Cerra.AI cobre os dados pessoais e deixa o assunto inteiro.</p>
+    <p class="so-js"><b>Toque numa tarja para ver como era.</b></p>
+    <button class="bt escuro so-js" id="todas" type="button" aria-pressed="false">Descobrir tudo</button>
+  </div>
+  <div class="doc chamado">
+    <span class="pg">Chamado 204</span>
+    <p>A cliente <button class="tj" data-v="Marina Exemplo">NOME</button>, CPF <button class="tj" data-v="000.000.000-00">DOCUMENTO</button>, informa que o sistema trava na última página do relatório.</p>
+    <p>Contato: <button class="tj" data-v="(00) 00000-0000">TELEFONE</button> ou <button class="tj" data-v="marina@exemplo.com">E-MAIL</button>.</p>
+    <p>Pede retorno ainda hoje.</p>
+    <small>Dados fictícios</small>
+  </div>
 </section>
 
-<section class="cta-bottom">
-    <div class="container fade-up">
-        <h2>Não comprometa a segurança dos seus dados para obter inovação.</h2>
-        <p>Traga a IA para o seu território, sob as suas regras. Descubra como o Cerra.AI pode ser implementado em horas na sua infraestrutura, com personalização completa e suporte especializado.</p>
-        <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Gostaria de falar com um especialista sobre o Cerra.AI." target="_blank" class="btn-accent" style="background: #ffffff; color: #854d0e; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
-            Falar com um Especialista
-        </a>
-    </div>
+<!-- 4. zero -->
+<section class="zero" aria-labelledby="h-zero">
+  <p class="num" aria-hidden="true">0</p>
+  <div>
+    <h2 id="h-zero">byte enviado para fora</h2>
+    <p>Documentos, perguntas e respostas ficam na máquina da sua empresa. A Cerra.AI não chama nenhum servidor de fora para responder.</p>
+    <p class="mono so-js" id="relogio"></p>
+  </div>
 </section>
 
-{% include footer.html %}
+<!-- 5. como entra -->
+<section class="passos" aria-labelledby="h-pas">
+  <h2 id="h-pas">Do cabo à primeira resposta</h2>
+  <ol>
+    <li><h3>A gente olha a máquina</h3><p>Vemos o computador que você já tem e dizemos se ele dá conta ou o que falta.</p></li>
+    <li><h3>A Cerra.AI entra nela</h3><p>Nossa equipe instala e ajusta o vocabulário do seu setor. Depois disso, o cabo pode sair.</p></li>
+    <li><h3>Ela lê a sua pasta</h3><p>Contrato digitalizado, planilha, foto de documento, gravação de reunião. Cada projeto fica separado do outro.</p></li>
+    <li><h3>A equipe pergunta</h3><p>Em português, do jeito que se fala. A resposta vem com o documento e a página.</p></li>
+  </ol>
+</section>
 
-<script src="{{ '/js/main.js' | relative_url }}"></script>
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-        document.querySelectorAll('.fade-up').forEach((el) => { observer.observe(el); });
-    });
-</script>
+<!-- 6. áreas -->
+<section class="areas" id="areas" aria-labelledby="h-are">
+  <h2 id="h-are" class="vh">Para quem</h2>
+  <details name="area" open data-a="cartório"><summary><b>Cartórios</b><span>provimentos, acervo e atendimento</span></summary><p>“O que o provimento pede para este registro?” Ela abre o provimento no artigo certo.</p></details>
+  <details name="area" data-a="setor público"><summary><b>Setor público</b><span>editais, processos e pareceres</span></summary><p>“Este edital exige garantia da proposta?” Ela mostra o item e a página do edital.</p></details>
+  <details name="area" data-a="saúde"><summary><b>Saúde</b><span>protocolos e prontuários</span></summary><p>“Qual é o preparo para este exame?” Ela responde pelo protocolo da sua clínica. Quem decide é o profissional.</p></details>
+  <details name="area" data-a="contabilidade"><summary><b>Contabilidade</b><span>contratos, guias e convenções</span></summary><p>“Qual é o adicional noturno desta convenção?” Ela cita a cláusula da convenção que está na pasta do cliente.</p></details>
+  <details name="area" data-a="advocacia"><summary><b>Advocacia</b><span>autos, peças e prazos</span></summary><p>“Em que folha está o laudo?” Ela encontra o trecho nos autos, sem o processo sair do escritório.</p></details>
+  <details name="area" data-a="empresa"><summary><b>Empresas</b><span>contratos, manuais e relatórios</span></summary><p>“Qual versão do contrato mudou a multa?” Ela compara os dois arquivos e mostra a diferença.</p></details>
+</section>
 
+<!-- 7. vídeos -->
+<section class="videos" aria-labelledby="h-vid">
+  <h2 id="h-vid">Veja em 40 segundos</h2>
+  <div class="fila">
+    <figure data-v="/marketing/entregas/2026-12-comercial-cerraai-ca4-ia-sem-internet/video-vertical.mp4"><a href="/marketing/entregas/2026-12-comercial-cerraai-ca4-ia-sem-internet/video-vertical.mp4"><img src="/assets/site/cerraai/capa-ca4.webp" width="540" height="960" loading="lazy" alt="Assistir: IA dentro da sua empresa, mesmo sem internet"></a><figcaption>IA dentro da sua empresa, mesmo sem internet</figcaption></figure>
+    <figure data-v="/marketing/entregas/2026-12-comercial-cerraai-ca1-prazo-no-manual/video-vertical.mp4"><a href="/marketing/entregas/2026-12-comercial-cerraai-ca1-prazo-no-manual/video-vertical.mp4"><img src="/assets/site/cerraai/capa-ca1.webp" width="540" height="960" loading="lazy" alt="Assistir: o prazo está no manual"></a><figcaption>24 ou 48 horas? O prazo está no manual</figcaption></figure>
+    <figure data-v="/marketing/entregas/2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda/video-vertical.mp4"><a href="/marketing/entregas/2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda/video-vertical.mp4"><img src="/assets/site/cerraai/capa-ca2.webp" width="540" height="960" loading="lazy" alt="Assistir: a reunião ficou para sexta ou segunda?"></a><figcaption>Reunião: sexta ou segunda?</figcaption></figure>
+  </div>
+</section>
+
+<!-- 8. dúvidas -->
+<section class="duvidas" id="duvidas" aria-labelledby="h-duv">
+  <h2 id="h-duv">Antes de puxar o cabo</h2>
+  <div>
+    <details><summary>Ela pode errar?</summary><p>Pode, como qualquer inteligência artificial. Por isso mostra o documento e a página: você confere antes de usar.</p></details>
+    <details><summary>Preciso comprar um servidor?</summary><p>Depende do que você já tem. A gente olha a máquina primeiro e só então diz se precisa trocar alguma coisa.</p></details>
+    <details><summary>Preciso mudar meus arquivos de lugar?</summary><p>Não. Você aponta a pasta e ela lê o que está ali.</p></details>
+    <details><summary>E documento digitalizado ou áudio?</summary><p>Ela reconhece o texto da imagem e transcreve o áudio na própria máquina, também sem internet.</p></details>
+    <details><summary>Ela substitui o advogado, o médico ou o contador?</summary><p>Não. Ela encontra e resume. A decisão e a assinatura continuam com o profissional.</p></details>
+    <details><summary>Quem cuida depois de instalada?</summary><p>A equipe da Cerrado Tech, em Cuiabá, do ajuste inicial à manutenção.</p></details>
+  </div>
+</section>
+
+<!-- 9. fim -->
+<section class="fim" id="fim" aria-labelledby="h-fim">
+  <h2 id="h-fim">Veja na sua<br>máquina.</h2>
+  <form id="pedido" action="https://api.whatsapp.com/send" method="get" target="_blank">
+    <input type="hidden" name="phone" value="5567993515206"><input type="hidden" name="text" id="msg" value="Olá! Quero ver a Cerra.AI funcionando.">
+    <label for="area">Trabalho com</label>
+    <select id="area"><option>cartório</option><option>setor público</option><option>saúde</option><option>contabilidade</option><option>advocacia</option><option selected>empresa</option></select>
+    <label for="doc">e quero perguntar sobre</label>
+    <select id="doc"><option>contratos</option><option>manuais e procedimentos</option><option>processos e editais</option><option>gravações de reunião</option><option>planilhas e relatórios</option></select>
+    <button class="bt escuro" type="submit">Pedir demonstração no WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer class="pe">
+  <img src="/assets/site/cerraai/logo.webp" width="640" height="640" alt="" loading="lazy">
+  <div>
+    <p><b>Cerra.AI</b> é um produto da Cerrado Tech.</p>
+    <p>R. Voluntários da Pátria, 350, Loja 39<br>Centro Norte, Cuiabá/MT</p>
+    <p><a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">(67) 99351-5206</a><br><a href="mailto:comercial@cerradofinancas.com.br">comercial@cerradofinancas.com.br</a></p>
+    <p class="outros"><a href="/fabrica.html">Cerrado Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="https://cerraclass.com.br" target="_blank" rel="noopener">CerraClass ↗</a><a href="/privacy.html">Privacidade</a></p>
+    <p class="leg">© 2026 Cerrado Finanças e Gestão Empresarial LTDA</p>
+  </div>
+</footer>
+<script src="/assets/site/cerraai/cerraai.js?v=1" defer></script>
 </body>
 </html>
