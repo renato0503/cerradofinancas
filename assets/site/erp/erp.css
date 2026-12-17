@@ -1,0 +1,8 @@
+:root{--fundo:#0a36d8;--tinta:#fff;--cor:#ffbf00;--cor2:#ffd24d;--btt:#10131a;--foco:#ffbf00;--marca-menu:#ffbf00;--bg2:#fff;--t2:#10131a;--bg3:#ffbf00;--t3:#10131a;--bg4:#0a36d8;--t4:#fff}
+.heroi{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fala{min-height:4.5em}
+.lig{opacity:0;transition:opacity .12s}.lig.on{opacity:1}
+.junto{background:#0629ad;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(30px,5vw,90px)}.junto>div{min-height:13em}.junto li{font-weight:600;font-size:1.2em;padding:.7em 0;border-top:2px solid #ffffff59;animation:liga .45s var(--ease)}.junto li b{color:#ffbf00}@keyframes liga{from{opacity:0;transform:translateX(-20px)}}
+.faz dl div{transition:color .2s,border-color .2s}.faz dl div.on{color:#0a36d8;border-color:#0a36d8}
+@media(hover:hover){.topo nav a:not(.bt):hover{color:#ffbf00}}
+@media(max-width:900px){.junto{grid-template-columns:minmax(0,1fr)}}
+@media(max-aspect-ratio:1/1){.fala{min-height:4.5em}}

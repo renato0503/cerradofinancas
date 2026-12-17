@@ -1,198 +1,44 @@
----
----
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dashboards & Data Analytics | Cerrado Tech — BI e Painéis Executivos Sob Medida</title>
-  <meta name="description" content="Painéis executivos em tempo real integrando múltiplas fontes de dados. Visualize DRE, EBITDA, KPIs e metas de qualquer dispositivo. Power BI e dashboards customizados.">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css">
-  <link rel="stylesheet" href="css/menu.css">
-  <link rel="stylesheet" href="css/footer.css">
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  <style>
-    :root { --cont-dark: #001f5c; --cont-accent: #fecb00; }
-    body { font-family: 'Inter', sans-serif; background: #f8fafc; }
-    .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
-    .delay-1 { transition-delay: 0.1s; } .delay-2 { transition-delay: 0.2s; } .delay-3 { transition-delay: 0.3s; }
-    .ficon { font-size: 28px; transition: transform 0.3s ease; }
-    .feature-card:hover .ficon { transform: scale(1.1) rotate(-3deg); }
-    .ficon i.ph { filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.15)); }
-    .hero-icon-big { font-size: 56px; }
-    .hero-icon-big i.ph { filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.3)); }
-    .hero-page { position: relative; padding: 140px 0 100px; background: linear-gradient(135deg, #001f5c 0%, #000a1e 100%); color: #fff; border-bottom: 4px solid var(--cont-accent); overflow: hidden; }
-    .hero-split { display: flex; align-items: center; gap: 60px; }
-    .hero-text { flex: 1.3; }
-    .hero-visual { flex: 0.7; display: flex; justify-content: flex-end; }
-    .hero-icon-big { width: 100px; height: 100px; border-radius: 24px; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; }
-    .hero-page .badge { background: rgba(254,203,0,0.12); border: 1px solid rgba(254,203,0,0.3); color: #fecb00; padding: 8px 18px; border-radius: 50px; font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1.5px; display: inline-block; margin-bottom: 20px; }
-    .hero-page h1 { font-size: clamp(2.2rem, 4.5vw, 3.8rem); font-weight: 900; line-height: 1.08; margin-bottom: 20px; letter-spacing: -1.5px; }
-    .hero-page h1 .gold { color: var(--cont-accent); }
-    .hero-page h1 + p { font-size: 1.1rem; color: #cbd5e1; max-width: 580px; line-height: 1.7; margin-bottom: 32px; }
-    .btn-gold { background: var(--cont-accent); color: #001f5c; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 10px 25px rgba(254,203,0,0.3); }
-    .btn-gold:hover { transform: scale(1.05); background: #ffd733; }
-    @media (max-width: 992px) { .hero-split { flex-direction: column; text-align: center; } .hero-visual { justify-content: center; } .hero-page h1 + p { margin: 0 auto 32px; } .hero-icon-big { margin: 0 auto 28px; } }
-    .section-page { padding: 100px 0; }
-    .section-bg { background: #fff; }
-    .section-header { text-align: center; max-width: 700px; margin: 0 auto 60px; }
-    .section-tag { display: inline-block; padding: 6px 16px; background: rgba(0,31,92,0.06); color: #001f5c; font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1.5px; border-radius: 50px; margin-bottom: 16px; border: 1px solid rgba(0,31,92,0.1); }
-    .section-header h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 800; color: #001f5c; margin-bottom: 12px; }
-    .section-header p { font-size: 1.05rem; color: #64748b; }
-    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 1050px; margin: 0 auto; }
-    .feature-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px 30px; transition: 0.35s; }
-    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,31,92,0.07); border-color: #fecb00; }
-    .feature-card .ficon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
-    .feature-card h3 { font-size: 1.15rem; font-weight: 800; color: #001f5c; margin-bottom: 8px; }
-    .feature-card p { font-size: 0.92rem; color: #64748b; line-height: 1.65; }
-    .how-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1050px; margin: 0 auto; }
-    .how-step { background: #fff; border-radius: 18px; padding: 32px 24px; text-align: center; border: 1px solid #e2e8f0; transition: 0.35s; }
-    .how-step:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,31,92,0.06); border-color: #fecb00; }
-    .how-num { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #001f5c, #003399); color: #fecb00; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 900; margin: 0 auto 16px; }
-    .how-step h4 { font-size: 1rem; font-weight: 800; color: #001f5c; margin-bottom: 6px; }
-    .how-step p { font-size: 0.85rem; color: #64748b; line-height: 1.6; }
-    @media (max-width: 992px) { .how-grid { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 600px) { .how-grid, .features-grid { grid-template-columns: 1fr; } }
-    .cta-section { background: linear-gradient(135deg, #001f5c 0%, #003399 100%); padding: 80px 0; text-align: center; color: #fff; }
-    .btn-white { background: #fff; color: #001f5c; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; }
-    .btn-white:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(255,255,255,0.3); }
-    .rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 900px; margin: 0 auto; }
-    .rel-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; text-align: center; text-decoration: none; transition: 0.3s; }
-    .rel-card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,31,92,0.06); border-color: var(--cont-accent); }
-    .rel-card span { font-weight: 800; color: #001f5c; font-size: 0.95rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Painéis e BI: vendas, custos e margem num olhar | Cerrado Tech</title>
+<meta name="description" content="DRE, metas e indicadores do ERP, das planilhas e dos bancos de dados em painéis que se atualizam sozinhos. Power BI ou painel próprio.">
+<link rel="canonical" href="https://www.cerradofinancas.com.br/dashboards.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="O mês num olhar. Cerrado Tech"><meta property="og:description" content="DRE, metas e indicadores do ERP, das planilhas e dos bancos de dados em painéis que se atualizam sozinhos. Power BI ou painel próprio."><meta property="og:url" content="https://www.cerradofinancas.com.br/dashboards.html"><meta property="og:image" content="https://www.cerradofinancas.com.br/assets/site/paineis/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a7f48">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/site/fontes/shoulders.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/site/fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/frente.css?v=2"><link rel="stylesheet" href="/assets/site/servico/servico.css?v=2"><link rel="stylesheet" href="/assets/site/paineis/paineis.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cerrado Tech","description":"Painéis e BI","url":"https://www.cerradofinancas.com.br/dashboards.html","telephone":"+55 67 99351-5206","email":"comercial@cerradofinancas.com.br","address":{"@type":"PostalAddress","streetAddress":"R. Voluntários da Pátria, 350, Loja 39, Centro Norte","addressLocality":"Cuiabá","addressRegion":"MT","addressCountry":"BR"},"parentOrganization":{"@type":"Organization","name":"Cerrado Finanças & Tech","url":"https://www.cerradofinancas.com.br"}}</script>
 </head>
-<body>
-
-{% include header.html titulo="Cerrado Tech" %}
-
-<section class="hero-page">
-  <div class="container">
-    <div class="hero-split">
-      <div class="hero-text">
-        <div class="hero-icon-big" style="background: #fff7ed; color: #ea580c;">
-          <i class="ph ph-chart-bar"></i>
-        </div>
-        <span class="badge fade-up">Fábrica de Software</span>
-        <h1 class="fade-up delay-1">Dashboards <span class="gold">& Analytics</span></h1>
-        <p class="fade-up delay-2">Chega de planilhas que ninguém atualiza. Construímos painéis executivos que integram dados do seu ERP, CRM, planilhas e bancos de dados em tempo real. DRE, EBITDA, KPIs operacionais e metas comerciais — tudo na palma da mão, do celular à sala de reunião.</p>
-        <div class="fade-up delay-3">
-          <a href="#contato" class="btn-gold">Solicitar Proposta <i class="ph ph-arrow-right"></i></a>
-        </div>
-      </div>
-      <div class="hero-visual fade-up delay-2">
-        <div style="width:280px;height:280px;border-radius:30px;background:linear-gradient(135deg,rgba(234,88,12,0.08),rgba(255,247,237,0.15));display:flex;align-items:center;justify-content:center;border:2px solid rgba(234,88,12,0.12);">
-          <i class="ph ph-chart-bar" style="font-size: 160px; opacity: 0.6;"></i>
-        </div>
-      </div>
-    </div>
-  </div>
+<body class="paineis">
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <a class="marca" href="/" aria-label="Cerrado Tech, ir para a página inicial"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Tech</a>
+  <nav id="menu" aria-label="Principal"><a href="/fabrica.html" aria-current="true">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a><a href="https://cerraclass.com.br" target="_blank" rel="noopener">Cursos ↗</a><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+  <button class="hb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<main id="conteudo">
+<section class="heroi larga" aria-labelledby="h1">
+  <div class="tx"><h1 id="h1">O mês num olhar</h1><p>Vendas, custos e margem saindo do ERP, das planilhas e do banco de dados para uma tela só. Mexa nos números e veja o painel responder.</p></div>
+  <div class="obj" style="aspect-ratio:1.9884;--pr:1.9884"><img class="base" src="/assets/site/paineis/relogios.webp" alt="Painel com três mostradores: vendas, margem e custos" fetchpriority="high"><img class="pon" src="/assets/site/paineis/ponteiro.webp" alt="" style="left:18.126%;top:62.233%;width:23.495%;--a:108deg"><img class="pon" src="/assets/site/paineis/ponteiro.webp" alt="" style="left:50.0%;top:43.512%;width:33.556%;--a:42deg"><img class="pon" src="/assets/site/paineis/ponteiro.webp" alt="" style="left:81.874%;top:62.233%;width:23.495%;--a:62deg"></div>
+  <form class="mesa so-js" id="mesa"><label for="ve">Vendas do mês <output id="ve-o">180 mil</output></label><label for="cu">Custos e despesas <output id="cu-o">146 mil</output></label><label for="av">Avisar se a margem cair abaixo de <output id="av-o">15%</output></label><input id="ve" type="range" min="10" max="200" step="2" value="180"><input id="cu" type="range" min="0" max="200" step="2" value="146"><input id="av" type="range" min="0" max="40" value="15"><p class="res" id="pa" aria-live="polite"></p></form>
 </section>
+<section class="faz" aria-labelledby="h-f"><h2 id="h-f">O que dá para acompanhar</h2><dl><div><dt>DRE</dt><dd>Receita, custo, despesa e resultado, com cada linha abrindo no detalhe.</dd></div><div><dt>Fluxo de caixa</dt><dd>O que entra e o que sai nos próximos dias.</dd></div><div><dt>Metas</dt><dd>Equipe, loja ou produto, com o realizado ao lado do previsto.</dd></div><div><dt>Estoque</dt><dd>Giro, parado e curva ABC.</dd></div><div><dt>Inadimplência</dt><dd>Quem deve, quanto e há quantos dias.</dd></div><div><dt>Avisos</dt><dd>Mensagem quando um número sai da faixa que você marcou.</dd></div></dl></section>
+<section class="ex" aria-labelledby="h-ex"><svg class="des" viewBox="0 0 640 420" role="img" aria-label="Painel com o resultado do mês em degraus" font-family="Barlow,sans-serif"><rect width="640" height="420" fill="#ffbf00"/><rect x="40" y="36" width="560" height="348" rx="10" fill="#fff" /><text x="66" y="74" font-size="21" fill="#15181d" font-weight="600" text-anchor="start">DRE de novembro</text><text x="574" y="74" font-size="16" fill="#5a6580" font-weight="400" text-anchor="end">atualizado às 7h</text><path d="M66 330H574" fill="none" stroke="#15181d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><rect x="80" y="120" width="74" height="210" rx="0" fill="#0a36d8" /><rect x="180" y="120" width="74" height="96" rx="0" fill="#e4570f" /><rect x="280" y="216" width="74" height="44" rx="0" fill="#e4570f" /><rect x="380" y="260" width="74" height="24" rx="0" fill="#e4570f" /><rect x="480" y="284" width="74" height="46" rx="0" fill="#0a7f48" /><path d="M154 120H180M254 216H280M354 260H380M454 284H480" fill="none" stroke="#8b95a5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/><text x="117" y="354" font-size="16" fill="#15181d" font-weight="400" text-anchor="middle">Receita</text><text x="217" y="354" font-size="16" fill="#15181d" font-weight="400" text-anchor="middle">Custos</text><text x="317" y="354" font-size="16" fill="#15181d" font-weight="400" text-anchor="middle">Equipe</text><text x="417" y="354" font-size="16" fill="#15181d" font-weight="400" text-anchor="middle">Impostos</text><text x="517" y="354" font-size="16" fill="#15181d" font-weight="400" text-anchor="middle">Resultado</text><text x="117" y="112" font-size="17" fill="#15181d" font-weight="600" text-anchor="middle">184 mil</text><text x="517" y="276" font-size="17" fill="#0a7f48" font-weight="600" text-anchor="middle">40 mil</text><rect x="392" y="96" width="182" height="96" rx="8" fill="#f4f6f9" /><text x="408" y="124" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">Margem</text><text x="408" y="164" font-size="36" fill="#15181d" font-weight="600" text-anchor="start">21,7%</text><path d="M510 160l16 -14l12 8l20 -22" fill="none" stroke="#0a7f48" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" /></svg><div class="tx"><h2 id="h-ex">Da planilha ao painel</h2><p>Primeiro a gente junta as fontes: ERP, CRM, planilhas e bancos SQL. Depois arruma os dados numa base só. Aí o painel se atualiza sem ninguém copiar e colar.</p><p>Pode ser em Power BI, Looker Studio ou numa tela feita para a sua empresa.</p></div></section>
+<section class="env" aria-labelledby="h-env"><form class="conta" action="https://api.whatsapp.com/send" method="get" target="_blank"><input type="hidden" name="phone" value="5567993515206"><h2 id="h-env">Que número você queria ver todo dia?</h2><label for="como">Conte quais e onde eles estão hoje</label><textarea id="como" name="text" rows="4" data-ini="Olá! Quero um painel. Os números que preciso acompanhar são: " placeholder="Escreva do seu jeito"></textarea><button class="bt" type="submit">Enviar no WhatsApp</button></form></section>
+<nav class="ou" aria-label="Outros serviços"><h2>Veja também</h2><ul><li><a href="/erp-customizado.html">ERP sob medida<i aria-hidden="true">→</i></a></li><li><a href="/crm-inteligente.html">CRM<i aria-hidden="true">→</i></a></li><li><a href="/ecommerce.html">Loja e PDV<i aria-hidden="true">→</i></a></li><li><a href="/compliance.html">Compliance<i aria-hidden="true">→</i></a></li><li><a href="/cyberseguranca.html">Segurança<i aria-hidden="true">→</i></a></li><li><a href="/cerraai.html">IA sem internet<i aria-hidden="true">→</i></a></li><li><a href="/solucoes.html">Sistemas prontos<i aria-hidden="true">→</i></a></li></ul></nav>
 
-<section class="section-page section-bg" id="diferenciais">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Diferenciais</span>
-      <h2>Dados que geram decisão — não confusão</h2>
-      <p>O problema nunca foi a falta de dados — foi a falta de organização. Nossos dashboards transformam informações brutas do seu ERP em insights acionáveis para a diretoria.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #fff7ed; color: #ea580c;"><i class="ph ph-database"></i></div>
-        <h3>Power BI e Dashboards Customizados</h3>
-        <p>Do básico ao avançado. Criamos dashboards no Power BI, Google Data Studio ou plataformas 100% customizadas em React. A ferramenta é escolhida com base na sua necessidade — não na nossa preferência.</p>
-      </div>
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #e0f2fe; color: #0284c7;"><i class="ph ph-chart-pie"></i></div>
-        <h3>KPIs em Tempo Real</h3>
-        <p>Faturamento do dia, inadimplência, giro de estoque, produtividade por filial. Dados atualizados automaticamente — sem ninguém precisar exportar CSV do ERP e colar no Excel.</p>
-      </div>
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #dcfce7; color: #16a34a;"><i class="ph ph-chart-line-up"></i></div>
-        <h3>Mobile First</h3>
-        <p>Dashboards responsivos que funcionam no celular, tablet e desktop. O CEO abre o app e vê o DRE do mês. O gerente comercial acompanha a meta da equipe no smartphone. Informação onde você estiver.</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #ede9fe; color: #7c3aed;"><i class="ph ph-monitor"></i></div>
-        <h3>Múltiplas Fontes de Dados</h3>
-        <p>Integramos dados do ERP, CRM, planilhas, bancos SQL, APIs de terceiros, marketplaces. Uma única fonte da verdade — sem versionsamento de "planilha_final_v3_definitiva.xlsx".</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #fef3c7; color: #ca8a04;"><i class="ph ph-map-pin"></i></div>
-        <h3>Alertas Inteligentes</h3>
-        <p>O sistema monitora os KPIs 24/7. Faturamento caiu 15% em relação à meta? Margem bruta abaixo do esperado? Você recebe uma notificação antes da reunião de diretoria — não depois.</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #f0fdf4; color: #15803d;"><i class="ph ph-device-mobile"></i></div>
-        <h3>Relatórios Automatizados</h3>
-        <p>DRE Gerencial, Fluxo de Caixa, Comparativo Orçado x Real, Análise de Margem por Produto. Relatórios gerados automaticamente e enviados por e-mail ou WhatsApp no dia e hora que você escolher.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section-page" id="metodologia" style="background: #f8fafc;">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Metodologia</span>
-      <h2>Do dado bruto ao dashboard executivo</h2>
-      <p>Transformamos informação espalhada em inteligência centralizada — com você validando cada painel.</p>
-    </div>
-    <div class="how-grid">
-      <div class="how-step fade-up delay-1"><div class="how-num">01</div><h4>Mapeamento de Fontes</h4><p>Identificamos todos os sistemas e planilhas que geram dados relevantes para a sua gestão.</p></div>
-      <div class="how-step fade-up delay-2"><div class="how-num">02</div><h4>Modelagem e ETL</h4><p>Extraímos, transformamos e organizamos os dados em um modelo analítico robusto e escalável.</p></div>
-      <div class="how-step fade-up delay-3"><div class="how-num">03</div><h4>Criação dos Dashboards</h4><p>Desenhamos cada painel com foco nas decisões que você precisa tomar — e não em gráficos bonitos vazios.</p></div>
-      <div class="how-step fade-up delay-3"><div class="how-num">04</div><h4>Treinamento e Autonomia</h4><p>Sua equipe aprende a navegar, filtrar e extrair insights. Atualizações automáticas — zero trabalho manual.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="cta-section" id="contato">
-  <div class="container">
-    <div class="fade-up" style="max-width:600px; margin:0 auto;">
-      <span style="background:rgba(254,203,0,0.15);color:#fecb00;border:1px solid rgba(254,203,0,0.3);padding:6px 14px;border-radius:50px;font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:inline-block;margin-bottom:20px;">Pronto para enxergar seu negócio?</span>
-      <h2 style="font-size:2rem;font-weight:900;margin-bottom:16px;">Pare de tomar decisão no escuro.</h2>
-      <p style="color:#cbd5e1;margin-bottom:32px;line-height:1.7;">Conte quais indicadores você gostaria de acompanhar. Em até 48h você recebe uma proposta com escopo e investimento.</p>
-      <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Gostaria de conversar sobre dashboards e analytics para a minha empresa." target="_blank" class="btn-white">Falar no WhatsApp <i class="ph ph-whatsapp-logo"></i></a>
-    </div>
-  </div>
-</section>
-
-<section class="section-page section-bg" style="padding-top:80px;">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Explore Também</span>
-      <h2>Soluções complementares da Cerrado Tech</h2>
-    </div>
-    <div class="rel-grid fade-up delay-1">
-      <a href="erp-customizado.html" class="rel-card"><span>ERPs Customizados</span></a>
-      <a href="crm-inteligente.html" class="rel-card"><span>CRMs Inteligentes</span></a>
-      <a href="ia-offline.html" class="rel-card"><span>Inteligência Artificial</span></a>
-      <a href="ecommerce.html" class="rel-card"><span>E-commerce & Vendas</span></a>
-      <a href="compliance.html" class="rel-card"><span>Compliance & Auditoria</span></a>
-    </div>
-  </div>
-</section>
-
-{% include footer.html %}
-
-<script src="js/main.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-  });
-</script>
+</main>
+<footer class="pe">
+  <a class="marca" href="/"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Finanças &amp; Tech</a>
+  <p><a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">(67) 99351-5206</a><a href="mailto:comercial@cerradofinancas.com.br">comercial@cerradofinancas.com.br</a></p>
+  <p><a href="/fabrica.html">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a></p>
+  <p class="pe2"><a href="/solucoes.html">Sistemas prontos</a><a href="/gov.html">Prefeituras</a><a href="/portfolio/">Portfólio</a><a href="/consultorias.html">Consultorias</a><a href="/parceiros.html">Parceiros</a><a href="/data-driven.html">Artigos</a></p>
+  <small>R. Voluntários da Pátria, 350, Loja 39, Centro Norte, Cuiabá/MT. © 2026 Cerrado Finanças e Gestão Empresarial LTDA</small>
+</footer>
+<script src="/assets/site/frente.js?v=2" defer></script><script src="/assets/site/servico/servico.js?v=2" defer></script><script src="/assets/site/paineis/paineis.js?v=2" defer></script>
 </body>
 </html>

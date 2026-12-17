@@ -1,0 +1,6 @@
+:root{--fundo:#e9e4d6;--tinta:#15233f;--cor:#15233f;--cor2:#2b4273;--foco:#b3261e;--bg2:#15233f;--t2:#fff;--bg3:#fff;--t3:#15233f;--bg4:#b3261e;--t4:#fff;--pe:#0d172b;--bg5:#0d172b}
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.acoes button{min-height:52px;padding:8px 20px;border-radius:5px;border:2px solid #15233f;font-weight:600;transition:background .2s,color .2s}.acoes button[data-x]{border-color:#b3261e;color:#b3261e}
+.log{margin-top:20px;height:14.2em;overflow:hidden;border-top:3px solid #15233f}.log li{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid #15233f3d;font-size:.95em;line-height:1.35}.log li:first-child{animation:cai .4s var(--ease)}.log time{font-weight:600;font-variant-numeric:tabular-nums}.log .x{color:#b3261e;font-weight:600}@keyframes cai{from{opacity:0;transform:translateY(-16px)}}
+.env .bt{background:#fff;color:#15233f}
+@media(hover:hover){.acoes button:hover{background:#15233f;color:#fff}.acoes button[data-x]:hover{background:#b3261e}.env .bt:hover{background:#e9e4d6}}
+@media(max-aspect-ratio:1/1){.heroi .obj{--alto:28svh}.acoes,.log{margin-top:0}.log{height:11em}.acoes{display:grid;grid-template-columns:1fr 1fr}.acoes button{padding:8px 10px}}
