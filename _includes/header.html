@@ -38,6 +38,19 @@
     filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
     display: block;
   }
+  /* A marca é a folinha, com o nome escrito ao lado */
+  #header .brand {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.1rem;
+    line-height: 1.15;
+    text-decoration: none;
+  }
+  #header .brand span { max-width: 8.5em; }
   #header .brand:hover img {
     transform: scale(1.05) translateY(-2px);
     filter: drop-shadow(0 8px 15px rgba(0,0,0,0.4));
@@ -46,7 +59,7 @@
   /* ================= DESKTOP MENU ================= */
   #header .desktop-menu {
     display: flex;
-    gap: 32px;
+    gap: 20px;
     align-items: center;
   }
 
@@ -95,11 +108,12 @@
   }
   #header .desktop-menu a.nav-cerraai:hover { color: #0d0f0e; background: #f1a05c; }
   #header .desktop-menu a.nav-cerraai::after { display: none; }
-  /* Com mais um item, o menu fecha um pouco o espaço entre 993 e 1200 px */
+  @media (min-width: 993px) { #header .desktop-menu a { white-space: nowrap; } }
+  /* Entre 993 e 1200 px fica só a folinha, para o menu caber em uma linha */
   @media (min-width: 993px) and (max-width: 1200px) {
+    #header .brand span { display: none; }
     #header .desktop-menu { gap: 14px; }
-    #header .desktop-menu a { white-space: nowrap; }
-    #header .btn-primary { padding: 12px 18px; white-space: nowrap; }
+    #header .btn-primary { padding: 12px 18px; }
   }
 
   /* Botão CTA Principal */
@@ -203,8 +217,8 @@
 <header id="header">
   <div class="container nav-container">
     
-    <a href="/index.html" class="brand">
-      <img src="/img/logoheader.png" alt="Logo Cerrado Finanças">
+    <a href="/index.html" class="brand" aria-label="Cerrado Finanças &amp; Tech, início">
+      <img src="/img/folinha-hero.png" alt=""><span>Cerrado Finanças &amp; Tech</span>
     </a>
 
     <button class="mobile-toggle" aria-label="Abrir menu" onclick="toggleMobileMenu()">

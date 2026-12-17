@@ -62,17 +62,12 @@
         "arquivo": "institucional/logos/cerrado-tech-fundo-escuro.png",
         "uso": "Cerrado Tech, sobre fundo escuro",
         "fundo": "#1d2433"
-      },
-      {
-        "arquivo": "institucional/logos/cerrado-financas.png",
-        "uso": "Cerrado Finanças, assinatura horizontal",
-        "fundo": "#f2f2f2"
       }
     ],
     "guia": "institucional/guia.pdf",
     "zip": {
       "nome": "institucional.zip",
-      "kb": 2449
+      "kb": 2180
     }
   },
   {
