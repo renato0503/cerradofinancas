@@ -1,198 +1,46 @@
----
----
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>E-commerce & Vendas | Cerrado Tech — Plataforma de Vendas Sob Medida</title>
-  <meta name="description" content="Plataformas de e-commerce, PDV físico, marketplaces e integração com meios de pagamento. Tudo orquestrado com seu ERP e CRM.">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css">
-  <link rel="stylesheet" href="css/menu.css">
-  <link rel="stylesheet" href="css/footer.css">
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  <style>
-    :root { --cont-dark: #001f5c; --cont-accent: #fecb00; }
-    body { font-family: 'Inter', sans-serif; background: #f8fafc; }
-    .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
-    .delay-1 { transition-delay: 0.1s; } .delay-2 { transition-delay: 0.2s; } .delay-3 { transition-delay: 0.3s; }
-    .ficon { font-size: 28px; transition: transform 0.3s ease; }
-    .feature-card:hover .ficon { transform: scale(1.1) rotate(-3deg); }
-    .ficon i.ph { filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.15)); }
-    .hero-icon-big { font-size: 56px; }
-    .hero-icon-big i.ph { filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.3)); }
-    .hero-page { position: relative; padding: 140px 0 100px; background: linear-gradient(135deg, #001f5c 0%, #000a1e 100%); color: #fff; border-bottom: 4px solid var(--cont-accent); overflow: hidden; }
-    .hero-split { display: flex; align-items: center; gap: 60px; }
-    .hero-text { flex: 1.3; }
-    .hero-visual { flex: 0.7; display: flex; justify-content: flex-end; }
-    .hero-icon-big { width: 100px; height: 100px; border-radius: 24px; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; }
-    .hero-page .badge { background: rgba(254,203,0,0.12); border: 1px solid rgba(254,203,0,0.3); color: #fecb00; padding: 8px 18px; border-radius: 50px; font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1.5px; display: inline-block; margin-bottom: 20px; }
-    .hero-page h1 { font-size: clamp(2.2rem, 4.5vw, 3.8rem); font-weight: 900; line-height: 1.08; margin-bottom: 20px; letter-spacing: -1.5px; }
-    .hero-page h1 .gold { color: var(--cont-accent); }
-    .hero-page h1 + p { font-size: 1.1rem; color: #cbd5e1; max-width: 580px; line-height: 1.7; margin-bottom: 32px; }
-    .btn-gold { background: var(--cont-accent); color: #001f5c; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 10px 25px rgba(254,203,0,0.3); }
-    .btn-gold:hover { transform: scale(1.05); background: #ffd733; }
-    @media (max-width: 992px) { .hero-split { flex-direction: column; text-align: center; } .hero-visual { justify-content: center; } .hero-page h1 + p { margin: 0 auto 32px; } .hero-icon-big { margin: 0 auto 28px; } }
-    .section-page { padding: 100px 0; }
-    .section-bg { background: #fff; }
-    .section-header { text-align: center; max-width: 700px; margin: 0 auto 60px; }
-    .section-tag { display: inline-block; padding: 6px 16px; background: rgba(0,31,92,0.06); color: #001f5c; font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1.5px; border-radius: 50px; margin-bottom: 16px; border: 1px solid rgba(0,31,92,0.1); }
-    .section-header h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 800; color: #001f5c; margin-bottom: 12px; }
-    .section-header p { font-size: 1.05rem; color: #64748b; }
-    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 1050px; margin: 0 auto; }
-    .feature-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px 30px; transition: 0.35s; }
-    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,31,92,0.07); border-color: #fecb00; }
-    .feature-card .ficon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
-    .feature-card h3 { font-size: 1.15rem; font-weight: 800; color: #001f5c; margin-bottom: 8px; }
-    .feature-card p { font-size: 0.92rem; color: #64748b; line-height: 1.65; }
-    .how-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1050px; margin: 0 auto; }
-    .how-step { background: #fff; border-radius: 18px; padding: 32px 24px; text-align: center; border: 1px solid #e2e8f0; transition: 0.35s; }
-    .how-step:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,31,92,0.06); border-color: #fecb00; }
-    .how-num { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #001f5c, #003399); color: #fecb00; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 900; margin: 0 auto 16px; }
-    .how-step h4 { font-size: 1rem; font-weight: 800; color: #001f5c; margin-bottom: 6px; }
-    .how-step p { font-size: 0.85rem; color: #64748b; line-height: 1.6; }
-    @media (max-width: 992px) { .how-grid { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 600px) { .how-grid, .features-grid { grid-template-columns: 1fr; } }
-    .cta-section { background: linear-gradient(135deg, #001f5c 0%, #003399 100%); padding: 80px 0; text-align: center; color: #fff; }
-    .btn-white { background: #fff; color: #001f5c; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; }
-    .btn-white:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(255,255,255,0.3); }
-    .rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 900px; margin: 0 auto; }
-    .rel-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; text-align: center; text-decoration: none; transition: 0.3s; }
-    .rel-card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,31,92,0.06); border-color: var(--cont-accent); }
-    .rel-card span { font-weight: 800; color: #001f5c; font-size: 0.95rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Loja virtual e PDV com um estoque só | Cerrado Tech</title>
+<meta name="description" content="Site, balcão, marketplace e WhatsApp vendendo do mesmo estoque, com PIX, cartão, frete e nota no mesmo caminho.">
+<link rel="canonical" href="https://www.cerradofinancas.com.br/ecommerce.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Vendeu aqui, baixou ali. Cerrado Tech"><meta property="og:description" content="Site, balcão, marketplace e WhatsApp vendendo do mesmo estoque, com PIX, cartão, frete e nota no mesmo caminho."><meta property="og:url" content="https://www.cerradofinancas.com.br/ecommerce.html"><meta property="og:image" content="https://www.cerradofinancas.com.br/assets/site/loja/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff7a2f">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/site/fontes/shoulders.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/site/fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/frente.css?v=2"><link rel="stylesheet" href="/assets/site/servico/servico.css?v=2"><link rel="stylesheet" href="/assets/site/loja/loja.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cerrado Tech","description":"Loja virtual e PDV","url":"https://www.cerradofinancas.com.br/ecommerce.html","telephone":"+55 67 99351-5206","email":"comercial@cerradofinancas.com.br","address":{"@type":"PostalAddress","streetAddress":"R. Voluntários da Pátria, 350, Loja 39, Centro Norte","addressLocality":"Cuiabá","addressRegion":"MT","addressCountry":"BR"},"parentOrganization":{"@type":"Organization","name":"Cerrado Finanças & Tech","url":"https://www.cerradofinancas.com.br"}}</script>
 </head>
-<body>
-
-{% include header.html titulo="Cerrado Tech" %}
-
-<section class="hero-page">
-  <div class="container">
-    <div class="hero-split">
-      <div class="hero-text">
-        <div class="hero-icon-big" style="background: #dcfce7; color: #16a34a;">
-          <i class="ph ph-shopping-bag-open"></i>
-        </div>
-        <span class="badge fade-up">Fábrica de Software</span>
-        <h1 class="fade-up delay-1">E-commerce <span class="gold">& Vendas</span></h1>
-        <p class="fade-up delay-2">Sua loja virtual, PDV físico e marketplace integrados em uma única plataforma — conectada ao seu ERP, CRM e meios de pagamento. Venda online e offline com o mesmo estoque, o mesmo cliente, a mesma operação.</p>
-        <div class="fade-up delay-3">
-          <a href="#contato" class="btn-gold">Solicitar Proposta <i class="ph ph-arrow-right"></i></a>
-        </div>
-      </div>
-      <div class="hero-visual fade-up delay-2">
-        <div style="width:280px;height:280px;border-radius:30px;background:linear-gradient(135deg,rgba(22,163,74,0.08),rgba(220,252,231,0.15));display:flex;align-items:center;justify-content:center;border:2px solid rgba(22,163,74,0.15);">
-          <i class="ph ph-shopping-bag-open" style="font-size: 160px; opacity: 0.6;"></i>
-        </div>
-      </div>
-    </div>
+<body class="loja">
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <a class="marca" href="/" aria-label="Cerrado Tech, ir para a página inicial"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Tech</a>
+  <nav id="menu" aria-label="Principal"><a href="/fabrica.html" aria-current="true">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a><a href="https://cerraclass.com.br" target="_blank" rel="noopener">Cursos ↗</a><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+  <button class="hb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<main id="conteudo">
+<section class="heroi" aria-labelledby="h1">
+  <div class="tx"><h1 id="h1">Vendeu aqui, baixou ali</h1><p>Site, balcão, marketplace e WhatsApp vendendo da mesma prateleira. Faça uma venda e olhe o estoque.</p>
+   <div class="so-js venda"><div class="can-b" role="group" aria-label="Vender em"><button type="button" data-c="site">Site</button><button type="button" data-c="balcão">Balcão</button><button type="button" data-c="marketplace">Marketplace</button><button type="button" data-c="WhatsApp">WhatsApp</button></div>
+   <div class="cup" aria-live="polite"><p><b id="est">6</b> <span id="est-t">canecas em todos os canais</span></p><ol id="log"><li>Nenhuma venda ainda.</li></ol><button type="button" class="lk" id="repor">Repor a prateleira</button></div></div>
   </div>
+  <div class="obj" style="aspect-ratio:1.4211;--pr:1.4211"><img class="base" src="/assets/site/loja/prateleira.webp" alt="Prateleira de madeira com seis canecas à venda" fetchpriority="high"><img class="can" src="/assets/site/loja/0.webp" alt="" style="left:4.01%;top:0.54%;width:30.76%;height:29.0%"><img class="can" src="/assets/site/loja/1.webp" alt="" style="left:32.96%;top:0.54%;width:33.11%;height:29.32%"><img class="can" src="/assets/site/loja/2.webp" alt="" style="left:62.43%;top:0.64%;width:33.33%;height:29.54%"><img class="can" src="/assets/site/loja/3.webp" alt="" style="left:4.16%;top:51.45%;width:32.96%;height:31.69%"><img class="can" src="/assets/site/loja/4.webp" alt="" style="left:32.65%;top:51.99%;width:32.05%;height:32.01%"><img class="can" src="/assets/site/loja/5.webp" alt="" style="left:61.3%;top:46.19%;width:33.94%;height:38.78%"></div>
 </section>
+<section class="faz" aria-labelledby="h-f"><h2 id="h-f">Do clique à entrega</h2><dl><div><dt>Loja virtual</dt><dd>Vitrine, carrinho, cupom e frete com a cara da sua marca. Abre no celular como aplicativo.</dd></div><div><dt>Balcão</dt><dd>Frente de caixa com leitor de código de barras e NFC-e.</dd></div><div><dt>Marketplaces</dt><dd>Mercado Livre, Shopee e Amazon com preço, estoque e pedido ligados.</dd></div><div><dt>Pagamento</dt><dd>PIX, cartão e boleto, com a conciliação no financeiro.</dd></div><div><dt>Entrega</dt><dd>Frete dos Correios e de transportadoras, com rastreio.</dd></div><div><dt>Nota e caixa</dt><dd>O pedido pago emite a nota e entra no ERP.</dd></div></dl></section>
+<section class="ex" aria-labelledby="h-ex"><svg class="des" viewBox="0 0 640 420" role="img" aria-label="Loja no celular com pagamento por PIX" font-family="Barlow,sans-serif"><rect width="640" height="420" fill="#0a36d8"/><rect x="206" y="22" width="228" height="420" rx="30" fill="#15181d" /><rect x="216" y="32" width="208" height="400" rx="22" fill="#fff" /><text x="234" y="72" font-size="20" fill="#15181d" font-weight="600" text-anchor="start">Sua loja</text><rect x="372" y="54" width="36" height="24" rx="12" fill="#ffbf00" /><text x="390" y="71" font-size="15" fill="#15181d" font-weight="600" text-anchor="middle">2</text><rect x="234" y="90" width="82" height="74" rx="8" fill="#dfe7ff" /><text x="234" y="182" font-size="14" fill="#15181d" font-weight="600" text-anchor="start">Camiseta</text><text x="234" y="199" font-size="14" fill="#5a6580" font-weight="400" text-anchor="start">R$ 59</text><rect x="324" y="90" width="82" height="74" rx="8" fill="#ffe9a8" /><text x="324" y="182" font-size="14" fill="#15181d" font-weight="600" text-anchor="start">Boné</text><text x="324" y="199" font-size="14" fill="#5a6580" font-weight="400" text-anchor="start">R$ 45</text><rect x="234" y="208" width="82" height="74" rx="8" fill="#d5efe0" /><text x="234" y="300" font-size="14" fill="#15181d" font-weight="600" text-anchor="start">Garrafa</text><text x="234" y="317" font-size="14" fill="#5a6580" font-weight="400" text-anchor="start">R$ 38</text><rect x="324" y="208" width="82" height="74" rx="8" fill="#ffd9c7" /><text x="324" y="300" font-size="14" fill="#15181d" font-weight="600" text-anchor="start">Mochila</text><text x="324" y="317" font-size="14" fill="#5a6580" font-weight="400" text-anchor="start">R$ 149</text><path d="M262 108l12 -6h10l12 6l10 12l-8 6l-6 -5v32h-26v-32l-6 5l-8 -6z" fill="#fff" stroke="#0a36d8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><path d="M344 134a22 22 0 0 1 44 0z M388 134q14 0 18 7h-30" fill="#fff" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><rect x="262" y="220" width="20" height="44" rx="6" fill="#fff" stroke="#0a7f48" stroke-width="2" /><rect x="266" y="212" width="12" height="9" rx="2" fill="#0a7f48" /><rect x="346" y="224" width="38" height="42" rx="10" fill="#fff" stroke="#e4570f" stroke-width="2" /><path d="M356 224v-6q0 -8 9 -8t9 8v6" fill="none" stroke="#e4570f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><rect x="234" y="342" width="172" height="44" rx="22" fill="#0a7f48" /><text x="320" y="370" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Pagar com PIX</text><rect x="34" y="120" width="146" height="146" rx="8" fill="#fff" /><text x="50" y="150" font-size="18" fill="#15181d" font-weight="600" text-anchor="start">Pedido 318</text><text x="50" y="176" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">pago no PIX</text><path d="M50 194H164" fill="none" stroke="#d5dce6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" /><text x="50" y="220" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">estoque</text><text x="164" y="220" font-size="18" fill="#15181d" font-weight="600" text-anchor="end">-2</text><text x="50" y="248" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">etiqueta</text><circle cx="153" cy="242" r="11" fill="#0a7f48"/><path d="M148.38 242l3.52 3.96l6.16 -7.699999999999999" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" /><path d="M180 193H206" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><rect x="460" y="120" width="146" height="146" rx="8" fill="#fff" /><text x="476" y="150" font-size="18" fill="#15181d" font-weight="600" text-anchor="start">Sem internet</text><text x="476" y="178" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">o catálogo abre</text><text x="476" y="200" font-size="16" fill="#5a6580" font-weight="400" text-anchor="start">do mesmo jeito</text><path d="M512 246a30 30 0 0 1 42 0 M521 236a18 18 0 0 1 24 0" fill="none" stroke="#0a36d8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /><path d="M514 222l38 34" fill="none" stroke="#e4570f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /></svg><div class="tx"><h2 id="h-ex">No celular do cliente</h2><p>Catálogo, carrinho e PIX na mesma tela. O pedido pago baixa o estoque e gera a etiqueta.</p><p>Quem vende pelo Instagram ganha um link com tudo isso junto.</p></div></section>
+<section class="env" aria-labelledby="h-env"><form class="conta" action="https://api.whatsapp.com/send" method="get" target="_blank"><input type="hidden" name="phone" value="5567993515206"><h2 id="h-env">Por onde você vende hoje?</h2><label for="como">Conte os canais e o que mais dá trabalho</label><textarea id="como" name="text" rows="4" data-ini="Olá! Quero juntar as minhas vendas. Hoje eu vendo assim: " placeholder="Escreva do seu jeito"></textarea><button class="bt" type="submit">Enviar no WhatsApp</button></form></section>
+<nav class="ou" aria-label="Outros serviços"><h2>Veja também</h2><ul><li><a href="/erp-customizado.html">ERP sob medida<i aria-hidden="true">→</i></a></li><li><a href="/crm-inteligente.html">CRM<i aria-hidden="true">→</i></a></li><li><a href="/dashboards.html">Painéis<i aria-hidden="true">→</i></a></li><li><a href="/compliance.html">Compliance<i aria-hidden="true">→</i></a></li><li><a href="/cyberseguranca.html">Segurança<i aria-hidden="true">→</i></a></li><li><a href="/cerraai.html">IA sem internet<i aria-hidden="true">→</i></a></li><li><a href="/solucoes.html">Sistemas prontos<i aria-hidden="true">→</i></a></li></ul></nav>
 
-<section class="section-page section-bg" id="diferenciais">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Diferenciais</span>
-      <h2>Venda em qualquer canal com uma plataforma só</h2>
-      <p>Online, na loja física, no marketplace, no WhatsApp. Seu cliente compra onde quiser — e você gerencia tudo de um lugar só, integrado ao seu ERP.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #dcfce7; color: #16a34a;"><i class="ph ph-storefront"></i></div>
-        <h3>Loja Virtual Completa</h3>
-        <p>Vitrine, carrinho, checkout, cálculo de frete, cupons de desconto, avaliações de produtos. Tudo personalizado com a identidade da sua marca — sem templates genéricos.</p>
-      </div>
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #fef3c7; color: #ca8a04;"><i class="ph ph-credit-card"></i></div>
-        <h3>PDV Integrado</h3>
-        <p>Ponto de venda para loja física: frente de caixa, leitor de código de barras, emissão de NFC-e e recibos. O estoque da loja virtual e da loja física é o mesmo — sempre sincronizado.</p>
-      </div>
-      <div class="feature-card fade-up delay-1">
-        <div class="ficon" style="background: #e0f2fe; color: #0284c7;"><i class="ph ph-truck"></i></div>
-        <h3>Marketplaces Conectados</h3>
-        <p>Venda no Mercado Livre, Shopee, Amazon e outros marketplaces com sincronização automática de estoque, preços e pedidos. Tudo cai no mesmo ERP, sem planilhas de controle paralelas.</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #ede9fe; color: #7c3aed;"><i class="ph ph-qr-code"></i></div>
-        <h3>Pagamentos Integrados</h3>
-        <p>Pix, boleto, cartão de crédito, carteiras digitais. Conectamos os principais gateways (Stripe, Mercado Pago, PagSeguro) direto na sua plataforma. Conciliação automática com o financeiro do ERP.</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #ffe4e6; color: #e11d48;"><i class="ph ph-trend-up"></i></div>
-        <h3>Logística e Fulfillment</h3>
-        <p>Cálculo de frete em tempo real (Correios, transportadoras), rastreamento de pedidos, gestão de entregas. Integração com APIs de logística para automatizar todo o pós-venda.</p>
-      </div>
-      <div class="feature-card fade-up delay-2">
-        <div class="ficon" style="background: #fff7ed; color: #ea580c;"><i class="ph ph-device-mobile"></i></div>
-        <h3>Orquestração Total</h3>
-        <p>Venda no site → estoque atualiza → pedido vai pro ERP → faturamento emite NF-e → logística despacha → cliente recebe. Tudo automático, sem intervenção humana entre as etapas.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section-page" id="metodologia" style="background: #f8fafc;">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Metodologia</span>
-      <h2>Sua plataforma de vendas em 4 etapas</h2>
-      <p>Do conceito ao go-live, com você validando cada entrega.</p>
-    </div>
-    <div class="how-grid">
-      <div class="how-step fade-up delay-1"><div class="how-num">01</div><h4>Estratégia de Vendas</h4><p>Mapeamos seus canais, produtos, precificação e logística atual. Definimos a arquitetura ideal.</p></div>
-      <div class="how-step fade-up delay-2"><div class="how-num">02</div><h4>Design e Experiência</h4><p>Criamos a identidade visual e a jornada de compra. Vitrine, checkout, mobile-first.</p></div>
-      <div class="how-step fade-up delay-3"><div class="how-num">03</div><h4>Integrações e Automação</h4><p>Conectamos pagamentos, ERP, CRM, logística e marketplaces. Orquestramos o fluxo ponta a ponta.</p></div>
-      <div class="how-step fade-up delay-3"><div class="how-num">04</div><h4>Go-live e Escala</h4><p>Lançamento, treinamento da equipe e otimização contínua. A plataforma escala com o seu crescimento.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="cta-section" id="contato">
-  <div class="container">
-    <div class="fade-up" style="max-width:600px; margin:0 auto;">
-      <span style="background:rgba(254,203,0,0.15);color:#fecb00;border:1px solid rgba(254,203,0,0.3);padding:6px 14px;border-radius:50px;font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:inline-block;margin-bottom:20px;">Pronto para vender mais?</span>
-      <h2 style="font-size:2rem;font-weight:900;margin-bottom:16px;">Sua plataforma de vendas, do seu jeito.</h2>
-      <p style="color:#cbd5e1;margin-bottom:32px;line-height:1.7;">Conte para a gente como você vende hoje. Em até 48h entregamos uma proposta técnica com escopo, prazo e investimento.</p>
-      <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Gostaria de conversar sobre uma plataforma de e-commerce customizada." target="_blank" class="btn-white">Falar no WhatsApp <i class="ph ph-whatsapp-logo"></i></a>
-    </div>
-  </div>
-</section>
-
-<section class="section-page section-bg" style="padding-top:80px;">
-  <div class="container">
-    <div class="section-header fade-up">
-      <span class="section-tag">Explore Também</span>
-      <h2>Soluções complementares da Cerrado Tech</h2>
-    </div>
-    <div class="rel-grid fade-up delay-1">
-      <a href="erp-customizado.html" class="rel-card"><span>ERPs Customizados</span></a>
-      <a href="crm-inteligente.html" class="rel-card"><span>CRMs Inteligentes</span></a>
-      <a href="dashboards.html" class="rel-card"><span>Dashboards & Analytics</span></a>
-      <a href="ia-offline.html" class="rel-card"><span>Inteligência Artificial</span></a>
-      <a href="compliance.html" class="rel-card"><span>Compliance & Auditoria</span></a>
-    </div>
-  </div>
-</section>
-
-{% include footer.html %}
-
-<script src="js/main.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-  });
-</script>
+</main>
+<footer class="pe">
+  <a class="marca" href="/"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Finanças &amp; Tech</a>
+  <p><a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">(67) 99351-5206</a><a href="mailto:comercial@cerradofinancas.com.br">comercial@cerradofinancas.com.br</a></p>
+  <p><a href="/fabrica.html">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a></p>
+  <p class="pe2"><a href="/solucoes.html">Sistemas prontos</a><a href="/gov.html">Prefeituras</a><a href="/portfolio/">Portfólio</a><a href="/consultorias.html">Consultorias</a><a href="/parceiros.html">Parceiros</a><a href="/data-driven.html">Artigos</a></p>
+  <small>R. Voluntários da Pátria, 350, Loja 39, Centro Norte, Cuiabá/MT. © 2026 Cerrado Finanças e Gestão Empresarial LTDA</small>
+</footer>
+<script src="/assets/site/frente.js?v=2" defer></script><script src="/assets/site/servico/servico.js?v=2" defer></script><script src="/assets/site/loja/loja.js?v=2" defer></script>
 </body>
 </html>

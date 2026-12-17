@@ -1,0 +1,6 @@
+:root{--fundo:#ff7a2f;--tinta:#1c0f06;--cor:#1c0f06;--cor2:#43250f;--foco:#1c0f06;--bg2:#fff1e4;--t2:#1c0f06;--bg3:#0c5a3c;--t3:#fff;--bg4:#ff7a2f;--t4:#1c0f06}
+.can{transition:transform .5s cubic-bezier(.5,0,.8,.4),opacity .2s .3s}.can.foi{transform:translateY(34%) scale(1.12);opacity:0}.can.volta{transition:none;transform:translateY(-26%);opacity:0}
+.venda{margin-top:26px}.can-b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.can-b button{min-height:56px;border-radius:5px;background:#1c0f06;color:#fff;font-weight:600;transition:background .2s,transform .15s}.can-b button:active{transform:translateY(2px)}.can-b button:disabled{background:#1c0f0666;cursor:default}
+.cup{margin-top:16px;background:#fff;padding:18px 22px 20px;border-radius:5px;min-height:13.6em}.cup>p{display:flex;align-items:baseline;gap:12px;font-weight:600}.cup>p b{font:900 64px/1 Shoulders,sans-serif;min-width:.5em}.cup ol{margin:8px 0;font-size:17px}.cup li{padding:5px 0;border-top:1px solid #1c0f0626;animation:ent .35s var(--ease)}@keyframes ent{from{opacity:0;transform:translateY(-10px)}}
+@media(hover:hover){.can-b button:hover:not(:disabled){background:#43250f}.topo nav a:not(.bt):hover{color:#1c0f06;box-shadow:inset 0 -3px}}
+@media(max-aspect-ratio:1/1){.venda{margin-top:0}.heroi .obj{--alto:38svh}.can-b button{min-height:50px}}
