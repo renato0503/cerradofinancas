@@ -83,6 +83,25 @@
     width: 100%;
   }
 
+  /* Botão Cerra.AI (cobre da marca) */
+  #header .desktop-menu a.nav-cerraai {
+    color: #0d0f0e;
+    background: #e2873b;
+    padding: 9px 18px;
+    border-radius: 50px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.3s ease;
+  }
+  #header .desktop-menu a.nav-cerraai:hover { color: #0d0f0e; background: #f1a05c; }
+  #header .desktop-menu a.nav-cerraai::after { display: none; }
+  /* Com mais um item, o menu fecha um pouco o espaço entre 993 e 1200 px */
+  @media (min-width: 993px) and (max-width: 1200px) {
+    #header .desktop-menu { gap: 14px; }
+    #header .desktop-menu a { white-space: nowrap; }
+    #header .btn-primary { padding: 12px 18px; white-space: nowrap; }
+  }
+
   /* Botão CTA Principal */
   #header .btn-primary {
     background: linear-gradient(135deg, #fecb00 0%, #eab308 100%);
@@ -201,6 +220,7 @@
       <a href="/fabrica.html">Fábrica de Software</a>
       <a href="/contabilidade.html">Contabilidade</a>
       <a href="/credito/">Crédito</a>
+      <a href="/cerraai.html" class="nav-cerraai">Cerra.AI</a>
       <a href="/cursos/">Cursos</a>
 
       <a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" class="btn-primary">Falar com Especialista</a>
