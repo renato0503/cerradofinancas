@@ -1,431 +1,51 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Programa de Parceiros | Cerrado Finanças</title>
-    
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="{{ '/css/global.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/css/menu.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/css/footer.css' | relative_url }}">
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            margin: 0;
-            padding: 0;
-            padding-top: 80px; 
-            background-color: #f8fafc;
-            color: #1e293b;
-            line-height: 1.6;
-        }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-
-        /* --- HERO SECTION --- */
-        .partner-hero {
-            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(0, 31, 92, 0.85)), 
-                        url('{{ "/img/escritorio.jpeg" | relative_url }}') no-repeat center/cover fixed;
-            color: #fff;
-            padding: 140px 0 120px;
-            text-align: center;
-            border-bottom: 4px solid #fecb00;
-        }
-
-        .partner-hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            font-weight: 900;
-            letter-spacing: -1px;
-            margin-bottom: 20px;
-            line-height: 1.1;
-        }
-
-        .partner-hero .highlight-gold { color: #fecb00; }
-
-        .partner-hero p {
-            font-size: clamp(1rem, 4vw, 1.25rem);
-            color: #e2e8f0;
-            max-width: 800px;
-            margin: 0 auto 40px;
-            font-weight: 300;
-            padding: 0 15px;
-        }
-
-        /* --- CARDS DE BENEFÍCIOS --- */
-        .benefits-wrapper {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            margin-top: -60px;
-            position: relative;
-            z-index: 10;
-        }
-
-        .benefit-card {
-            background: #fff;
-            padding: 40px 30px;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-            border: 1px solid #e2e8f0;
-            border-bottom: 6px solid #001f5c;
-            transition: all 0.3s ease;
-            text-align: center;
-        }
-        .benefit-card:hover { transform: translateY(-10px); box-shadow: 0 30px 50px rgba(0, 31, 92, 0.15); border-color: #fecb00;}
-
-        .benefit-icon { font-size: 3rem; margin-bottom: 20px; display: block; }
-        .benefit-card h3 { color: #0f172a; font-weight: 800; margin-bottom: 15px; font-size: 1.4rem; }
-        .benefit-card p { color: #64748b; font-size: 1rem; margin: 0;}
-
-        /* --- CALCULADORA DE COMISSÕES --- */
-        .calc-section { padding: 100px 0 60px; }
-        .section-header { text-align: center; margin-bottom: 50px; }
-        .section-header h2 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; color: #0f172a; margin-bottom: 15px; letter-spacing: -1px;}
-        .section-header p { font-size: 1.15rem; color: #64748b; max-width: 700px; margin: 0 auto; padding: 0 15px;}
-
-        .calculator-container {
-            display: flex;
-            gap: 30px;
-            background: #fff;
-            border-radius: 24px;
-            padding: 40px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
-            border: 1px solid #e2e8f0;
-            align-items: flex-start;
-        }
-        
-        @media (max-width: 992px) {
-            .calculator-container { flex-direction: column; padding: 20px; gap: 20px;}
-        }
-
-        /* Área de Inputs com Scroll Interno para não estourar a tela */
-        .calc-inputs { 
-            flex: 1.5; 
-            display: flex; 
-            flex-direction: column; 
-            gap: 15px;
-            width: 100%;
-        }
-        
-        .calc-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #f8fafc;
-            padding: 15px 20px;
-            border-radius: 16px;
-            border: 1px solid #e2e8f0;
-            transition: 0.3s;
-        }
-        .calc-item:hover { border-color: #cbd5e1; background: #fff;}
-        
-        /* Ajuste Fino para Mobile */
-        @media (max-width: 500px) {
-            .calc-item { padding: 15px; flex-direction: column; align-items: flex-start; gap: 12px; }
-            .calc-controls { width: 100%; justify-content: space-between; }
-        }
-
-        .calc-info h4 { margin: 0 0 4px 0; font-size: 1.05rem; color: #0f172a; font-weight: 800;}
-        .calc-info p { margin: 0; font-size: 0.85rem; color: #64748b; }
-        
-        .calc-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #fff; padding: 5px; border-radius: 50px; border: 1px solid #cbd5e1; min-width: 110px;}
-        .calc-btn { width: 35px; height: 35px; border-radius: 50%; border: none; background: #f1f5f9; color: #0f172a; font-size: 1.2rem; font-weight: bold; cursor: pointer; transition: 0.2s;}
-        .calc-btn:hover { background: #e2e8f0; }
-        .calc-value { font-size: 1.1rem; font-weight: 800; width: 25px; text-align: center; color: #001f5c;}
-
-        /* Painel Lateral de Resultados Fixado */
-        .calc-results {
-            flex: 1;
-            width: 100%;
-            background: linear-gradient(135deg, #001f5c 0%, #000a1e 100%);
-            border-radius: 20px;
-            padding: 40px 30px;
-            color: #fff;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            position: sticky;
-            top: 100px; /* Mantém na tela enquanto rola os itens */
-            overflow: hidden;
-            box-shadow: 0 15px 30px rgba(0, 31, 92, 0.2);
-        }
-        
-        @media (max-width: 992px) {
-            .calc-results { position: relative; top: 0; padding: 30px 20px;}
-        }
-
-        .calc-results::before {
-            content: ''; position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: rgba(254, 203, 0, 0.1); border-radius: 50%;
-        }
-
-        .result-box { margin-bottom: 30px; }
-        .result-box:last-child { margin-bottom: 0; }
-        .result-title { font-size: 0.9rem; color: #cbd5e1; text-transform: uppercase; font-weight: 700; letter-spacing: 1px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px;}
-        .result-value { font-size: clamp(2.2rem, 5vw, 3rem); font-weight: 900; color: #fecb00; line-height: 1; margin: 0; display: flex; align-items: baseline;}
-        .result-value span { font-size: 1.2rem; color: #94a3b8; font-weight: 500; margin-left: 5px;}
-
-        /* --- CTA FINAL --- */
-        .cta-parceiro {
-            background: #fff;
-            padding: 80px 20px;
-            text-align: center;
-            border-radius: 24px;
-            margin: 60px auto 100px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
-            border: 1px solid #e2e8f0;
-            max-width: 1000px;
-        }
-
-        .cta-parceiro h2 { font-size: clamp(2rem, 5vw, 2.5rem); font-weight: 900; margin-bottom: 15px; color: #001f5c; letter-spacing: -0.5px;}
-        .cta-parceiro p { font-size: 1.15rem; color: #64748b; max-width: 700px; margin: 0 auto 40px; }
-
-        .btn-whatsapp-premium {
-            background: #25D366;
-            color: #fff;
-            padding: 18px 40px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 800;
-            font-size: 1.1rem;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            transition: all 0.3s ease;
-            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            flex-wrap: wrap;
-        }
-
-        .btn-whatsapp-premium:hover {
-            background: #1eb954;
-            transform: translateY(-3px);
-            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4);
-            color: #fff;
-        }
-        [class*="icon"] i.ph, [class*="Icon"] i.ph { filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.15)); transition: transform 0.3s ease; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Programa de parceiros: indique e receba comissão | Cerrado Finanças</title>
+<meta name="description" content="Para quem conhece empresas que precisam de contabilidade, financeiro, sistemas ou consultoria. Simule a comissão no fechamento e todo mês.">
+<link rel="canonical" href="https://www.cerradofinancas.com.br/parceiros.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Você indica. A gente cultiva. Cerrado Finanças &amp; Tech"><meta property="og:description" content="Para quem conhece empresas que precisam de contabilidade, financeiro, sistemas ou consultoria. Simule a comissão no fechamento e todo mês."><meta property="og:url" content="https://www.cerradofinancas.com.br/parceiros.html"><meta property="og:image" content="https://www.cerradofinancas.com.br/assets/site/parceiros/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3e6d2">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/site/fontes/young.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/site/fontes/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/frente.css?v=2"><link rel="stylesheet" href="/assets/site/parceiros/parceiros.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cerrado Finanças &amp; Tech","description":"Programa de parceiros","url":"https://www.cerradofinancas.com.br/parceiros.html","telephone":"+55 67 99351-5206","email":"comercial@cerradofinancas.com.br","address":{"@type":"PostalAddress","streetAddress":"R. Voluntários da Pátria, 350, Loja 39, Centro Norte","addressLocality":"Cuiabá","addressRegion":"MT","addressCountry":"BR"},"parentOrganization":{"@type":"Organization","name":"Cerrado Finanças & Tech","url":"https://www.cerradofinancas.com.br"}}</script>
 </head>
 <body>
-
-{% include header.html titulo="Cerrado Finanças" %}
-
-<section class="partner-hero">
-    <div class="container">
-        <h1>Transforme seu Networking em <br><span class="highlight-gold">Lucro Contínuo.</span></h1>
-        <p>
-            O Programa de Parceiros Executivos da Cerrado foi feito para consultores, contadores e integradores que buscam uma aliança estratégica séria e altamente rentável.
-        </p>
-    </div>
-</section>
-
-<div class="container">
-    <div class="benefits-wrapper">
-        <div class="benefit-card">
-            <span class="benefit-icon">🚀</span>
-            <h3>Portfólio 360º</h3>
-            <p>Monetize sua rede em todas as frentes: Educação, Finanças Corporativas (BPO/BI), Softwares GovTech e Contabilidade Digital.</p>
-        </div>
-        <div class="benefit-card">
-            <span class="benefit-icon">💰</span>
-            <h3>Repasse Imediato</h3>
-            <p>Ganhos claros e sem letras miúdas. Fechou negócio, recebe repasses pontuais rápidos direto na sua conta PJ ou PF.</p>
-        </div>
-        <div class="benefit-card">
-            <span class="benefit-icon">🔄</span>
-            <h3>Renda Recorrente</h3>
-            <p>Trabalhe uma vez e ganhe todos os meses. Nos contratos SaaS e Consultoria Mensal, sua comissão é vitalícia enquanto o cliente durar.</p>
-        </div>
-    </div>
-
-    <section class="calc-section">
-        <div class="section-header">
-            <h2>Simule seus Ganhos</h2>
-            <p>Selecione a quantidade estimada de vendas por mês de todo o nosso ecossistema e descubra o seu potencial de faturamento.</p>
-        </div>
-
-        <div class="calculator-container">
-            <div class="calc-inputs">
-                
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>BPO Financeiro</h4>
-                        <p>Terceirização Mensal (Ticket Médio: R$ 1.500/mês)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('bpo', -1)">-</button>
-                        <span class="calc-value" id="val-bpo">0</span>
-                        <button class="calc-btn" onclick="updateCalc('bpo', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>Power BI e Dashboards</h4>
-                        <p>Implantação (R$ 3.000) + Licença Mensal</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('bi', -1)">-</button>
-                        <span class="calc-value" id="val-bi">0</span>
-                        <button class="calc-btn" onclick="updateCalc('bi', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>Contabilidade Digital</h4>
-                        <p>Contrato PME/MEI (Ticket Médio: R$ 500/mês)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('contab', -1)">-</button>
-                        <span class="calc-value" id="val-contab">0</span>
-                        <button class="calc-btn" onclick="updateCalc('contab', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>Consultoria & Diagnóstico</h4>
-                        <p>Projeto Único (Ticket Médio: R$ 2.200)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('diag', -1)">-</button>
-                        <span class="calc-value" id="val-diag">0</span>
-                        <button class="calc-btn" onclick="updateCalc('diag', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>SaaS / Plataformas B2B</h4>
-                        <p>Licenciamento (Ticket Médio: R$ 2.000/mês)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('saas', -1)">-</button>
-                        <span class="calc-value" id="val-saas">0</span>
-                        <button class="calc-btn" onclick="updateCalc('saas', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>Fábrica de Software</h4>
-                        <p>Projetos Customizados (Ticket Médio: R$ 15.000)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('fabrica', -1)">-</button>
-                        <span class="calc-value" id="val-fabrica">0</span>
-                        <button class="calc-btn" onclick="updateCalc('fabrica', 1)">+</button>
-                    </div>
-                </div>
-
-                <div class="calc-item">
-                    <div class="calc-info">
-                        <h4>Cursos e Mentorias</h4>
-                        <p>Formação Executiva (Ticket Médio: R$ 800)</p>
-                    </div>
-                    <div class="calc-controls">
-                        <button class="calc-btn" onclick="updateCalc('curso', -1)">-</button>
-                        <span class="calc-value" id="val-curso">0</span>
-                        <button class="calc-btn" onclick="updateCalc('curso', 1)">+</button>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="calc-results">
-                <div class="result-box">
-                    <div class="result-title">
-                        <i class="ph ph-file-text" style="font-size:18px"></i>
-                        Comissão Imediata (À vista)
-                    </div>
-                    <p class="result-value">R$ <span id="res-pontual" style="font-size: inherit; font-weight: inherit; color: inherit;">0</span></p>
-                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #94a3b8;">Pago no fechamento do contrato.</p>
-                </div>
-                
-                <div style="height: 1px; background: rgba(255,255,255,0.1); margin: 10px 0 25px;"></div>
-
-                <div class="result-box">
-                    <div class="result-title">
-                        <i class="ph ph-arrows-clockwise" style="font-size:18px"></i>
-                        Renda Recorrente Mensal
-                    </div>
-                    <p class="result-value">R$ <span id="res-recorrente" style="font-size: inherit; font-weight: inherit; color: inherit;">0</span><span>/mês</span></p>
-                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #94a3b8;">Ganhos cumulativos mês a mês.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="whatsapp-cta" class="cta-parceiro">
-        <h2>Seja um Parceiro Oficial</h2>
-        <p>Não é apenas uma indicação de link afiliado, é uma parceria de crescimento real (White-label). Fale diretamente com a nossa diretoria para alinhar os detalhes operacionais e assinar seu contrato de parceiro.</p>
-        
-        <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá Renato! Quero me tornar um parceiro oficial da Cerrado e conhecer a estrutura de comissões." class="btn-whatsapp-premium">
-            <i class="ph ph-whatsapp-logo" style="font-size:24px"></i>
-            Fechar Parceria pelo WhatsApp
-        </a>
-        
-        <p style="margin-top: 30px; font-size: 0.85rem; color: #94a3b8;">*Os valores simulados na calculadora são estimativas brutas (15% a 20% de margem base dependendo do serviço) para demonstração de capacidade. Valores exatos sujeitos a impostos e regras de contrato.</p>
-    </section>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <a class="marca" href="/" aria-label="Cerrado Finanças &amp; Tech, ir para a página inicial"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Finanças &amp; Tech</a>
+  <nav id="menu" aria-label="Principal"><a href="/fabrica.html">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a><a href="https://cerraclass.com.br" target="_blank" rel="noopener">Cursos ↗</a><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+  <button class="hb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<main id="conteudo">
+<section class="palco" aria-labelledby="h1">
+<div class="cena">
+  <div class="q ab on" data-de="-1" data-ate=".11"><h1 id="h1">Você indica.<br>A gente cultiva.</h1><p>Um programa para contadores, consultores e quem conhece empresas que precisam de ajuda.</p><a class="bt" href="#simular">Simular a comissão</a></div>
+  <div class="foto" data-seq="/assets/site/parceiros/mudas/" data-n="73" data-foco=".5 .5" aria-hidden="true"><img src="/assets/site/parceiros/mudas/000.webp" width="1120" height="1008" alt="" fetchpriority="high"><canvas></canvas></div>
+  <article class="q" data-de=".11" data-ate=".38"><p class="area">A semente</p><h2>Indicação</h2><p>Você apresenta alguém que precisa de contabilidade, financeiro, sistema ou consultoria.</p></article>
+  <article class="q" data-de=".38" data-ate=".59"><p class="area">A muda</p><h2>Conversa</h2><p>A gente entende a necessidade e monta a proposta com o cliente.</p></article>
+  <article class="q" data-de=".59" data-ate=".80"><p class="area">A árvore nova</p><h2>Contrato</h2><p>Fechou um projeto, tem comissão no fechamento.</p></article>
+  <article class="q" data-de=".80" data-ate="2"><p class="area">O ipê</p><h2>Cliente de todo mês</h2><p>Nos serviços mensais, a comissão continua enquanto o cliente ficar.</p><a class="bt" href="#simular">Fazer a minha conta</a></article>
 </div>
+</section>
+<section class="sim" id="simular" aria-labelledby="h-s"><div class="tx"><h2 id="h-s">Quem você conhece precisa de quê?</h2><p>Marque quantos clientes pode indicar por mês.</p>
+  <div class="tot so-js" aria-live="polite"><p>No fechamento<b id="t-p">R$ 0</b></p><p>Todo mês<b id="t-r">R$ 0</b></p><div class="bro" id="bro" aria-hidden="true"></div><p class="doze" id="t-a"></p><a class="bt" id="t-z" href="https://api.whatsapp.com/send?phone=5567993515206&amp;text=Ol%C3%A1!%20Quero%20ser%20parceiro%20da%20Cerrado." target="_blank" rel="noopener">Quero ser parceiro</a></div></div>
+  <ul class="its" id="its"><li data-p="0" data-r="250"><b>Financeiro terceirizado</b><span>contrato médio de R$ 1.500 por mês</span></li><li data-p="0" data-r="80"><b>Contabilidade digital</b><span>contrato médio de R$ 500 por mês</span></li><li data-p="500" data-r="80"><b>Painéis e Power BI</b><span>implantação de R$ 3.000 e licença mensal</span></li><li data-p="0" data-r="350"><b>Sistemas prontos</b><span>licença média de R$ 2.000 por mês</span></li><li data-p="2500" data-r="0"><b>Software sob medida</b><span>projeto médio de R$ 15.000</span></li><li data-p="450" data-r="0"><b>Consultoria e diagnóstico</b><span>projeto médio de R$ 2.200</span></li><li data-p="150" data-r="0"><b>Cursos</b><span>turma média de R$ 800</span></li></ul>
+  <small class="nota">Estimativa para simulação, com comissão em torno de 15% a 20% conforme o serviço. O valor exato depende do contrato de parceria e dos impostos.</small>
+</section>
+<section class="faz" aria-labelledby="h-f"><h2 id="h-f">O que você pode indicar</h2><dl><div><dt>Contabilidade</dt><dd>MEI, pequenas empresas e troca de contador. <a href="/contabilidade.html">Ver Contabilidade</a></dd></div><div><dt>Sistemas</dt><dd>ERP, CRM, loja, painéis e IA sem internet. <a href="/fabrica.html">Ver Tech</a></dd></div><div><dt>Crédito</dt><dd>Empréstimo, consignado, consórcio e seguro, em parceria com a LS. <a href="/credito/">Ver Crédito</a></dd></div><div><dt>Consultoria</dt><dd>Financeiro, controladoria, imposto e governança. <a href="/consultorias.html">Ver Consultorias</a></dd></div></dl></section>
 
-{% include footer.html %}
-
-<script>
-    // Valores baseados em uma taxa média conservadora de comissão de 15% a 20%
-    const comissoes = {
-        bpo: { pontual: 0, recorrente: 250 },      // Base 1.500
-        bi: { pontual: 500, recorrente: 80 },      // Base implantação 3k + recorrente
-        contab: { pontual: 0, recorrente: 80 },    // Base 500
-        diag: { pontual: 450, recorrente: 0 },     // Base 2.200
-        saas: { pontual: 0, recorrente: 350 },     // Base 2.000
-        fabrica: { pontual: 2500, recorrente: 0 }, // Base 15k
-        curso: { pontual: 150, recorrente: 0 }     // Base 800
-    };
-
-    let vendas = {
-        bpo: 0, bi: 0, contab: 0, diag: 0, saas: 0, fabrica: 0, curso: 0
-    };
-
-    function updateCalc(item, variacao) {
-        if (vendas[item] + variacao >= 0) {
-            vendas[item] += variacao;
-            document.getElementById('val-' + item).innerText = vendas[item];
-            calcularTotais();
-        }
-    }
-
-    function calcularTotais() {
-        let totalPontual = 0;
-        let totalRecorrente = 0;
-
-        for (const item in vendas) {
-            totalPontual += vendas[item] * comissoes[item].pontual;
-            totalRecorrente += vendas[item] * comissoes[item].recorrente;
-        }
-
-        // Atualiza UI com formatacao BR
-        document.getElementById('res-pontual').innerText = totalPontual.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        document.getElementById('res-recorrente').innerText = totalRecorrente.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    }
-</script>
-
-<script src="{{ '/js/main.js' | relative_url }}"></script>
+</main>
+<footer class="pe">
+  <a class="marca" href="/"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Finanças &amp; Tech</a>
+  <p><a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">(67) 99351-5206</a><a href="mailto:comercial@cerradofinancas.com.br">comercial@cerradofinancas.com.br</a></p>
+  <p><a href="/fabrica.html">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a></p>
+  <p class="pe2"><a href="/solucoes.html">Sistemas prontos</a><a href="/gov.html">Prefeituras</a><a href="/portfolio/">Portfólio</a><a href="/consultorias.html">Consultorias</a><a href="/parceiros.html">Parceiros</a><a href="/data-driven.html">Artigos</a></p>
+  <small>R. Voluntários da Pátria, 350, Loja 39, Centro Norte, Cuiabá/MT. © 2026 Cerrado Finanças e Gestão Empresarial LTDA</small>
+</footer>
+<script src="/assets/site/frente.js?v=2" defer></script><script src="/assets/site/parceiros/parceiros.js?v=2" defer></script>
 </body>
 </html>
