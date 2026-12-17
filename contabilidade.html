@@ -1,405 +1,50 @@
----
----
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cerrado Contabilidade | Inteligência Fiscal para PMEs e MEI</title>
-    <meta name="description" content="Contabilidade consultiva, abertura de empresas, gestão do Simples Nacional e inteligência financeira para o seu negócio crescer.">
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/menu.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <style>
-        :root { --c-dark: #00458b; --c-accent: #fecb00; --c-green: #3a853d; --c-darker: #002b5e; }
-        body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #334155; }
-        .fade-up { opacity: 0; transform: translateY(25px); transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
-        .fade-up.visible { opacity: 1; transform: translateY(0); }
-        .delay-1 { transition-delay: 0.1s; } .delay-2 { transition-delay: 0.2s; } .delay-3 { transition-delay: 0.3s; }
-        .text-center { text-align: center; }
-
-        /* HERO */
-        .hero { position: relative; padding: 130px 0 90px; color: #fff; border-bottom: 4px solid var(--c-accent); overflow: hidden; background: #001f5c; }
-        .hero-video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: auto; transform: translate(-50%,-50%); z-index: 0; object-fit: cover; }
-        .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,31,92,0.87) 0%, rgba(0,10,30,0.92) 100%); z-index: 1; }
-        .hero .container { position: relative; z-index: 2; }
-        .hero-grid { display: flex; align-items: center; gap: 60px; }
-        .hero-text { flex: 1.3; }
-        .hero-visual { flex: 0.7; display: flex; justify-content: flex-end; }
-        .hero-logo { max-width: 320px; width: 100%; filter: drop-shadow(0 15px 30px rgba(0,0,0,0.5)); }
-        .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.08); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); padding: 7px 16px; border-radius: 50px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 20px; color: #cbd5e1; }
-        .hero h1 { font-size: clamp(2.3rem, 5vw, 4rem); font-weight: 900; line-height: 1.08; margin-bottom: 20px; letter-spacing: -1.5px; }
-        .hero .gold { color: var(--c-accent); }
-        .hero h1 + p { font-size: 1.1rem; color: #cbd5e1; max-width: 550px; line-height: 1.65; margin-bottom: 32px; font-weight: 300; }
-        .btn-gold { background: var(--c-accent); color: #001f5c; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 0.98rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 8px 22px rgba(254,203,0,0.3); }
-        .btn-gold:hover { transform: scale(1.05); background: #ffd733; }
-        .btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 15px 32px; border-radius: 50px; font-weight: 700; font-size: 0.98rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s; }
-        .btn-outline:hover { background: #fff; color: #001f5c; }
-        @media (max-width: 992px) { .hero-grid { flex-direction: column-reverse; text-align: center; } .hero-visual { justify-content: center; } .hero h1 + p { margin: 0 auto 32px; } .hero-logo { max-width: 200px; } }
-
-        /* STRIP */
-        .strip { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 28px 0; text-align: center; }
-        .strip-label { color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.8rem; margin-bottom: 12px; }
-        .strip-items { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; font-size: 1.1rem; font-weight: 800; opacity: 0.75; }
-
-        /* STATS */
-        .stats { background: #fff; padding: 45px 0; border-bottom: 1px solid #e2e8f0; }
-        .stats-grid { display: flex; justify-content: center; gap: 60px; text-align: center; flex-wrap: wrap; }
-        .stats-grid h3 { font-size: 2rem; color: var(--c-dark); font-weight: 900; margin: 0 0 2px; }
-        .stats-grid p { font-size: 0.82rem; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 0; }
-
-        /* SECTION */
-        .sec { padding: 90px 0; }
-        .sec-bg { background: #fff; }
-        .sec-header { text-align: center; max-width: 650px; margin: 0 auto 50px; }
-        .sec-tag { display: inline-block; padding: 5px 14px; background: rgba(0,69,139,0.06); color: var(--c-dark); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; border-radius: 50px; margin-bottom: 14px; border: 1px solid rgba(0,69,139,0.1); }
-        .sec-header h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); font-weight: 800; color: var(--c-dark); margin-bottom: 10px; letter-spacing: -0.5px; }
-        .sec-header p { font-size: 1.05rem; color: #64748b; }
-
-        /* SERVIÇOS CARDS */
-        .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap: 22px; max-width: 1020px; margin: 0 auto; }
-        .svc-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 28px; transition: 0.3s; }
-        .svc-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,69,139,0.06); border-color: var(--c-accent); }
-        .svc-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
-        .svc-card h3 { font-size: 1.15rem; font-weight: 800; color: var(--c-dark); margin-bottom: 8px; }
-        .svc-card p { font-size: 0.9rem; color: #64748b; line-height: 1.6; margin-bottom: 14px; }
-        .svc-tags { display: flex; gap: 6px; flex-wrap: wrap; }
-        .svc-tags span { font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; background: #f1f5f9; color: #475569; }
-        @media (max-width: 600px) { .svc-grid { grid-template-columns: 1fr; } }
-
-        /* TARGET */
-        .target { padding: 90px 0; background: linear-gradient(135deg, rgba(0,69,139,0.6) 0%, rgba(0,43,94,0.95) 100%), url('img/escritorio.jpeg') center/cover no-repeat fixed; color: #fff; }
-        .target-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 20px; max-width: 950px; margin: 40px auto 0; }
-        .t-card { background: rgba(255,255,255,0.06); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.15); padding: 30px 24px; border-radius: 16px; text-align: center; transition: 0.3s; }
-        .t-card:hover { background: rgba(255,255,255,0.14); border-color: var(--c-accent); transform: translateY(-3px); }
-        .t-card h4 { font-size: 1.15rem; color: var(--c-accent); font-weight: 800; margin-bottom: 8px; }
-        .t-card p { font-size: 0.9rem; color: #e2e8f0; margin: 0; line-height: 1.55; }
-
-        /* CAROUSEL */
-        .car-wrap { position: relative; overflow: hidden; padding: 10px 0; }
-        .car-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 20px; padding-bottom: 16px; scroll-behavior: smooth; -ms-overflow-style: none; scrollbar-width: none; }
-        .car-track::-webkit-scrollbar { display: none; }
-        .car-btn { position: absolute; top: 50%; transform: translateY(-50%); background: #fff; border: 1px solid #e2e8f0; border-radius: 50%; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.06); z-index: 10; color: var(--c-dark); font-size: 16px; font-weight: bold; transition: 0.3s; }
-        .car-btn:hover { background: var(--c-dark); color: #fff; border-color: var(--c-dark); }
-        .car-btn.prev { left: -5px; } .car-btn.next { right: -5px; }
-        @media (max-width: 1024px) { .car-btn { display: none; } }
-
-        .m-card, .s-card { flex: 0 0 300px; scroll-snap-align: center; background: #fff; padding: 28px 24px; border-radius: 16px; border: 1px solid #f1f5f9; box-shadow: 0 6px 20px rgba(0,0,0,0.03); transition: 0.35s; display: flex; flex-direction: column; position: relative; }
-        .m-card:hover, .s-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,69,139,0.07); border-color: #cbd5e1; }
-        @media (max-width: 768px) { .m-card, .s-card { flex: 0 0 82vw; } }
-        .m-card .step-num { font-size: 3.5rem; font-weight: 900; color: rgba(0,69,139,0.03); position: absolute; top: 4px; right: 16px; line-height: 1; }
-        .m-card h3, .s-card h3 { font-size: 1.15rem; font-weight: 800; color: var(--c-dark); margin-bottom: 8px; z-index: 1; }
-        .m-card p, .s-card p { font-size: 0.88rem; color: #64748b; line-height: 1.6; flex-grow: 1; margin-bottom: 12px; }
-        .m-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; }
-        .m-tags span { background: #f0f4f8; color: var(--c-dark); font-size: 0.73rem; font-weight: 700; padding: 3px 10px; border-radius: 4px; }
-        .s-card .sic { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
-
-        /* BANNER */
-        .banner { background: linear-gradient(135deg, var(--c-darker) 0%, #000a1e 100%); border-radius: 20px; padding: 44px 40px; color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 30px; border-left: 5px solid var(--c-accent); margin-top: 40px; max-width: 950px; margin-left: auto; margin-right: auto; }
-        .banner h3 { font-size: 1.7rem; font-weight: 800; margin-bottom: 8px; }
-        .banner p { color: #cbd5e1; font-size: 0.95rem; max-width: 480px; margin-bottom: 0; }
-        .banner-tags { margin-top: 12px; }
-        .banner-tags span { background: rgba(255,255,255,0.1); padding: 4px 12px; border-radius: 50px; font-size: 0.78rem; font-weight: 600; margin-right: 6px; margin-bottom: 4px; display: inline-block; border: 1px solid rgba(255,255,255,0.15); }
-        @media (max-width: 768px) { .banner { flex-direction: column; text-align: center; padding: 30px 24px; } .banner h3 { font-size: 1.4rem; } }
-
-        /* DARK CTA */
-        .dark-cta { background: linear-gradient(135deg, var(--c-darker) 0%, #003399 100%); padding: 75px 0; text-align: center; color: #fff; }
-
-        /* CROSS */
-        .cross { background: #f8fafc; border-radius: 20px; padding: 44px 40px; display: flex; align-items: center; gap: 36px; border: 1px solid #e2e8f0; position: relative; overflow: hidden; max-width: 900px; margin: 0 auto; }
-        .cross::after { content: ''; position: absolute; right: 0; top: 0; bottom: 0; width: 5px; background: var(--c-accent); }
-        .cross-icon { flex-shrink: 0; width: 80px; height: 80px; background: var(--c-dark); border-radius: 18px; display: flex; align-items: center; justify-content: center; color: var(--c-accent); }
-        .cross .badge { background: #fee2e2; color: #e11d48; padding: 4px 10px; border-radius: 50px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; display: inline-block; margin-bottom: 10px; }
-        .cross h3 { font-size: 1.6rem; font-weight: 900; color: var(--c-dark); margin-bottom: 8px; }
-        .cross p { font-size: 0.95rem; color: #64748b; margin-bottom: 16px; line-height: 1.6; }
-        .btn-cross { background: var(--c-dark); color: #fff; padding: 12px 24px; border-radius: 50px; font-weight: 700; font-size: 0.9rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s; }
-        .btn-cross:hover { background: var(--c-green); transform: translateY(-2px); }
-        @media (max-width: 768px) { .cross { flex-direction: column; text-align: center; padding: 30px 24px; } .cross h3 { font-size: 1.4rem; } }
-
-        /* AUTORIDADE */
-        .auth { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 900px; margin: 0 auto; }
-        .auth-img { position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.08); }
-        .auth-img img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; }
-        .auth-img::after { content: ''; position: absolute; inset: 0; border: 3px solid var(--c-accent); border-radius: 18px; pointer-events: none; }
-        .auth-txt h3 { font-size: 1.8rem; font-weight: 800; color: var(--c-dark); margin-bottom: 2px; }
-        .auth-role { color: var(--c-green); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.78rem; margin-bottom: 14px; }
-        .auth-bio { font-size: 0.98rem; color: #64748b; line-height: 1.65; margin-bottom: 20px; }
-        .btn-linkedin { background: #0a66c2; color: #fff; padding: 12px 28px; border-radius: 50px; font-weight: 700; font-size: 0.9rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s; }
-        .btn-linkedin:hover { background: #004182; transform: translateY(-2px); }
-        @media (max-width: 768px) { .auth { grid-template-columns: 1fr; text-align: center; } }
-
-        /* CONTATO */
-        .contact-card { background: #fff; padding: 44px; border-radius: 22px; box-shadow: 0 15px 40px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; max-width: 750px; margin: 0 auto; }
-        .contact-card h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; color: var(--c-dark); margin-bottom: 4px; }
-        .contact-sub { color: #64748b; font-size: 0.98rem; margin-bottom: 30px; }
-        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-        .f-group { display: flex; flex-direction: column; margin-bottom: 16px; }
-        .f-group.full { grid-column: 1/-1; }
-        .f-group label { font-weight: 700; font-size: 0.85rem; color: #0f172a; margin-bottom: 6px; }
-        .f-group input, .f-group textarea { padding: 13px 15px; border-radius: 10px; border: 1px solid #cbd5e1; background: #f8fafc; font-family: inherit; font-size: 0.92rem; transition: 0.25s; }
-        .f-group input:focus, .f-group textarea:focus { outline: none; border-color: var(--c-accent); box-shadow: 0 0 0 3px rgba(254,203,0,0.12); background: #fff; }
-        .btn-submit { width: 100%; background: var(--c-dark); color: #fff; padding: 16px; border-radius: 10px; font-size: 1rem; font-weight: 800; border: none; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; margin-top: 8px; }
-        .btn-submit:hover { background: var(--c-green); }
-        @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .contact-card { padding: 28px 22px; } }
-
-        /* MIGRAÇÃO */
-        .migrate { padding: 70px 0; text-align: center; border-top: 1px solid #e2e8f0; }
-        .btn-migrate { background: var(--c-dark); color: #fff; padding: 16px 36px; border-radius: 50px; font-weight: 800; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 8px 20px rgba(0,69,139,0.15); }
-        .btn-migrate:hover { background: var(--c-green); transform: translateY(-3px); }
-        [class*="icon"] i.ph, [class*="Icon"] i.ph, .service-icon i.ph, .card-icon i.ph, .article-icon i.ph { filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.15)); transition: transform 0.3s ease; }
-    </style>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contabilidade digital em Cuiabá para MEI e empresas | Cerrado Contabilidade</title>
+<meta name="description" content="Abertura de empresa, impostos, folha, troca de contador, financeiro e auditoria de pagamentos. Contabilidade digital com atendimento pelo WhatsApp.">
+<link rel="canonical" href="https://www.cerradofinancas.com.br/contabilidade.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Todo mês, conta fechada. Cerrado Contabilidade"><meta property="og:description" content="Abertura de empresa, impostos, folha, troca de contador, financeiro e auditoria de pagamentos. Contabilidade digital com atendimento pelo WhatsApp."><meta property="og:url" content="https://www.cerradofinancas.com.br/contabilidade.html"><meta property="og:image" content="https://www.cerradofinancas.com.br/assets/site/contabilidade/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d9ebdc">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/site/fontes/plex-cond-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/site/fontes/plex-cond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/frente.css?v=1"><link rel="stylesheet" href="/assets/site/contabilidade/contabilidade.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cerrado Contabilidade","description":"Contabilidade","url":"https://www.cerradofinancas.com.br/contabilidade.html","telephone":"+55 67 99351-5206","email":"comercial@cerradofinancas.com.br","address":{"@type":"PostalAddress","streetAddress":"R. Voluntários da Pátria, 350, Loja 39, Centro Norte","addressLocality":"Cuiabá","addressRegion":"MT","addressCountry":"BR"},"parentOrganization":{"@type":"Organization","name":"Cerrado Finanças & Tech","url":"https://www.cerradofinancas.com.br"}}</script>
 </head>
 <body>
-
-{% include header.html titulo="Cerrado Contabilidade" %}
-
-<!-- HERO -->
-<section class="hero">
-    <div class="hero-overlay"></div>
-    <div class="container">
-        <div class="hero-grid">
-            <div class="hero-text">
-                <div class="hero-badge fade-up">
-                    <i class="ph ph-check-circle"></i>
-                    Consultoria Estratégica & Inteligência de Dados
-                </div>
-                <h1 class="fade-up delay-1">Decisão baseada em <span class="gold">dados</span>, não em intuição.</h1>
-                <p class="fade-up delay-2">Sistemas pesados (ERP) e planilhas desconexas escondem o lucro da sua empresa. A Cerrado Finanças atua como sua Controladoria Externa, destravando a operação e construindo painéis executivos para uma gestão transparente e rentável.</p>
-                <div class="fade-up delay-3" style="display:flex;gap:14px;flex-wrap:wrap;">
-                    <a href="#contato" class="btn-gold">Agendar Diagnóstico <i class="ph ph-arrow-right"></i></a>
-                    <a href="#maturidade" class="btn-outline">Nossa Metodologia</a>
-                </div>
-            </div>
-            <div class="hero-visual fade-up delay-2">
-                <img src="img/folinha-hero.png" alt="Cerrado Finanças &amp; Tech" class="hero-logo">
-            </div>
-        </div>
-    </div>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <a class="marca" href="/" aria-label="Cerrado Contabilidade, ir para a página inicial"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Contabilidade</a>
+  <nav id="menu" aria-label="Principal"><a href="/fabrica.html">Tech</a><a href="/contabilidade.html" aria-current="page">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a><a href="https://cerraclass.com.br" target="_blank" rel="noopener">Cursos ↗</a><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+  <button class="hb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<main id="conteudo">
+<section class="abre" aria-labelledby="h1">
+  <div class="tx"><h1 id="h1">Todo mês, conta fechada.</h1><p>Contabilidade digital para MEI, empresas e profissionais liberais, com atendimento pelo WhatsApp.</p><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206&text=Ol%C3%A1!%20Quero%20falar%20sobre%20contabilidade." target="_blank" rel="noopener">Falar com a contabilidade</a><p class="dica so-js">Aperte as teclas da sua empresa. O sinal de igual manda a fita.</p></div>
+  <div class="maq"><div class="saida" style="left:30.36%;bottom:77.39%;width:39.28%"><div class="fita" id="fita"><b>A SUA EMPRESA</b><ul id="linhas"></ul></div></div><img class="base" src="/assets/site/contabilidade/calculadora.webp" width="1380" height="1380" alt="Calculadora de mesa com teclas de palavras: MEI, equipe, notas, loja, saúde, caixa, abrir, trocar e auditar" fetchpriority="high"><div class="so-js" aria-hidden="true"><img class="ap" data-src="/assets/site/contabilidade/t00.webp" alt="" style="left:19.6%;top:35.3%;width:21.95%;height:12.36%"><img class="ap" data-src="/assets/site/contabilidade/t01.webp" alt="" style="left:37.93%;top:35.3%;width:23.86%;height:12.36%"><img class="ap" data-src="/assets/site/contabilidade/t02.webp" alt="" style="left:58.1%;top:35.3%;width:22.3%;height:12.36%"><img class="ap" data-src="/assets/site/contabilidade/t03.webp" alt="" style="left:18.96%;top:41.97%;width:22.66%;height:11.65%"><img class="ap" data-src="/assets/site/contabilidade/t04.webp" alt="" style="left:37.22%;top:41.9%;width:25.28%;height:13.28%"><img class="ap" data-src="/assets/site/contabilidade/t05.webp" alt="" style="left:57.81%;top:41.9%;width:23.22%;height:13.28%"><img class="ap" data-src="/assets/site/contabilidade/t06.webp" alt="" style="left:18.39%;top:48.93%;width:23.08%;height:11.93%"><img class="ap" data-src="/assets/site/contabilidade/t07.webp" alt="" style="left:37.0%;top:48.86%;width:25.57%;height:14.13%"><img class="ap" data-src="/assets/site/contabilidade/t08.webp" alt="" style="left:58.03%;top:48.72%;width:26.14%;height:11.58%"><img class="ap" data-src="/assets/site/contabilidade/t09.webp" alt="" style="left:17.68%;top:56.04%;width:23.51%;height:12.78%"><img class="ap" data-src="/assets/site/contabilidade/t10.webp" alt="" style="left:36.79%;top:55.97%;width:48.08%;height:12.86%"></div><p class="visor" id="visor" aria-live="polite" style="left:23.05%;top:28.35%;width:53.9%;height:6.59%">EM DIA</p><div class="so-js"><button type="button" style="left:20.08%;top:35.9%;width:19.34%;height:7.68%" data-t="MEI" data-l="guia mensal e declaração" aria-label="MEI: guia mensal e declaração" aria-pressed="false"></button><button type="button" style="left:40.42%;top:35.9%;width:19.16%;height:7.68%" data-t="EQUIPE" data-l="folha, férias e eSocial" aria-label="EQUIPE: folha, férias e eSocial" aria-pressed="false"></button><button type="button" style="left:60.58%;top:35.9%;width:19.34%;height:7.68%" data-t="NOTAS" data-l="emissão de notas fiscais" aria-label="NOTAS: emissão de notas fiscais" aria-pressed="false"></button><button type="button" style="left:19.43%;top:43.15%;width:19.76%;height:7.92%" data-t="LOJA" data-l="ICMS, ST e notas da loja" aria-label="LOJA: ICMS, ST e notas da loja" aria-pressed="false"></button><button type="button" style="left:40.22%;top:43.15%;width:19.56%;height:7.92%" data-t="SAÚDE" data-l="clínica ou consultório" aria-label="SAÚDE: clínica ou consultório" aria-pressed="false"></button><button type="button" style="left:60.81%;top:43.15%;width:19.76%;height:7.92%" data-t="CAIXA" data-l="financeiro terceirizado" aria-label="CAIXA: financeiro terceirizado" aria-pressed="false"></button><button type="button" style="left:18.77%;top:50.7%;width:20.2%;height:8.2%" data-t="ABRIR" data-l="abertura de empresa" aria-label="ABRIR: abertura de empresa" aria-pressed="false"></button><button type="button" style="left:40.0%;top:50.7%;width:20.0%;height:8.2%" data-t="TROCAR" data-l="troca de contador" aria-label="TROCAR: troca de contador" aria-pressed="false"></button><button type="button" style="left:61.03%;top:50.7%;width:20.2%;height:8.2%" data-t="AUDITAR" data-l="auditoria de pagamentos" aria-label="AUDITAR: auditoria de pagamentos" aria-pressed="false"></button><button type="button" style="left:18.07%;top:58.59%;width:20.65%;height:8.48%" data-t="C" data-l="limpar a fita" aria-label="limpar a fita"></button><button type="button" style="left:39.77%;top:58.59%;width:42.16%;height:8.48%" data-t="=" data-l="enviar a fita no WhatsApp" aria-label="enviar a fita no WhatsApp"></button></div></div>
 </section>
 
-<!-- ECOSSISTEMAS -->
-<div class="strip">
-    <div class="container">
-        <div class="strip-label">Ecossistemas que dominamos e integramos</div>
-        <div class="strip-items">
-            <span style="color:#0ea5e9;">SAP®</span>
-            <span style="font-style:italic;color:#1e293b;">TOTVS Protheus</span>
-            <span style="color:#f2c811;">Power BI</span>
-            <span style="color:#2563eb;">ContaAzul</span>
-            <span style="color:#16a34a;">Bling ERP</span>
-        </div>
-    </div>
-</div>
+<section class="mes" aria-labelledby="h-mes"><div class="tx"><h2 id="h-mes">O mês inteiro, linha por linha</h2><p>Cada linha é uma tarefa que sai da sua mesa.</p></div><div class="rolo"><h3>DO PRIMEIRO CNPJ</h3><ul><li><span>contrato social e registro</span><i>ok</i></li><li><span>CNAE certo para a atividade</span><i>ok</i></li><li><span>alvará e inscrição municipal</span><i>ok</i></li></ul><h3>TODO MÊS</h3><ul><li><span>apuração dos impostos</span><i>ok</i></li><li><span>folha, férias, 13º e eSocial</span><i>ok</i></li><li><span>notas, declarações e obrigações</span><i>ok</i></li></ul><h3>QUANDO CRESCE</h3><ul><li><span>contas, conciliação e cobrança</span><i>ok</i></li><li><span>controladoria e DRE</span><i>ok</i></li><li><span>painéis para a diretoria</span><i>ok</i></li></ul><p class="tot"><b>TOTAL</b><b>CONTA FECHADA</b></p></div></section>
 
-<!-- STATS -->
-<div class="stats">
-    <div class="container">
-        <div class="stats-grid fade-up">
-            <div><h3>100%</h3><p>Digital e em Nuvem</p></div>
-            <div><h3>Rápido</h3><p>Abertura de Empresa Ágil</p></div>
-            <div><h3>Humano</h3><p>Suporte Direto no WhatsApp</p></div>
-        </div>
-    </div>
-</div>
+<section class="aud" aria-labelledby="h-aud"><div class="tx"><h2 id="h-aud">Duas fitas, lado a lado</h2><p>A auditoria compara o que a folha mandou pagar com o que saiu do banco. <b class="so-js">Uma linha do banco não confere. Toque nela.</b></p><ul><li>Folha de pagamento</li><li>Pagamentos a fornecedores</li><li>Conciliação bancária</li><li>Reembolsos e despesas</li></ul></div>
+  <div class="par"><div class="tira"><h3>FOLHA</h3><ol><li data-k="0"><span>Ana S.</span><span>3.200,00</span></li><li data-k="1"><span>Bruno L.</span><span>2.750,00</span></li><li data-k="2"><span>Carla M.</span><span>3.200,00</span></li><li data-k="3"><span>Diego P.</span><span>4.100,00</span></li><li data-k="4"><span>Elisa R.</span><span>1.980,00</span></li></ol></div><div class="tira"><h3>BANCO</h3><ol><li data-k="0"><button type="button"><span>Ana S.</span><span>3.200,00</span></button></li><li data-k="1"><button type="button"><span>Bruno L.</span><span>2.750,00</span></button></li><li data-k="2" class=dif><button type="button"><span>Carla M.</span><span>6.400,00</span></button></li><li data-k="3"><button type="button"><span>Diego P.</span><span>4.100,00</span></button></li><li data-k="4"><button type="button"><span>Elisa R.</span><span>1.980,00</span></button></li></ol></div><p class="res" id="res" aria-live="polite">Carla M. recebeu duas vezes: R$ 3.200,00 a mais.</p><small>Nomes e valores ilustrativos.</small></div></section>
 
-<!-- SERVIÇOS -->
-<section class="sec sec-bg" id="servicos">
-    <div class="container">
-        <div class="sec-header fade-up">
-            <span class="sec-tag">Serviços Integrados</span>
-            <h2>Burocracia é o nosso trabalho.</h2>
-            <p>Do primeiro CNPJ à folha de pagamento. Gestão + Contabilidade num só lugar.</p>
-        </div>
-        <div class="svc-grid">
-            <div class="svc-card fade-up delay-1">
-                <div class="svc-icon" style="background:#e0f2fe;color:#0284c7;">
-                    <i class="ph ph-identification-card"></i>
-                </div>
-                <h3>Abertura e Estruturação Empresarial</h3>
-                <p>Vai abrir seu primeiro CNPJ? Cuidamos de tudo: contrato social, Junta Comercial, Receita Federal e Prefeitura. Estudamos sua atividade para escolher o CNAE correto — você inicia pagando a menor carga tributária possível.</p>
-                <div class="svc-tags"><span>CNPJ Rápido</span><span>Estudo de CNAE</span><span>Alvarás e Inscrição Municipal</span></div>
-            </div>
-            <div class="svc-card fade-up delay-2">
-                <div class="svc-icon" style="background:#fef3c7;color:#ca8a04;">
-                    <i class="ph ph-currency-dollar"></i>
-                </div>
-                <h3>Gestão Tributária Completa</h3>
-                <p>Especialistas em Pequenas Empresas, E-commerces e Profissionais Autônomos. Apuração exata do Simples Nacional ou DAS mensal, emissão de notas fiscais e todas as declarações (DEFIS, EFD-Reinf e eSocial) para blindar seu CNPJ.</p>
-                <div class="svc-tags"><span>Apuração de Impostos</span><span>Fator R (Redução para 6%)</span><span>Obrigações Acessórias</span></div>
-            </div>
-            <div class="svc-card fade-up delay-3">
-                <div class="svc-icon" style="background:#dcfce7;color:#16a34a;">
-                    <i class="ph ph-users"></i>
-                </div>
-                <h3>Folha de Pagamento e eSocial</h3>
-                <p>Assumimos admissão, holerites, férias, 13º, guias de INSS/FGTS e transmissão ao eSocial. Sua equipe cresce e a burocracia fica com a gente — tranquilidade total para o empregador.</p>
-                <div class="svc-tags"><span>Emissão de Holerites</span><span>Admissão/Rescisão</span><span>Transmissão eSocial</span></div>
-            </div>
-        </div>
-    </div>
-</section>
+<section class="troca" aria-labelledby="h-tr"><h2 id="h-tr">Trocar de contador sem dor de cabeça</h2><div><p>A migração é digital: documentos e histórico passam do escritório atual para o nosso.</p><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206&text=Ol%C3%A1!%20Quero%20trocar%20de%20contador." target="_blank" rel="noopener">Quero trocar</a></div></section>
 
-<!-- PÚBLICO -->
-<section class="target">
-    <div class="container">
-        <div class="text-center fade-up">
-            <h2 style="font-size:2.1rem;font-weight:800;margin-bottom:6px;">Para quem é a Cerrado Contabilidade?</h2>
-            <p style="color:#cbd5e1;font-size:1rem;">Serviços e comércio com precisão cirúrgica.</p>
-        </div>
-        <div class="target-grid fade-up delay-1">
-            <div class="t-card"><h4>Prestadores de Serviço</h4><p>Marketing, Desenvolvedores, Engenheiros e Consultores PJ. Otimizamos sua tributação para você faturar mais.</p></div>
-            <div class="t-card"><h4>Profissionais da Saúde</h4><p>Médicos, Dentistas, Psicólogos e Clínicas. Fator R no Simples Nacional para reduzir drasticamente sua alíquota.</p></div>
-            <div class="t-card"><h4>Comércio e E-commerce</h4><p>Lojas físicas e virtuais. Notas fiscais, ICMS, ST e balanços para manter sua operação 100% legalizada.</p></div>
-        </div>
-    </div>
-</section>
+<section class="pq" aria-labelledby="h-pq"><h2 id="h-pq">Uma conta para cada ramo</h2><div><details name="pq" open><summary><b>Prestador de serviço</b><span>Marketing, tecnologia, engenharia e consultoria</span><i aria-hidden="true"></i></summary><p>Enquadramento no Simples, cálculo do Fator R, notas de serviço e as obrigações do mês.</p></details><details name="pq"><summary><b>Profissional da saúde</b><span>Medicina, odontologia, psicologia e clínicas</span><i aria-hidden="true"></i></summary><p>Abertura e rotina da clínica ou do consultório, com o Fator R recalculado a cada mês.</p></details><details name="pq"><summary><b>Comércio e loja virtual</b><span>Balcão, site e marketplace</span><i aria-hidden="true"></i></summary><p>ICMS, substituição tributária, notas fiscais e balanço da operação.</p></details><details name="pq"><summary><b>MEI</b><span>Quem trabalha por conta</span><i aria-hidden="true"></i></summary><p>Guia mensal, declaração anual e a passagem para microempresa quando o faturamento pede.</p></details></div></section>
 
-<!-- MATURIDADE -->
-<section class="sec" id="maturidade" style="background:#f8fafc;">
-    <div class="container">
-        <div class="sec-header fade-up">
-            <span class="sec-tag">A Jornada da Maturidade</span>
-            <h2>Nossa Consultoria de Inteligência</h2>
-            <p>Nós não entregamos planilhas, entregamos cultura de dados corporativa em 4 fases.</p>
-        </div>
-        <div class="car-wrap fade-up delay-1">
-            <button class="car-btn prev" onclick="scrollCar('method',-1)">&#10094;</button>
-            <button class="car-btn next" onclick="scrollCar('method',1)">&#10095;</button>
-            <div class="car-track" id="method">
-                <div class="m-card"><span class="step-num">01</span><h3>Mapeamento & Diagnóstico</h3><p>Auditoria completa do seu ERP. Padronizamos Plano de Contas, Centros de Custo e identificamos gargalos onde a informação se perde.</p><div class="m-tags"><span>Auditoria Fiscal</span><span>Mapeamento de Processos</span></div></div>
-                <div class="m-card"><span class="step-num">02</span><h3>Saneamento & BPO</h3><p>Assumimos a rotina tática. Conciliações bancárias, ajustes de histórico e base de dados 100% confiável para as decisões da diretoria.</p><div class="m-tags"><span>BPO Financeiro</span><span>Conciliação D+1</span></div></div>
-                <div class="m-card"><span class="step-num">03</span><h3>Automação & Integração</h3><p>Conectamos seus sistemas via API. Venda no CRM gera financeiro no ERP automaticamente. Fim da digitação dupla.</p><div class="m-tags"><span>APIs Rest</span><span>Robôs RPA</span></div></div>
-                <div class="m-card" style="border:2px solid #fecb00;background:#fffcf0;"><span class="step-num" style="color:rgba(254,203,0,0.15);">04</span><h3>Inteligência Executiva (BI)</h3><p>Dados limpos viram Dashboards em Power BI. DRE, Ebitda e Metas Comerciais em tempo real no celular da diretoria.</p><div class="m-tags"><span style="background:#fecb00;">Power BI</span><span style="background:var(--c-dark);color:#fff;">Analytics Avançado</span></div></div>
-            </div>
-        </div>
-    </div>
-</section>
+<section class="duv" aria-labelledby="h-du"><h2 id="h-du">Dúvidas</h2><div><details><summary>O que é o Fator R?<i aria-hidden="true"></i></summary><p>É a relação entre a folha de pagamento, com pró-labore e encargos, e o faturamento dos últimos 12 meses. Quando ela chega a 28%, muitas atividades de serviço do Simples passam do Anexo V para o Anexo III. A conta é refeita todo mês.</p></details><details><summary>Já tenho contador. Como funciona a troca?<i aria-hidden="true"></i></summary><p>A migração é digital: os documentos e o histórico da empresa passam do escritório atual para o nosso, e a rotina segue daqui.</p></details><details><summary>Vocês também cuidam do financeiro?<i aria-hidden="true"></i></summary><p>Sim. Contas a pagar e a receber, conciliação bancária, orçamento e DRE podem ficar com a gente, junto da contabilidade ou à parte.</p></details><details><summary>Trabalham com o sistema que eu já uso?<i aria-hidden="true"></i></summary><p>Trabalhamos com ContaAzul, Bling, TOTVS Protheus, SAP e Power BI. Se o seu for outro, conte qual é.</p></details></div></section>
 
-<!-- ATUAÇÃO 360 -->
-<section class="sec sec-bg" id="atuacao">
-    <div class="container">
-        <div class="sec-header fade-up">
-            <span class="sec-tag">Nossa Atuação 360º</span>
-            <h2>Engenharia de dados e finanças de ponta a ponta</h2>
-        </div>
-        <div class="car-wrap fade-up delay-1">
-            <button class="car-btn prev" onclick="scrollCar('services',-1)">&#10094;</button>
-            <button class="car-btn next" onclick="scrollCar('services',1)">&#10095;</button>
-            <div class="car-track" id="services">
-                <div class="s-card"><div class="sic" style="background:#e0f2fe;color:#0284c7;"><i class="ph ph-stack"></i></div><h3>Destravamento de ERP</h3><p>Corrigimos parametrizações. Criamos conexões para o software trabalhar a favor da sua equipe.</p></div>
-                <div class="s-card"><div class="sic" style="background:#fef3c7;color:#ca8a04;"><i class="ph ph-chart-bar"></i></div><h3>Dashboards Executivos (BI)</h3><p>Unificamos suas métricas em painéis visuais, interativos e automatizados.</p></div>
-                <div class="s-card"><div class="sic" style="background:#dcfce7;color:#16a34a;"><i class="ph ph-currency-dollar"></i></div><h3>Controladoria e BPO</h3><p>Terceirização estratégica com orçamento rígido, planejamento tributário e DRE focada em lucro real.</p></div>
-                <div class="s-card"><div class="sic" style="background:#ede9fe;color:#7c3aed;"><i class="ph ph-timer"></i></div><h3>Mentoria e Treinamento</h3><p>Capacitamos seu time para analisar dados, gerir fluxo de caixa e operar o ERP com máxima eficiência.</p></div>
-            </div>
-        </div>
-
-        <div class="banner fade-up delay-2">
-            <div>
-                <h3>Você é MEI ou Pequena Empresa?</h3>
-                <p>Cuidamos da burocracia contábil, impostos e folha para você focar no crescimento do seu negócio.</p>
-                <div class="banner-tags"><span>Abertura de CNPJ</span><span>Simples Nacional</span><span>Gestão de MEI</span><span>Declarações</span></div>
-            </div>
-            <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Gostaria de uma cotação para os serviços da Cerrado Contabilidade." target="_blank" class="btn-gold" style="white-space:nowrap;">Falar com Especialista <i class="ph ph-arrow-right"></i></a>
-        </div>
-    </div>
-</section>
-
-<!-- CONSULTORIAS -->
-<div class="dark-cta">
-    <div class="container">
-        <div class="fade-up" style="max-width:600px;margin:0 auto;">
-            <span style="background:rgba(254,203,0,0.12);color:#fecb00;border:1px solid rgba(254,203,0,0.25);padding:5px 12px;border-radius:50px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:inline-block;margin-bottom:18px;">Consultoria Estratégica</span>
-            <h2 style="font-size:1.9rem;font-weight:900;margin-bottom:12px;">Além do BPO: Consultorias que Estruturam e Escalam</h2>
-            <p style="color:#cbd5e1;margin-bottom:28px;line-height:1.6;">CSC Strategy, BPO Financeiro, Controladoria, Planejamento Tributário, Governança & M&A.</p>
-            <a href="/consultorias.html" style="display:inline-flex;align-items:center;gap:10px;background:#fecb00;color:#001f5c;padding:14px 30px;border-radius:10px;font-weight:800;text-decoration:none;transition:0.3s;">Ver Todas as Consultorias <i class="ph ph-arrow-right"></i></a>
-        </div>
-    </div>
-</div>
-
-<!-- ECOSSISTEMA -->
-<section class="sec sec-bg">
-    <div class="container">
-        <div class="cross fade-up">
-            <div class="cross-icon">
-                <i class="ph ph-package"></i>
-            </div>
-            <div>
-                <span class="badge">Vantagem Exclusiva</span>
-                <h3>O Poder do Ecossistema Cerrado</h3>
-                <p>Diferente das contabilidades tradicionais, somos uma consultoria estratégica completa. Ao ser cliente da <strong>Cerrado Contabilidade</strong>, você ganha <strong>Status VIP</strong> e <strong>descontos agressivos</strong> para implantar Painéis de BI (Power BI) ou terceirizar sua gestão financeira (BPO).</p>
-                <a href="/index.html" class="btn-cross">Conheça a Cerrado Tech <i class="ph ph-arrow-right"></i></a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- RENATO -->
-<section class="sec" style="background:#f8fafc;">
-    <div class="container">
-        <div class="auth">
-            <div class="auth-img fade-up"><img src="img/renato.jpg" alt="Renato Rosa"></div>
-            <div class="auth-txt fade-up delay-1">
-                <span class="sec-tag">A Liderança Técnica</span>
-                <h3>Renato de Oliveira Rosa</h3>
-                <p class="auth-role">CEO e Arquiteto de Soluções</p>
-                <p class="auth-bio">A Cerrado Finanças é liderada por conhecimento acadêmico de ponta aliado à execução tática. Transformamos teorias complexas de controladoria em software, BI e processos que dão resultado mensurável no caixa da empresa.</p>
-                <a href="https://www.linkedin.com/in/gestorrenato/" target="_blank" class="btn-linkedin">
-                    <i class="ph ph-linkedin-logo"></i>
-                    Conectar no LinkedIn
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CONTATO -->
-<section class="sec sec-bg" id="contato">
-    <div class="container">
-        <div class="contact-card fade-up">
-            <div class="text-center" style="margin-bottom:30px;">
-                <h2>Vamos destravar o seu negócio</h2>
-                <p class="contact-sub">Preencha o formulário para iniciarmos o diagnóstico estratégico da sua operação.</p>
-            </div>
-            <form action="https://formsubmit.co/gestor.renatorosa@gmail.com" method="POST">
-                <div class="form-row">
-                    <div class="f-group"><label>Seu Nome *</label><input type="text" name="name" required placeholder="Nome completo"></div>
-                    <div class="f-group"><label>E-mail Corporativo *</label><input type="email" name="email" required placeholder="seu@email.com"></div>
-                    <div class="f-group full"><label>Qual o maior gargalo na sua gestão hoje? *</label><textarea name="message" rows="3" required placeholder="Ex: Meu ERP não gera os relatórios que eu preciso..."></textarea></div>
-                </div>
-                <input type="hidden" name="_next" value="https://cerradofinancas.com.br/obrigado.html">
-                <button type="submit" class="btn-submit">Solicitar Reunião de Diagnóstico</button>
-            </form>
-        </div>
-    </div>
-</section>
-
-<!-- MIGRAÇÃO -->
-<section class="migrate">
-    <div class="container fade-up">
-        <h2 style="font-size:2rem;font-weight:800;color:var(--c-dark);margin-bottom:12px;">Troque de contador sem dor de cabeça.</h2>
-        <p style="color:#64748b;max-width:560px;margin:0 auto 28px;font-size:1rem;">Insatisfeito com a contabilidade atual? Fazemos toda a migração de forma transparente e digital.</p>
-        <a href="https://api.whatsapp.com/send?phone=5567993515206&text=Olá! Quero conversar sobre a migração para a Cerrado Contabilidade." target="_blank" class="btn-migrate">Solicitar Migração Contábil <i class="ph ph-arrow-right"></i></a>
-    </div>
-</section>
-
-{% include footer.html %}
-
-<script src="js/main.js"></script>
-<script>
-    function scrollCar(id, dir) { document.getElementById(id).scrollBy({ left: 320 * dir, behavior: 'smooth' }); }
-    document.addEventListener("DOMContentLoaded", function() {
-        const obs = new IntersectionObserver((e) => { e.forEach(x => { if (x.isIntersecting) x.target.classList.add('visible'); }); }, { threshold: 0.1 });
-        document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
-    });
-</script>
+<section class="fim" aria-labelledby="h-fim"><h2 id="h-fim">Em dia.</h2><div><p>Conte no WhatsApp o que hoje tira o seu sono na empresa.</p><a class="bt" href="https://api.whatsapp.com/send?phone=5567993515206&text=Ol%C3%A1!%20Quero%20colocar%20a%20contabilidade%20em%20dia." target="_blank" rel="noopener">Falar no WhatsApp</a><div class="quem"><img src="/assets/site/inicio/renato.webp" width="300" height="400" loading="lazy" alt="Renato Rosa"><p><b>Renato Rosa</b><br>Contador e responsável técnico<br>CRC-MT 021719/O-5</p></div></div></section>
+</main>
+<footer class="pe">
+  <a class="marca" href="/"><img src="/assets/site/folinha.webp" width="469" height="450" alt="">Cerrado Finanças &amp; Tech</a>
+  <p><a href="https://api.whatsapp.com/send?phone=5567993515206" target="_blank" rel="noopener">(67) 99351-5206</a><a href="mailto:comercial@cerradofinancas.com.br">comercial@cerradofinancas.com.br</a></p>
+  <p><a href="/fabrica.html">Tech</a><a href="/contabilidade.html">Contabilidade</a><a href="/credito/">Crédito</a><a href="/cerraai.html">Cerra.AI</a><a href="/data-driven.html">Artigos</a></p>
+  <small>R. Voluntários da Pátria, 350, Loja 39, Centro Norte, Cuiabá/MT. © 2026 Cerrado Finanças e Gestão Empresarial LTDA</small>
+</footer>
+<script src="/assets/site/frente.js?v=1" defer></script><script src="/assets/site/contabilidade/contabilidade.js?v=1" defer></script>
 </body>
 </html>

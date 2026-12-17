@@ -20,10 +20,10 @@ html:not(.js) .so-js{display:none!important}
 .cita{display:inline-block;background:var(--cobre);color:var(--graf);font:600 16px/1.4 JB,monospace;padding:7px 14px;border:0;border-radius:2px;text-decoration:none;cursor:pointer}
 
 /* topo */
-.topo{position:fixed;z-index:20;inset:0 0 auto;height:76px;padding:0 var(--m);display:flex;align-items:center;justify-content:space-between;transition:background .3s,color .3s}
+.topo{position:fixed;z-index:20;inset:0 0 auto;height:76px;padding:0 var(--m);display:flex;align-items:center;justify-content:space-between;background:#0d0f0e}
 .topo.fundo{background:var(--graf)}
 .marca{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:112%;font-size:19px;text-decoration:none}.marca img{width:44px;height:auto}
-.topo nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px);font-size:16px;white-space:nowrap}.topo nav a:not(.bt){text-decoration:none;padding:12px 0;transition:color .2s}.topo .bt{min-height:44px;padding:10px 20px}
+.topo nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px);font-size:16px;white-space:nowrap}.topo nav a:not(.bt){text-decoration:none;padding:12px 0;transition:color .2s}.topo nav [aria-current]{font-weight:700;box-shadow:inset 0 -4px var(--cobre)}.topo .bt{min-height:44px;padding:10px 20px}
 .hb{display:none}
 
 /* 1. cabo */
@@ -114,11 +114,13 @@ form .bt{font-size:clamp(17px,1.25vw,20px);line-height:1.3;display:flex;margin-t
 /* rodapé */
 .pe{padding:clamp(50px,7vw,100px) var(--m);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(30px,5vw,90px);align-items:center}.pe>img{width:min(100%,360px);height:auto}.pe div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:26px 40px;justify-content:space-between}.pe a{text-underline-offset:4px;display:inline-block;padding:5px 0}.outros,.leg{grid-column:1/-1}.outros a{margin-right:26px}.leg{color:var(--suave);font-size:15px}
 
-@media(max-width:1000px){
+@media(max-width:1120px){
  .hb{display:grid;gap:8px;width:48px;height:48px;place-content:center;background:none;border:0;margin-right:-11px;cursor:pointer}.hb i{width:26px;height:2.5px;background:currentColor;transition:transform .25s}.hb[aria-expanded=true] i:first-child{transform:translateY(5px) rotate(45deg)}.hb[aria-expanded=true] i:last-child{transform:translateY(-5.5px) rotate(-45deg)}
  .topo{height:64px}.js .topo nav{position:fixed;inset:64px 0 auto;background:var(--graf);flex-direction:column;align-items:stretch;gap:0;padding:8px var(--m) 26px;font-size:20px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.25s;max-height:calc(100svh - 64px);overflow:auto}.js .topo nav.on{visibility:visible;opacity:1;transform:none}.js .topo nav a:not(.bt){padding:14px 0;border-bottom:1px solid #ffffff26}.topo nav .bt{margin-top:20px;min-height:54px}
  html:not(.js) .hb{display:none}html:not(.js) .topo nav a:not(.bt){display:none}
  .marca img{width:36px}
+}
+@media(max-width:1000px){
  .pagina,.tarja,.videos,.duvidas{grid-template-columns:minmax(0,1fr)}.passos ol{grid-template-columns:1fr 1fr;border:0;gap:34px 0}.passos li{border-top:6px solid #1c1a17}
  .docs .doc{min-height:0}
 }
