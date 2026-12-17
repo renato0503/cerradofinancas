@@ -5677,7 +5677,7 @@
     "orientacoes": [
       "Postar em 30/12 no @cerradofinancas (comercial: reel + story); 30/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerradofinancas",
@@ -5685,7 +5685,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 920
+        "kb": 540
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 382
       },
       {
         "nome": "carrossel-01.png",
@@ -5732,7 +5737,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-contabil-c1-consultiva.zip",
-      "kb": 1728
+      "kb": 1730
     }
   },
   {
@@ -6110,7 +6115,7 @@
     "orientacoes": [
       "Postar em 28/12 no @cerradofinancas (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerradofinancas",
@@ -6118,7 +6123,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 860
+        "kb": 550
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 406
       },
       {
         "nome": "carrossel-01.png",
@@ -6170,7 +6180,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-contabil-c3-gestao-tributaria.zip",
-      "kb": 2075
+      "kb": 2172
     }
   },
   {
@@ -6910,7 +6920,7 @@
     "orientacoes": [
       "Postar em 23/12 no @cerradofinancas (comercial: reel + story); 23/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerradofinancas",
@@ -6918,7 +6928,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 866
+        "kb": 545
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 405
       },
       {
         "nome": "carrossel-01.png",
@@ -6970,7 +6985,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-contabil-c4-fator-r.zip",
-      "kb": 1933
+      "kb": 2018
     }
   },
   {
@@ -6985,7 +7000,7 @@
     "orientacoes": [
       "Postar em 23/12 no @cerra.ai (comercial: reel + story); 23/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerra.ai",
@@ -6993,7 +7008,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 706
+        "kb": 601
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 432
       },
       {
         "nome": "carrossel-01.png",
@@ -7040,7 +7060,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-cerraai-ca2-reuniao-sexta-ou-segunda.zip",
-      "kb": 1622
+      "kb": 1952
     }
   },
   {
@@ -7360,7 +7380,7 @@
     "orientacoes": [
       "Postar em 21/12 no @cerradofinancas (comercial: reel + story); 21/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerradofinancas",
@@ -7368,7 +7388,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 785
+        "kb": 571
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 412
       },
       {
         "nome": "carrossel-01.png",
@@ -7415,7 +7440,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-tech-t8-cyberseguranca.zip",
-      "kb": 1884
+      "kb": 2082
     }
   },
   {
@@ -7913,7 +7938,7 @@
     "orientacoes": [
       "Postar em 18/12 no @cerradofinancas (comercial: reel + story); 18/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerradofinancas",
@@ -7921,7 +7946,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 820
+        "kb": 449
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 358
       },
       {
         "nome": "carrossel-01.png",
@@ -7968,7 +7998,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-contabil-c2-abertura-de-cnpj.zip",
-      "kb": 2084
+      "kb": 2073
     }
   },
   {
@@ -8068,7 +8098,7 @@
     "orientacoes": [
       "Postar em 18/12 no @cerra.ai (comercial: reel + story); 18/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerra.ai",
@@ -8076,7 +8106,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 513
+        "kb": 614
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 458
       },
       {
         "nome": "video-vertical.mp4",
@@ -8098,7 +8133,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-cerraai-ca4-ia-sem-internet.zip",
-      "kb": 514
+      "kb": 1074
     }
   },
   {
@@ -8924,7 +8959,7 @@
     "orientacoes": [
       "Postar em 14/12 no @cerra.ai (comercial: reel + story); 14/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok. Para sair como post no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
     ],
     "conta": "@cerra.ai",
@@ -8932,7 +8967,12 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 701
+        "kb": 545
+      },
+      {
+        "nome": "capa-post-4x5.png",
+        "tipo": "imagem",
+        "kb": 394
       },
       {
         "nome": "carrossel-01.png",
@@ -8979,7 +9019,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-cerraai-ca1-prazo-no-manual.zip",
-      "kb": 1680
+      "kb": 1920
     }
   },
   {
