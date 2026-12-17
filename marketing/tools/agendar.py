@@ -118,6 +118,11 @@ ORDEM_VIDEOS = {
 # contas com poucos vídeos: distância mínima, em dias, entre um vídeo e outro (nos outros dias saem dois carrosséis)
 ESPACO_VIDEO = {"cerraai": 4, "guiacademico": 7}
 REPETE_VIDEO = 28  # um vídeo só repete depois de 28 dias
+# Carrosséis próprios dos comerciais gravados (17/12): saem como post separado do vídeo, em dia escolhido; os outros
+# carrosséis da fila andam uma vaga. O vídeo do mesmo tema sai 4 dias ou mais antes.
+CARROSSEL_DIA = {"CA1": date(2026, 12, 23), "CA4": date(2026, 12, 28), "CA2": date(2027, 1, 4),
+                 "C2": date(2026, 12, 28), "T8": date(2026, 12, 30), "C4": date(2027, 1, 4),
+                 "C3": date(2027, 1, 8), "C1": date(2027, 1, 13)}
 # não repetir: o carrossel antigo do IA na Farma fala com donos de farmácia, e o curso é para propagandistas (12/12)
 # nem o C10, que fala da virada de dezembro para janeiro
 NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-proposta-na-virada"}
@@ -383,9 +388,13 @@ def main():
             v = ultima.get((p["pasta"], PECA_IG))
             return bool(v) and (d - date.fromisoformat(v)).days >= 4
 
+        com_dia = {CARROSSEL_DIA[c["id"]]: post(c, PECA_POST) for c in com_ig[conta]
+                   if c["id"] in CARROSSEL_DIA and "carrossel-01.png" in c["arquivos"]}
+        antes = {p["pasta"]: dia for dia, p in com_dia.items()}  # não sai antes do dia escolhido
+
         def escolher(lista, d, minimo, dia):
             nonlocal novo_ate
-            livres = [p for p in lista if p["pasta"] not in dia and (p["peca"] != PECA_POST or depois_do_video(p, d))]
+            livres = [p for p in lista if p["pasta"] not in dia and (p["peca"] != PECA_POST or (depois_do_video(p, d) and d >= antes.get(p["pasta"], d)))]
             p = next((p for p in livres if chave(p) not in ultima), None)
             rep = p is None
             if rep:
@@ -411,8 +420,8 @@ def main():
                     saiu = escolher(videos, d, REPETE_VIDEO, dia)
                     if saiu:
                         ultimo_video = d
-                for _ in range(POR_DIA_NOVO - bool(saiu)):
-                    escolher(carrosseis, d, 0, dia)
+                for n in range(POR_DIA_NOVO - bool(saiu)):
+                    escolher([com_dia[d]] if n == 0 and d in com_dia else carrosseis, d, 0, dia)
             d += timedelta(days=1)
         return out, novo_ate
 
