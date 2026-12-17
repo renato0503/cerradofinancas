@@ -122,7 +122,9 @@ REPETE_VIDEO = 28  # um vídeo só repete depois de 28 dias
 # carrosséis da fila andam uma vaga. O vídeo do mesmo tema sai 4 dias ou mais antes.
 CARROSSEL_DIA = {"CA1": date(2026, 12, 23), "CA4": date(2026, 12, 28), "CA2": date(2027, 1, 4),
                  "C2": date(2026, 12, 28), "T8": date(2026, 12, 30), "C4": date(2027, 1, 4),
-                 "C3": date(2027, 1, 8), "C1": date(2027, 1, 13)}
+                 "C3": date(2027, 1, 8), "C1": date(2027, 1, 13),
+                 "AC1": date(2027, 1, 6), "CA3": date(2027, 1, 8), "CA5": date(2027, 1, 13), "T2": date(2027, 1, 15),
+                 "CA6": date(2027, 1, 18), "AC2": date(2027, 1, 20), "T3": date(2027, 1, 25), "AC3": date(2027, 1, 29)}
 # não repetir: o carrossel antigo do IA na Farma fala com donos de farmácia, e o curso é para propagandistas (12/12)
 # nem o C10, que fala da virada de dezembro para janeiro
 NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-proposta-na-virada"}
