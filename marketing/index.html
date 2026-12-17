@@ -485,7 +485,7 @@
     const tamanho = kb => kb >= 1024 ? (kb / 1024).toFixed(1).replace('.', ',') + ' MB' : kb + ' KB';
     const frenteDe = c => FRENTES[c.frente] || FRENTES.institucional;
     const hoje = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
-    const capaUrl = c => c.capa ? base + c.pasta + '/' + c.capa : '';
+    const capaUrl = c => c.capa ? base + c.pasta + '/' + c.capa + '?v=' + ((c.arquivos.find(a => a.nome === c.capa) || {}).kb || '') : '';
     const normal = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
     const casa = c => !termo || normal(`${c.titulo} ${c.descricao} ${c.serie} ${frenteDe(c).nome} ${c.pasta}`).includes(termo);
 
@@ -567,11 +567,14 @@
       return null;
     }
 
+    // endereço com versão (tamanho do arquivo): peça trocada aparece na hora, sem a cópia antiga do navegador
+    const urlPeca = (c, a) => base + c.pasta + '/' + a.nome + '?v=' + a.kb;
+
     // só os arquivos que vão ao ar neste post
     function pecasDo(c, p) {
       const nomes = c.arquivos.map(a => a.nome);
       const por = re => c.arquivos.filter(a => re.test(a.nome));
-      if (p.arquivo) return c.arquivos.filter(a => a.nome === p.arquivo || a.nome === 'capa-9x16.png').sort((a, b) => (b.tipo === 'video') - (a.tipo === 'video'));
+      if (p.arquivo) return [p.arquivo, 'capa-9x16.png', ...(redeDe(p.conta) === 'tiktok' ? [] : ['capa-post-4x5.png'])].map(n => c.arquivos.find(a => a.nome === n)).filter(Boolean);
       if (redeDe(p.conta) === 'facebook' && /único/.test(p.peca) && nomes.includes('facebook.png')) return por(/^facebook\.png$/);
       const imagens = por(/^(carrossel-\d+|stories-\d+|post)\.png$/);
       return redeDe(p.conta) === 'facebook' ? imagens : imagens.concat(por(/^story\.png$/));
@@ -586,7 +589,7 @@
       const c = campanhas.find(x => x.pasta === p.pasta);
       const pecas = c ? pecasDo(c, p) : [];
       const img = pecas.find(a => a.tipo === 'imagem');
-      const capa = img ? base + c.pasta + '/' + img.nome : c ? capaUrl(c) : '';
+      const capa = img ? urlPeca(c, img) : c ? capaUrl(c) : '';
       const [classe, tipo] = tipoDo(p);
       const imagem = capa ? el('span', { class: 'thumb' + (p.arquivo ? ' video' : '') }, el('img', { src: capa, alt: p.arquivo ? 'Capa do vídeo' : 'Primeiro slide', loading: 'lazy' }), p.arquivo ? el('i', { text: '▶' }) : null)
         : el('span', { class: 'ico', text: p.arquivo ? '▶' : '▦' });
@@ -834,11 +837,11 @@
 
     /* ---------- detalhe ---------- */
     function previa(c, a) {
-      const url = base + c.pasta + '/' + a.nome;
+      const url = urlPeca(c, a);
       if (a.tipo === 'video') {
         // vertical com capa: mostra a capa e só carrega o vídeo no play
-        const capa = /vertical|9x16/.test(a.nome) && !/extra|lancamento/.test(a.nome) && c.arquivos.some(x => x.nome === 'capa-9x16.png');
-        return el('video', { src: capa ? url : url + '#t=1.5', controls: '', playsinline: '', preload: capa ? 'none' : 'metadata', ...(capa ? { poster: base + c.pasta + '/capa-9x16.png', style: 'aspect-ratio: 9 / 16' } : {}) });
+        const capa = /vertical|9x16/.test(a.nome) && !/extra|lancamento/.test(a.nome) && c.arquivos.find(x => x.nome === 'capa-9x16.png');
+        return el('video', { src: capa ? url : url + '#t=1.5', controls: '', playsinline: '', preload: capa ? 'none' : 'metadata', ...(capa ? { poster: urlPeca(c, capa), style: 'aspect-ratio: 9 / 16' } : {}) });
       }
       if (a.tipo === 'documento') return el('a', { class: 'pdf', href: url, target: '_blank', rel: 'noopener' }, el('b', { text: 'PDF' }), el('span', { text: 'Abrir o documento' }));
       if (a.tipo === 'lottie') {
@@ -850,7 +853,7 @@
     }
 
     function cardArquivo(c, a, rotulo) {
-      const url = base + c.pasta + '/' + a.nome;
+      const url = urlPeca(c, a);
       return el('div', { class: 'arquivo' }, el('div', { class: 'previa' }, previa(c, a)),
         el('div', { class: 'meta' }, el('span', { text: `${rotulo || a.nome} · ${tamanho(a.kb)}`, title: a.nome }), el('a', { href: url, download: a.nome, text: 'Baixar' })));
     }
@@ -874,7 +877,7 @@
       const pecas = pecasDo(c, p), l = legendaDo(c, p);
       const video = p.arquivo && pecas.some(a => a.nome === p.arquivo);
       const grade = el('div', { class: 'grade' });
-      pecas.forEach(a => grade.append(cardArquivo(c, a, video ? (a.tipo === 'video' ? 'Vídeo' : 'Capa') : '')));
+      pecas.forEach(a => grade.append(cardArquivo(c, a, video ? (a.tipo === 'video' ? 'Vídeo' : a.nome === 'capa-post-4x5.png' ? 'Capa do post' : pecas.length > 2 ? 'Capa do Reel' : 'Capa') : '')));
       const conta = agenda.contas.find(x => x.id === p.conta) || {};
       return el('section', { class: 'postar' },
         el('h3', { text: `O que postar · ${nomeDia(dataLocal(p.data))}, ${{ instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook' }[conta.rede]} ${conta.arroba}` }),
