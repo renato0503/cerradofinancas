@@ -3066,6 +3066,51 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-guiacademico-ga6-tcc-analise-mista",
+    "frente": "guiacademico",
+    "serie": "Comerciais em vídeo",
+    "capa": "capa-9x16.png",
+    "id": "GA6",
+    "titulo": "TCC: questionário e entrevista, um só problema",
+    "data": "2027-01-25",
+    "descricao": "Comercial GA6 em vídeo vertical 9:16, em 3D, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 25/01 no @guiacademico (comercial: reel + story); 25/01 no TikTok @guiacademico_mentor (tiktok: comercial); 26/01 no Facebook Guia Acadêmico (comercial: vídeo). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@guiacademico",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 140
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 6478
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "Questionário de um lado, entrevista do outro. Os dois respondem ao mesmo problema.\n\n1. Os números mostram quanto.\n2. As falas mostram o porquê.\n3. O método misto cruza os dois dados para explicar o resultado.\n\nQuando os dados convergem, a conclusão ganha força. Quando divergem, a diferença vira análise.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #TCC #Graduacao #MetodosMistos #Metodologia\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Questionário de um lado, entrevista do outro. O número mostra quanto, a fala mostra o porquê.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #TCC #Graduacao #MetodosMistos #Metodologia\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-guiacademico-ga6-tcc-analise-mista.zip",
+      "kb": 134
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -3870,6 +3915,51 @@
     "pacote": {
       "nome": "2026-12-comercial-tech-t6-compliance.zip",
       "kb": 1529
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-guiacademico-ga5-tcc-analise-qualitativa",
+    "frente": "guiacademico",
+    "serie": "Comerciais em vídeo",
+    "capa": "capa-9x16.png",
+    "id": "GA5",
+    "titulo": "TCC: as entrevistas estão prontas, e a análise?",
+    "data": "2027-01-18",
+    "descricao": "Comercial GA5 em vídeo vertical 9:16, em 3D, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 18/01 no @guiacademico (comercial: reel + story); 18/01 no TikTok @guiacademico_mentor (tiktok: comercial); 19/01 no Facebook Guia Acadêmico (comercial: vídeo). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@guiacademico",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 252
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 6663
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "As entrevistas do TCC estão prontas. Falta transformar as falas em análise.\n\n1. Cada trecho relevante recebe um código ligado ao seu objetivo.\n2. Os códigos se agrupam em categorias, com nome e definição.\n3. O capítulo reúne a categoria, a evidência da fala e a sua interpretação.\n\nAssim, a banca acompanha o caminho inteiro, da entrevista até a conclusão.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #TCC #Graduacao #AnaliseQualitativa #PesquisaQualitativa\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "As entrevistas estão prontas. Agora, cada trecho vira código, e cada código encontra a sua categoria.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #TCC #Graduacao #AnaliseQualitativa #PesquisaQualitativa\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-guiacademico-ga5-tcc-analise-qualitativa.zip",
+      "kb": 247
     }
   },
   {
@@ -9269,10 +9359,10 @@
     "id": "GA1",
     "titulo": "Mestrado e doutorado: análise quantitativa",
     "data": "2026-12-14",
-    "descricao": "Comercial GA1 do Guia Acadêmico: Reel de 63 s (video-vertical.mp4) e versão curta de 30 s para o story (story-vertical.mp4), com voz e legenda no vídeo.",
+    "descricao": "Comercial GA1 em vídeo vertical 9:16 (42 s), em 3D, com voz e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
       "Postar em 14/12 no Facebook Guia Acadêmico (comercial: vídeo); 14/12 no @guiacademico (comercial: reel + story); 15/12 no Facebook Guia Acadêmico (post: carrossel do comercial); 18/12 no @guiacademico (post: carrossel do comercial); 29/12 no TikTok @guiacademico_mentor (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "No Instagram, poste o video-vertical.mp4 como Reel e o story-vertical.mp4 como story no mesmo dia. No TikTok, poste o video-vertical.mp4 (a data está na Agenda).",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok."
     ],
     "conta": "@guiacademico",
@@ -9280,7 +9370,7 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 524
+        "kb": 465
       },
       {
         "nome": "carrossel-01.png",
@@ -9308,14 +9398,9 @@
         "kb": 248
       },
       {
-        "nome": "story-vertical.mp4",
-        "tipo": "video",
-        "kb": 5680
-      },
-      {
         "nome": "video-vertical.mp4",
         "tipo": "video",
-        "kb": 13219
+        "kb": 11553
       }
     ],
     "legendas": [
@@ -9337,7 +9422,7 @@
     ],
     "pacote": {
       "nome": "2026-12-comercial-guiacademico-ga1-analise-quantitativa.zip",
-      "kb": 1881
+      "kb": 1822
     }
   },
   {
@@ -10904,14 +10989,20 @@
     "data": "2026-11-26",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 15 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 26/11 no @guiacademico (carrossel + story); 01/12 no @guiacademico (reel: carrossel animado); 31/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 26/11 no @guiacademico (carrossel + story); 01/12 no @guiacademico (reel: carrossel animado); 02/02 no Facebook Guia Acadêmico (carrossel); 19/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 425
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -10951,6 +11042,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 72
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2325
       }
     ],
     "legendas": [
@@ -10968,11 +11064,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Como funciona a mentoria.\n\nUm processo em três etapas, com escopo claro, entregas parciais e sigilo sobre o seu tema e os seus dados. Você acompanha tudo pela Área do Aluno.\n\nO protocolo, passo a passo:\n• Diagnóstico: a sua necessidade e a viabilidade técnica\n• Proposta: escopo, cronograma de entregas e orçamento\n• Execução: acompanhamento com entregas parciais\n• Área do Aluno: arquivos e andamento do projeto\n\nNa prática: \"Mandar o arquivo e esperar a resposta.\" → \"Diagnóstico, proposta com cronograma e entregas parciais que você acompanha pela Área do Aluno.\"\nVocê sabe o que vai receber, quando e por quê.\n\nPara quem é:\n▸ Graduação: tCC, do projeto à banca\n▸ Especialização: artigo e trabalho final\n▸ Mestrado: dissertação e análises\n▸ Doutorado: tese, artigos e submissão\n\nComo o Guia Acadêmico ajuda:\n1. Diagnóstico da sua pesquisa\n2. Proposta personalizada\n3. Acompanhamento até a entrega\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nComece pelo diagnóstico. Agende o diagnóstico: guiacademico.com.br\n\n#Mentoria #OrientacaoAcademica #PosGraduacao #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Como funciona a mentoria.\n\nUm processo em três etapas, com escopo claro, entregas parciais e sigilo sobre o seu tema e os seus dados. Você acompanha tudo pela Área do Aluno.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Mentoria #OrientacaoAcademica #PosGraduacao #PesquisaCientifica\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-como-funciona.zip",
-      "kb": 376
+      "kb": 792
     }
   },
   {
@@ -11069,14 +11170,20 @@
     "data": "2026-11-24",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 14 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 24/11 no @guiacademico (carrossel + story); 30/11 no @guiacademico (reel: carrossel animado); 30/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 24/11 no @guiacademico (carrossel + story); 30/11 no @guiacademico (reel: carrossel animado); 01/02 no Facebook Guia Acadêmico (carrossel); 03/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 496
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -11116,6 +11223,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 71
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2423
       }
     ],
     "legendas": [
@@ -11133,11 +11245,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Pesquisa com pessoas passa pelo Comitê de Ética.\n\nEntrevistas, questionários e dados de participantes exigem, em regra, a aprovação de um Comitê de Ética em Pesquisa (CEP), pela Plataforma Brasil, antes da coleta.\n\nO que atrasa a aprovação:\n• Coletar dados antes do parecer\n• Termo de consentimento genérico\n• Cronograma sem o prazo de análise do CEP\n• Faltar a anuência da instituição da coleta\n\nNa prática: \"Aplicar o questionário na semana que vem e submeter ao comitê depois.\" → \"Submeter na Plataforma Brasil, receber o parecer de aprovação e só então começar a coleta.\"\nDado coletado antes da aprovação pode não ser aceito na pesquisa.\n\nO que a submissão envolve:\n▸ Normas: resoluções CNS 466/2012 e 510/2016\n▸ Plataforma Brasil: onde o projeto é submetido\n▸ TCLE: o termo de consentimento livre e esclarecido\n▸ Documentos: projeto, instrumentos, cronograma e anuências\n\nComo o Guia Acadêmico ajuda:\n1. Organizar a documentação\n2. Revisar o TCLE e os instrumentos\n3. Ajustar o cronograma à análise do comitê\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nColeta aprovada antes de começar. Agende o diagnóstico: guiacademico.com.br\n\n#ComiteDeEtica #PlataformaBrasil #EticaEmPesquisa #CEP #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Pesquisa com pessoas passa pelo Comitê de Ética.\n\nEntrevistas, questionários e dados de participantes exigem, em regra, a aprovação de um Comitê de Ética em Pesquisa (CEP), pela Plataforma Brasil, antes da coleta.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #ComiteDeEtica #PlataformaBrasil #EticaEmPesquisa #CEP\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-comite-de-etica.zip",
-      "kb": 395
+      "kb": 882
     }
   },
   {
@@ -11441,14 +11558,20 @@
     "data": "2026-11-22",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 13 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 22/11 no @guiacademico (carrossel + story); 29/11 no @guiacademico (reel: carrossel animado); 29/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 22/11 no @guiacademico (carrossel + story); 29/11 no @guiacademico (reel: carrossel animado); 06/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 31/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 443
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -11488,6 +11611,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 69
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2375
       }
     ],
     "legendas": [
@@ -11505,11 +11633,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "O TCC não atrasa no fim. Atrasa no começo.\n\nSem etapas e prazos curtos, o trabalho se acumula nas últimas semanas. Um cronograma realista divide a pesquisa em entregas que cabem na sua rotina.\n\nPor que o prazo escapa:\n• Só existe o prazo da entrega final\n• A coleta marcada para o último mês\n• Nenhuma folga para a revisão do orientador\n• Escrever tudo para revisar depois\n\nNa prática: \"Novembro: fazer o TCC.\" → \"Semana 1: problema e objetivos. Semana 2: dez artigos-chave fichados. Semana 3: instrumento de coleta.\"\nMeta semanal, pequena e verificável: dá para saber se o projeto está em dia.\n\nAs etapas de um cronograma:\n▸ Projeto: problema, objetivos e método\n▸ Referencial: leitura e fichamento\n▸ Coleta: com folga para imprevistos\n▸ Análise: e escrita dos resultados\n▸ Revisão: orientador, formatação e banca\n\nComo o Guia Acadêmico ajuda:\n1. Um cronograma realista feito com você\n2. Metas semanais e acompanhamento\n3. Ajustes conforme a sua rotina\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nEntregue no prazo, sem virar noites. Agende o diagnóstico: guiacademico.com.br\n\n#Cronograma #TCC #Produtividade #VidaAcademica #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "O TCC não atrasa no fim. Atrasa no começo.\n\nSem etapas e prazos curtos, o trabalho se acumula nas últimas semanas. Um cronograma realista divide a pesquisa em entregas que cabem na sua rotina.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Cronograma #TCC #Produtividade #VidaAcademica\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-cronograma.zip",
-      "kb": 383
+      "kb": 817
     }
   },
   {
@@ -11738,14 +11871,20 @@
     "data": "2026-11-20",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 12 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 20/11 no @guiacademico (carrossel + story); 28/11 no @guiacademico (reel: carrossel animado); 28/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 20/11 no @guiacademico (carrossel + story); 28/11 no @guiacademico (reel: carrossel animado); 22/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 30/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 460
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -11785,6 +11924,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 70
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2386
       }
     ],
     "legendas": [
@@ -11802,11 +11946,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Questionário bom se valida antes de aplicar.\n\nEscalas do tipo Likert medem o que não se vê, como satisfação ou confiança. Para isso, o instrumento precisa de validade e de confiabilidade.\n\nProblemas que invalidam respostas:\n• Perguntas com duas ideias ao mesmo tempo\n• Uma escala diferente em cada bloco\n• Nenhum teste piloto antes da coleta\n• Escala estrangeira traduzida sem adaptação\n\nNa prática: \"O atendimento foi rápido e educado?\" → \"1. O atendimento foi rápido.\n2. O atendente foi educado.\"\nCom duas ideias numa pergunta, ninguém sabe o que a resposta mede.\n\nComo validar o instrumento:\n▸ Validade de conteúdo: avaliação por especialistas\n▸ Confiabilidade: alfa de Cronbach e confiabilidade composta\n▸ Validade de construto: análise fatorial exploratória e confirmatória\n▸ Modelagem: sEM e PLS-SEM (SmartPLS)\n▸ Adaptação: tradução e retrotradução\n\nComo o Guia Acadêmico ajuda:\n1. Revisar as perguntas e a escala\n2. Planejar o piloto\n3. Rodar e interpretar a validação\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nMedir o que você quer medir. Agende o diagnóstico: guiacademico.com.br\n\n#Questionario #EscalaLikert #SmartPLS #Psicometria #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Questionário bom se valida antes de aplicar.\n\nEscalas do tipo Likert medem o que não se vê, como satisfação ou confiança. Para isso, o instrumento precisa de validade e de confiabilidade.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Questionario #EscalaLikert #SmartPLS #Psicometria\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-questionario.zip",
-      "kb": 390
+      "kb": 842
     }
   },
   {
@@ -12266,14 +12415,20 @@
     "data": "2026-11-18",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 11 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 18/11 no @guiacademico (carrossel + story); 27/11 no @guiacademico (reel: carrossel animado); 27/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/11 no @guiacademico (carrossel + story); 27/11 no @guiacademico (reel: carrossel animado); 27/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 29/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 480
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -12313,6 +12468,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 70
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2435
       }
     ],
     "legendas": [
@@ -12330,11 +12490,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Quantas pessoas precisam responder?\n\nO tamanho da amostra depende da população, da margem de erro, do nível de confiança e da análise prevista. “Quanto mais, melhor” não é critério.\n\nComo a amostra costuma ser definida:\n• Um número que “parece bastante”\n• Sem prever a taxa de resposta\n• Conveniência tratada como representativa\n• Cálculo feito depois da coleta\n\nNa prática: \"Aplicamos o questionário a 50 alunos.\" → \"Com população de 1.200 alunos, 95% de confiança e 5% de margem de erro, a amostra mínima é de 292 respondentes.\"\nCom a conta declarada, a banca discute o método, não o número.\n\nO que entra no cálculo:\n▸ População: quantas pessoas existem no grupo estudado\n▸ Nível de confiança: em geral, 95%\n▸ Margem de erro: quanto o resultado pode variar\n▸ Análise prevista: cada teste ou modelo pede um tamanho\n▸ Ferramentas: g*Power, R e fórmulas declaradas\n\nComo o Guia Acadêmico ajuda:\n1. Calcular a amostra com você\n2. Justificar o cálculo no texto\n3. Planejar a coleta com folga para não respostas\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nAmostra justificada, não chutada. Agende o diagnóstico: guiacademico.com.br\n\n#Amostragem #Estatistica #Metodologia #Questionario #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Quantas pessoas precisam responder?\n\nO tamanho da amostra depende da população, da margem de erro, do nível de confiança e da análise prevista. “Quanto mais, melhor” não é critério.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Amostragem #Estatistica #Metodologia #Questionario\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-tamanho-da-amostra.zip",
-      "kb": 398
+      "kb": 869
     }
   },
   {
@@ -12569,14 +12734,20 @@
     "data": "2026-11-16",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 10 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 16/11 no @guiacademico (carrossel + story); 25/11 no @guiacademico (reel: carrossel animado); 26/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 16/11 no @guiacademico (carrossel + story); 25/11 no @guiacademico (reel: carrossel animado); 28/01 no Facebook Guia Acadêmico (carrossel); 29/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 475
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -12616,6 +12787,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 70
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2479
       }
     ],
     "legendas": [
@@ -12633,11 +12809,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Revisão sistemática tem protocolo.\n\nDiferente da revisão narrativa, a sistemática define antes a pergunta, as bases, os termos de busca e os critérios de inclusão, e qualquer pessoa consegue refazer a busca.\n\nQuando ainda não é sistemática:\n• Busca só no Google Acadêmico\n• Critérios de inclusão definidos depois\n• Nenhum registro do que saiu em cada etapa\n• Uma revisão narrativa com outro nome\n\nNa prática: \"Foram encontrados vários artigos sobre o tema.\" → \"A busca em três bases retornou 412 registros; após a triagem, 27 estudos foram incluídos (fluxograma PRISMA).\"\nCada número do fluxograma pode ser conferido por quem lê.\n\nEtapas da revisão:\n▸ Protocolo: pergunta, bases, termos e critérios\n▸ Registro: pROSPERO, quando a área pede\n▸ Relato: diretriz PRISMA e fluxograma\n▸ Síntese: narrativa ou meta-análise\n▸ Mapeamento: vOSviewer: redes de autores e termos\n\nComo o Guia Acadêmico ajuda:\n1. Montar o protocolo e as buscas\n2. Organizar a triagem dos estudos\n3. Revisar o relato pelo PRISMA\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nUma busca que qualquer um refaz. Agende o diagnóstico: guiacademico.com.br\n\n#RevisaoSistematica #PRISMA #MetaAnalise #RevisaoDeLiteratura #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Revisão sistemática tem protocolo.\n\nDiferente da revisão narrativa, a sistemática define antes a pergunta, as bases, os termos de busca e os critérios de inclusão, e qualquer pessoa consegue refazer a busca.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #RevisaoSistematica #PRISMA #MetaAnalise #RevisaoDeLiteratura\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-revisao-sistematica.zip",
-      "kb": 399
+      "kb": 865
     }
   },
   {
@@ -13001,14 +13182,20 @@
     "data": "2026-11-14",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 9 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 14/11 no @guiacademico (carrossel + story); 23/11 no @guiacademico (reel: carrossel animado); 25/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/11 no @guiacademico (carrossel + story); 23/11 no @guiacademico (reel: carrossel animado); 27/01 no Facebook Guia Acadêmico (carrossel); 12/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 409
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -13048,6 +13235,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 66
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2247
       }
     ],
     "legendas": [
@@ -13065,11 +13257,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Ter orientação não é plágio.\n\nExiste uma diferença clara entre coautoria indevida e mentoria ética. O Guia Acadêmico orienta, ensina, analisa e revisa: o autor da pesquisa é você.\n\nO que o Guia faz:\n• Orientação metodológica\n• Capacitação técnica nas ferramentas\n• Análise de dados com script comentado\n• Revisão estrutural e de formatação\n\nNa prática: \"Escrever o trabalho para você entregar como seu.\" → \"Orientar, ensinar e revisar, para que você escreva e defenda o próprio trabalho.\"\nVocê é o autor; nós somos o suporte técnico para garantir o rigor científico.\n\nSigilo e autoria:\n▸ Acordo de sigilo: nDA digital sobre o tema e os dados\n▸ LGPD: dados tratados conforme a lei\n▸ Autoria: o trabalho é seu, do começo ao fim\n\nComo o Guia Acadêmico ajuda:\n1. Diagnóstico do que você precisa aprender\n2. Sessões técnicas e revisões\n3. Sigilo sobre o seu tema e os seus dados\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nVocê é o autor. A gente orienta. Agende o diagnóstico: guiacademico.com.br\n\n#EticaEmPesquisa #IntegridadeAcademica #Mentoria #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Ter orientação não é plágio.\n\nExiste uma diferença clara entre coautoria indevida e mentoria ética. O Guia Acadêmico orienta, ensina, analisa e revisa: o autor da pesquisa é você.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #EticaEmPesquisa #IntegridadeAcademica #Mentoria #PesquisaCientifica\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-etica.zip",
-      "kb": 360
+      "kb": 761
     }
   },
   {
@@ -13452,14 +13649,20 @@
     "data": "2026-11-12",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 8 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 12/11 no @guiacademico (carrossel + story); 21/11 no @guiacademico (reel: carrossel animado); 24/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 12/11 no @guiacademico (carrossel + story); 21/11 no @guiacademico (reel: carrossel animado); 20/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 25/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 412
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -13499,6 +13702,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 68
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2323
       }
     ],
     "legendas": [
@@ -13516,11 +13724,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Na banca, quem defende é você.\n\nPreparar a defesa é treinar a explicação do método e dos resultados, antecipar as perguntas e montar slides que sustentam o argumento.\n\nO que complica a defesa:\n• Slides com parágrafos inteiros\n• Não saber explicar a escolha do método\n• Resultados longe da pergunta de pesquisa\n• Ser surpreendido por limitações óbvias\n\nNa prática: \"Tabela com 40 linhas e todos os coeficientes do modelo.\" → \"“H1: efeito positivo e pequeno”, com um gráfico desse único resultado.\"\nA tabela completa fica no texto; o slide mostra o achado.\n\nRoteiro de uma defesa:\n▸ Problema e objetivo: em um ou dois slides\n▸ Método: por que este, e não outro\n▸ Resultados: um achado por slide\n▸ Limitações: antes que a banca aponte\n▸ Contribuição: o que muda com a sua pesquisa\n\nComo o Guia Acadêmico ajuda:\n1. Revisão dos slides\n2. Simulação de banca com perguntas\n3. Treino da explicação do método\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nChegue à banca seguro do que fez. Agende o diagnóstico: guiacademico.com.br\n\n#Defesa #Banca #Dissertacao #Tese #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Na banca, quem defende é você.\n\nPreparar a defesa é treinar a explicação do método e dos resultados, antecipar as perguntas e montar slides que sustentam o argumento.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Defesa #Banca #Dissertacao #Tese\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-banca.zip",
-      "kb": 369
+      "kb": 772
     }
   },
   {
@@ -13860,14 +14073,20 @@
     "data": "2026-11-10",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 7 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 10/11 no @guiacademico (carrossel + story); 19/11 no @guiacademico (reel: carrossel animado); 23/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 10/11 no @guiacademico (carrossel + story); 19/11 no @guiacademico (reel: carrossel animado); 08/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 24/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 425
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -13907,6 +14126,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 69
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2406
       }
     ],
     "legendas": [
@@ -13924,11 +14148,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Formatação errada rouba a atenção do conteúdo.\n\nCitação fora da norma, sumário digitado à mão, referência incompleta: a banca nota antes de chegar ao seu argumento.\n\nO que a banca nota primeiro:\n• Sumário digitado à mão\n• Citação longa sem recuo\n• Referências incompletas ou fora de ordem\n• Figuras sem número e sem fonte\n\nNa prática: \"Silva – Metodologia científica, editora X\" → \"SOBRENOME, Nome. Título: subtítulo. 2. ed. Cidade: Editora, ano.\"\nA NBR 6023 define a ordem e a pontuação de cada elemento da referência.\n\nNormas e entregas:\n▸ ABNT: nBR 14724, 6023 e 10520\n▸ Outras normas: aPA, Vancouver e as regras de cada periódico\n▸ Automação: sumário, listas e numeração automáticos\n▸ Tradução técnica: inglês e português\n\nComo o Guia Acadêmico ajuda:\n1. Revisão da formatação do trabalho inteiro\n2. Modelo do documento com estilos prontos\n3. Ensinar a manter tudo automático\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nForma certa, conteúdo em destaque. Agende o diagnóstico: guiacademico.com.br\n\n#ABNT #NormasABNT #Formatacao #TCC #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Formatação errada rouba a atenção do conteúdo.\n\nCitação fora da norma, sumário digitado à mão, referência incompleta: a banca nota antes de chegar ao seu argumento.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #ABNT #NormasABNT #Formatacao #TCC\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-abnt.zip",
-      "kb": 385
+      "kb": 801
     }
   },
   {
@@ -14328,14 +14557,20 @@
     "data": "2026-11-08",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 6 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 08/11 no @guiacademico (carrossel + story); 17/11 no @guiacademico (reel: carrossel animado); 22/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 08/11 no @guiacademico (carrossel + story); 17/11 no @guiacademico (reel: carrossel animado); 13/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 23/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 455
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -14375,6 +14610,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 70
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2469
       }
     ],
     "legendas": [
@@ -14392,11 +14632,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "A IA inventa referências. Quem assina é você.\n\nModelos de linguagem ajudam a ler, organizar e revisar, mas podem criar citações que não existem. Usar IA na pesquisa exige método e conferência.\n\nUsos que comprometem a pesquisa:\n• Citar referências do chatbot sem conferir\n• Entregar texto gerado como se fosse seu\n• Subir dados sigilosos em serviços abertos\n• Não declarar o uso quando a instituição exige\n\nNa prática: \"Escreva a minha revisão de literatura sobre evasão escolar.\" → \"Organize os achados destes 20 artigos que eu selecionei por método, amostra e resultado, indicando a página de cada trecho.\"\nA IA trabalha sobre as suas fontes, e você confere cada trecho.\n\nIA a serviço da pesquisa:\n▸ Revisão de literatura: triagem e organização de PDFs\n▸ Extração: achados, métodos e amostras de um corpus\n▸ NLP: topic modeling, classificação e sentimento\n▸ Ferramentas: spaCy, Hugging Face e Gensim\n\nComo o Guia Acadêmico ajuda:\n1. Mentoria prática de IA acadêmica\n2. Fluxos com fonte e página conferíveis\n3. Uso alinhado às regras da sua instituição\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nIA como ferramenta, não como autora. Agende o diagnóstico: guiacademico.com.br\n\n#IAAcademica #InteligenciaArtificial #RevisaoDeLiteratura #EticaEmPesquisa #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "A IA inventa referências. Quem assina é você.\n\nModelos de linguagem ajudam a ler, organizar e revisar, mas podem criar citações que não existem. Usar IA na pesquisa exige método e conferência.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #IAAcademica #InteligenciaArtificial #RevisaoDeLiteratura #EticaEmPesquisa\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-ia-academica.zip",
-      "kb": 395
+      "kb": 840
     }
   },
   {
@@ -14837,14 +15082,20 @@
     "data": "2026-11-05",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 5 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 05/11 no @guiacademico (carrossel + story); 15/11 no @guiacademico (reel: carrossel animado); 21/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 05/11 no @guiacademico (carrossel + story); 15/11 no @guiacademico (reel: carrossel animado); 22/01 no Facebook Guia Acadêmico (carrossel); 10/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 486
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -14884,6 +15135,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 69
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2479
       }
     ],
     "legendas": [
@@ -14901,11 +15157,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Os seus dados já estão na internet.\n\nDiários oficiais, portais de transparência, bases da CAPES e da SciELO: muita pesquisa depende de dados públicos que ninguém quer copiar à mão, página por página.\n\nQuando a coleta trava a pesquisa:\n• Copiar e colar centenas de páginas\n• Planilhas com formatos misturados\n• Uma coleta que ninguém consegue refazer\n• Desistir do tema por falta de dados\n\nNa prática: \"Copiar edital por edital do diário oficial, durante meses.\" → \"Um script coleta, padroniza e salva os editais; a coleta pode ser refeita e conferida pela banca.\"\nO código entra no método: qualquer pessoa consegue reproduzir a base.\n\nDa fonte ao dataset:\n▸ Fontes: portais acadêmicos, diários oficiais e bases do governo\n▸ Coleta: aPIs, JSON, XML e páginas HTML\n▸ Tratamento: limpeza e padronização da base\n▸ Ferramentas: python: Requests, BeautifulSoup, Scrapy, Playwright\n\nComo o Guia Acadêmico ajuda:\n1. Definir a fonte e o que coletar\n2. Script documentado e base limpa\n3. Ensinar você a rodar a coleta de novo\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nDados públicos, coleta reprodutível. Agende o diagnóstico: guiacademico.com.br\n\n#WebScraping #Python #DadosAbertos #CienciaDeDados #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Os seus dados já estão na internet.\n\nDiários oficiais, portais de transparência, bases da CAPES e da SciELO: muita pesquisa depende de dados públicos que ninguém quer copiar à mão, página por página.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #WebScraping #Python #DadosAbertos #CienciaDeDados\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-web-scraping.zip",
-      "kb": 405
+      "kb": 882
     }
   },
   {
@@ -14980,14 +15241,20 @@
     "data": "2026-11-04",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 4 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 04/11 no @guiacademico (carrossel + story); 13/11 no @guiacademico (reel: carrossel animado); 20/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 04/11 no @guiacademico (carrossel + story); 13/11 no @guiacademico (reel: carrossel animado); 21/01 no Facebook Guia Acadêmico (carrossel); 05/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 449
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -15027,6 +15294,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 70
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2480
       }
     ],
     "legendas": [
@@ -15044,11 +15316,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Entrevista transcrita ainda não é análise.\n\nPesquisa qualitativa tem método: categorias, codificação e critérios de validade. Sem isso, o capítulo de resultados vira uma colagem de falas.\n\nOnde a análise se perde:\n• Falas citadas sem categorias que as organizem\n• O método não declarado no texto\n• Codificação sem um livro de códigos\n• Uma única fonte, sem triangulação\n\nNa prática: \"Os entrevistados disseram que gostam do programa.\" → \"Na categoria “percepção de utilidade”, 9 das 12 falas associam o programa à redução de retrabalho (E3, E7, E11).\"\nA fala vira evidência quando entra numa categoria e pode ser rastreada.\n\nMétodos e ferramentas:\n▸ Análise de conteúdo: bardin: pré-análise, exploração e tratamento\n▸ Grounded theory: codificação aberta, axial e seletiva\n▸ Delineamentos: fenomenologia, estudo de caso, análise do discurso\n▸ Software: iRAMUTEQ, NVivo, Atlas.ti e MAXQDA\n\nComo o Guia Acadêmico ajuda:\n1. Montar o livro de códigos com você\n2. Rodar e interpretar no software\n3. Revisar a validade: triangulação e validação por pares\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nDas falas às categorias. Agende o diagnóstico: guiacademico.com.br\n\n#PesquisaQualitativa #Bardin #NVivo #IRAMUTEQ #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Entrevista transcrita ainda não é análise.\n\nPesquisa qualitativa tem método: categorias, codificação e critérios de validade. Sem isso, o capítulo de resultados vira uma colagem de falas.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #PesquisaQualitativa #Bardin #NVivo #IRAMUTEQ\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-qualitativa.zip",
-      "kb": 396
+      "kb": 837
     }
   },
   {
@@ -15298,7 +15575,7 @@
     "data": "2026-11-03",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 3 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 03/11 no @guiacademico (carrossel + story); 11/11 no @guiacademico (reel: carrossel animado); 19/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 03/11 no @guiacademico (carrossel + story); 11/11 no @guiacademico (reel: carrossel animado); 20/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -15545,14 +15822,20 @@
     "data": "2026-11-02",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 2 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 02/11 no @guiacademico (carrossel + story); 09/11 no @guiacademico (reel: carrossel animado); 18/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 02/11 no @guiacademico (carrossel + story); 09/11 no @guiacademico (reel: carrossel animado); 15/01 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha); 18/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 472
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -15592,6 +15875,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 68
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2512
       }
     ],
     "legendas": [
@@ -15609,11 +15897,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Tema não é problema de pesquisa.\n\nBoa parte dos projetos trava no primeiro passo: um assunto amplo, sem pergunta e sem recorte. Veja como transformar o tema numa pergunta que os dados conseguem responder.\n\nSinais de que ainda é só um tema:\n• Cabe em qualquer lugar e em qualquer época\n• Não dá para responder com dados\n• Os objetivos repetem o título\n• A justificativa fala só da importância do assunto\n\nNa prática: \"O impacto da tecnologia nas empresas.\" → \"A adoção de um sistema de gestão (ERP) reduziu o prazo do fechamento contábil em pequenas empresas de Mato Grosso entre 2020 e 2025?\"\nObjeto, população, lugar e tempo definidos: agora dá para responder com dados.\n\nDo tema ao projeto:\n▸ Tema: o assunto amplo\n▸ Problema: a pergunta que a pesquisa responde\n▸ Objetivo geral: o que será feito para responder\n▸ Objetivos específicos: as etapas, com verbos de ação\n▸ Justificativa: por que a resposta importa, e para quem\n\nComo o Guia Acadêmico ajuda:\n1. Lapidar a pergunta junto com você\n2. Alinhar objetivos, método e dados\n3. Revisar a coerência do projeto antes da qualificação\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nUma boa pergunta é metade da pesquisa. Agende o diagnóstico: guiacademico.com.br\n\n#ProjetoDePesquisa #ProblemaDePesquisa #Metodologia #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Tema não é problema de pesquisa.\n\nBoa parte dos projetos trava no primeiro passo: um assunto amplo, sem pergunta e sem recorte. Veja como transformar o tema numa pergunta que os dados conseguem responder.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #ProjetoDePesquisa #ProblemaDePesquisa #Metodologia #PesquisaCientifica\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-problema-de-pesquisa.zip",
-      "kb": 401
+      "kb": 864
     }
   },
   {
@@ -15743,14 +16036,20 @@
     "data": "2026-11-01",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 1 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 01/11 no @guiacademico (carrossel + story); 06/11 no @guiacademico (reel: carrossel animado); 17/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 01/11 no @guiacademico (carrossel + story); 06/11 no @guiacademico (reel: carrossel animado); 17/01 no Facebook Guia Acadêmico (carrossel); 17/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
-      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários."
+      "Legendas prontas abaixo. Nada de preço nem dos números do site nas respostas aos comentários.",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 496
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -15790,6 +16089,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 71
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2509
       }
     ],
     "legendas": [
@@ -15807,11 +16111,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Sua pesquisa precisa de um mentor, não de um atalho.\n\nOrientação metodológica e análise de dados para quem está no TCC, na especialização, no mestrado ou no doutorado. Você escreve; a gente orienta, ensina e revisa.\n\nOnde a pesquisa costuma travar:\n• Um problema de pesquisa amplo demais\n• O método escolhido depois da coleta\n• Dados que ninguém sabe analisar\n• A formatação deixada para a última semana\n\nNa prática: \"Quero pesquisar sobre IA na educação.\" → \"Como professores do ensino médio da rede pública usam IA generativa no planejamento das aulas?\"\nUm tema vira pesquisa quando ganha recorte: quem, onde e o quê.\n\nAs frentes do Guia:\n▸ Orientação metodológica: do problema ao delineamento quali, quanti ou misto\n▸ Análise estatística: sTATA, R, Python e SPSS\n▸ Análise qualitativa: iRAMUTEQ, NVivo e Atlas.ti\n▸ Mineração de dados: raspagem de bases públicas\n▸ IA acadêmica: uso ético de modelos de linguagem\n▸ Formatação e submissão: aBNT, APA, Vancouver e periódicos\n\nComo o Guia Acadêmico ajuda:\n1. Diagnóstico da sua pesquisa\n2. Proposta com escopo e cronograma\n3. Acompanhamento com entregas parciais e revisões\n\nNão executamos trabalhos por terceiros: atuamos em orientação metodológica, capacitação técnica, análise de dados e revisão. O autor da pesquisa é você.\n\nPesquisa com rigor, do projeto à banca. Agende o diagnóstico: guiacademico.com.br\n\n#OrientacaoAcademica #Metodologia #AnaliseDeDados #GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Sua pesquisa precisa de um mentor, não de um atalho.\n\nOrientação metodológica e análise de dados para quem está no TCC, na especialização, no mestrado ou no doutorado. Você escreve; a gente orienta, ensina e revisa.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #OrientacaoAcademica #Metodologia #AnaliseDeDados #PesquisaCientifica\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-guiacademico-lancamento.zip",
-      "kb": 406
+      "kb": 893
     }
   },
   {
@@ -16082,14 +16391,20 @@
     "data": "2026-10-31",
     "descricao": "Post de apresentação do Guia Acadêmico (\"Prazer, Guia Acadêmico\"), para fixar no topo do perfil @guiacademico.",
     "orientacoes": [
-      "Postar em 31/10 no @guiacademico (apresentação: carrossel + story (fixar no perfil)); 07/11 no @guiacademico (reel: apresentação animada); 15/01 no Facebook Guia Acadêmico (apresentação: carrossel (fixar no perfil)). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 31/10 no @guiacademico (apresentação: carrossel + story (fixar no perfil)); 07/11 no @guiacademico (reel: apresentação animada); 15/01 no Facebook Guia Acadêmico (apresentação: carrossel (fixar no perfil)); 24/02 no TikTok @guiacademico_mentor (tiktok: carrossel animado com trilha). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "É o primeiro post do @guiacademico: fixar no topo do perfil.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: carrossel-01 a 06, na ordem. No LinkedIn, os PNGs como documento.",
-      "Story: também vale guardar nos destaques como \"Quem somos\"."
+      "Story: também vale guardar nos destaques como \"Quem somos\".",
+      "O video-tiktok.mp4 (9:16, com trilha) é só do TikTok, com a capa-9x16.png e a legenda do TikTok."
     ],
     "conta": "@guiacademico",
     "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 374
+      },
       {
         "nome": "carrossel-01.png",
         "tipo": "imagem",
@@ -16129,6 +16444,11 @@
         "nome": "story.png",
         "tipo": "imagem",
         "kb": 67
+      },
+      {
+        "nome": "video-tiktok.mp4",
+        "tipo": "video",
+        "kb": 2536
       }
     ],
     "legendas": [
@@ -16146,11 +16466,16 @@
         "rede": "LinkedIn",
         "arquivo": "legenda-linkedin.txt",
         "texto": "Prazer, Guia Acadêmico.\n\nConsultoria acadêmica de orientação metodológica e análise de dados, do projeto à banca, para graduação, especialização, mestrado e doutorado. À frente, o Prof. Renato Rosa: mestre em Contabilidade (UFPR), doutorando em algoritmos e compliance e bolsista ICTI / Itaú Unibanco em Dados e Machine Learning.\n\nProtocolo: diagnóstico, proposta com cronograma e acompanhamento com entregas parciais, com sigilo e conformidade com a LGPD. Não executamos trabalhos por terceiros: o autor da pesquisa é o aluno.\n\nguiacademico.com.br\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Prazer, Guia Acadêmico.\n\nConsultoria acadêmica de orientação metodológica e análise de dados para quem está no TCC, na especialização, no mestrado ou no doutorado, com o Prof. Renato Rosa (mestre em Contabilidade pela UFPR e doutorando).\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #PesquisaCientifica #Mestrado #Doutorado #TCC\n"
       }
     ],
     "pacote": {
       "nome": "2026-11-apresentacao-guiacademico.zip",
-      "kb": 448
+      "kb": 812
     }
   },
   {

@@ -100,6 +100,13 @@ TIKTOK_IDS = {t["id"] for t in TIKTOKS}
 # os vídeos que já tinham saído só no Instagram entram um por dia na ter, qui e sáb, até acabarem.
 TIKTOK_DESDE = date(2026, 12, 28)
 DIAS_ESTREIA = {1, 3, 5}
+# Carrosséis animados do Guia em 9:16 com trilha (video-tiktok.mp4), só no TikTok, enquanto não há vídeo novo (23/12):
+# na qua e na sex, ao lado do comercial da segunda. A ordem começa pelos temas que mais interessam a quem está no TCC.
+TIKTOK_ANIMADO = "video-tiktok.mp4"
+TIKTOK_ANIMADO_DESDE = date(2027, 1, 6)
+ORDEM_ANIMADOS = ["cronograma", "abnt", "ia-academica", "problema-de-pesquisa", "banca", "questionario", "tamanho-da-amostra",
+                  "revisao-sistematica", "comite-de-etica", "qualitativa", "web-scraping", "etica", "lancamento",
+                  "como-funciona", "apresentacao-guiacademico"]
 FACEBOOK = dict(id="facebook-guiacademico", nome="Facebook Guia Acadêmico", arroba="Guia Acadêmico", cor="#1877f2",
                 rede="facebook", frentes=["guiacademico"])
 EXTRAS = {t["id"] for t in TIKTOKS} | {FACEBOOK["id"]}
@@ -117,7 +124,7 @@ ORDEM_VIDEOS = {
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
                    "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],
-    "guiacademico": ["GA1", "chamada-guiacademico", "GA2", "GA4", "GA3"],
+    "guiacademico": ["GA1", "chamada-guiacademico", "GA2", "GA4", "GA3", "GA5", "GA6"],
 }
 # contas com poucos vídeos: distância mínima, em dias, entre um vídeo e outro (nos outros dias saem dois carrosséis)
 ESPACO_VIDEO = {"cerraai": 4, "guiacademico": 7}
@@ -132,7 +139,8 @@ CARROSSEL_DIA = {"CA1": date(2026, 12, 23), "CA4": date(2026, 12, 28), "CA2": da
 # Facebook: comerciais que chegaram com a agenda andando entram num dia certo, sem mudar o que já saiu.
 # id: (dia do vídeo, dia do carrossel), em geral um dia e cinco dias depois do Instagram
 FACEBOOK_NOVOS = {"GA2": (date(2026, 12, 29), date(2027, 1, 2)), "GA4": (date(2027, 1, 5), date(2027, 1, 9)),
-                  "GA3": (date(2027, 1, 12), date(2027, 1, 16))}
+                  "GA3": (date(2027, 1, 12), date(2027, 1, 16)),
+                  "GA5": (date(2027, 1, 19), None), "GA6": (date(2027, 1, 26), None)}  # sem carrossel ainda
 # não repetir: o carrossel antigo do IA na Farma fala com donos de farmácia, e o curso é para propagandistas (12/12)
 # nem o C10, que fala da virada de dezembro para janeiro
 NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-proposta-na-virada"}
@@ -450,7 +458,7 @@ def main():
          if p["arquivo"] != ANIMADO and p["pasta"] not in so_video]
     novos_fb = {c["id"]: c for c in com_ig["guiacademico"] if c["id"] in FACEBOOK_NOVOS}
     encaixes = sorted([(FACEBOOK_NOVOS[k][0], fb_video(c)) for k, c in novos_fb.items()] +
-                      [(FACEBOOK_NOVOS[k][1], post(c, PECA_POST)) for k, c in novos_fb.items()], key=lambda x: x[0])
+                      [(FACEBOOK_NOVOS[k][1], post(c, PECA_POST)) for k, c in novos_fb.items() if FACEBOOK_NOVOS[k][1]], key=lambda x: x[0])
     for d, p in encaixes:  # um post por dia: a posição na fila é o número de dias desde o começo
         fb_fila.insert((d - RITMO_DESDE).days, p)
     facebook = []
@@ -481,6 +489,13 @@ def main():
                 d += timedelta(days=1)
             posts.append({**p, "data": d.isoformat()})
             d += timedelta(days=1)
+    animados = [c for c in campanhas() if TIKTOK_ANIMADO in c["arquivos"]]
+    d = TIKTOK_ANIMADO_DESDE
+    for c in sorted(animados, key=lambda c: next(i for i, s in enumerate(ORDEM_ANIMADOS) if c["pasta"].endswith("-" + s))):
+        while d.weekday() not in {2, 4}:
+            d += timedelta(days=1)
+        posts.append({**post(c, "TikTok: carrossel animado com trilha", TIKTOK_ANIMADO), "data": d.isoformat(), "conta": tt_de[conta_de(c["frente"])]})
+        d += timedelta(days=1)
     for t in TIKTOKS:
         novos_ate[t["id"]] = max((p["data"] for p in posts if p["conta"] == t["id"]), default=None)
     # datas comemorativas: no dia fixo (domingo inclusive), além dos posts normais da conta
@@ -523,6 +538,7 @@ def main():
             "dias": {c["id"]: sorted(TODOS_OS_DIAS if c["id"] == FACEBOOK["id"] else
                                      DIAS_INSTAGRAM | DIAS_ESTREIA if c["id"] in TIKTOK_IDS else DIAS_INSTAGRAM) for c in contas},
             "texto": {c["id"]: ("1 post por dia" if c["id"] == FACEBOOK["id"] else
+                                "o comercial na seg e, na qua e na sex, um tema animado com trilha" if c["id"] == "tiktok-guiacademico" else
                                 "o vídeo do Reel, no mesmo dia, e um da estreia na ter, qui e sáb" if c["id"] in TIKTOK_IDS else
                                 "vídeo + carrossel seg, qua e sex") for c in contas},
         },
