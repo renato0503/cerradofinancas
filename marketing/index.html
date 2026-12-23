@@ -878,13 +878,14 @@
     }
 
     // o Instagram abre o post quadrado: sem escolher 3:4, a arte sai cortada em cima e embaixo
-    function passosFeed(n) {
+    function passosFeed(n, story) {
       const li = (...x) => el('li', {}, ...x), b = t => el('strong', { text: t });
       return el('div', { class: 'passos-feed' }, el('p', { class: 'pf-titulo', text: 'Para a imagem não sair cortada' }), el('ol', {},
         li('No aplicativo do Instagram, toque em ', b('+'), ' e em ', b('Post'), '.'),
         li(n > 1 ? `Selecione as ${n} imagens na ordem dos números.` : 'Selecione a imagem.'),
         li('Toque no ', b('ícone de formato'), ', no canto da prévia, e escolha ', b('3:4'), '. O Instagram começa no quadrado.'),
-        li('Confira se o rodapé com a marca aparece na prévia. Se aparecer, avance.')));
+        li('Confira se o rodapé com a marca aparece na prévia. Se aparecer, avance.'),
+        story ? li('O ', b('story.png'), ' não entra neste post: ele vai separado, nos Stories.') : null));
     }
     function quadroPostar(c, p) {
       const pecas = pecasDo(c, p), l = legendaDo(c, p);
@@ -894,7 +895,7 @@
       const conta = agenda.contas.find(x => x.id === p.conta) || {};
       return el('section', { class: 'postar' },
         el('h3', { text: `O que postar · ${nomeDia(dataLocal(p.data))}, ${{ instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook' }[conta.rede]} ${conta.arroba}` }),
-        !video && conta.rede === 'instagram' && pecas.some(a => a.tipo === 'imagem') ? passosFeed(pecas.filter(a => a.tipo === 'imagem').length) : null,
+        !video && conta.rede === 'instagram' && pecas.some(a => /^(carrossel|post)/.test(a.nome)) ? passosFeed(pecas.filter(a => /^(carrossel|post)/.test(a.nome)).length, pecas.some(a => a.nome === 'story.png')) : null,
         grade, l ? cardLegenda(l, 'Texto da postagem') : null);
     }
 
