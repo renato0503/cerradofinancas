@@ -972,44 +972,6 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-contabilidade",
-    "frente": "contabilidade",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Imposto em dia. E a gestão?",
-    "data": "2027-03-03",
-    "descricao": "Agende um diagnóstico.",
-    "orientacoes": [
-      "Postar em 03/03 no @cerradofinancas (chamada de 15 s: reel + story); 03/03 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 433
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1456
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Imposto em dia. E a gestão?\n\nAbertura de CNPJ, tributos, folha e eSocial no mesmo lugar, 100% digital — do MEI à média empresa.\nBPO financeiro, controladoria e dashboards para os números virarem decisão.\n\nAgende um diagnóstico no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/contabilidade\n\n#Contabilidade #ContabilidadeDigital #MEI #SimplesNacional #BPOFinanceiro #Controladoria #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-contabilidade.zip",
-      "kb": 433
-    }
-  },
-  {
     "pasta": "2026-11-credito-consorcio",
     "frente": "credito",
     "serie": "Produto a produto",
@@ -1080,15 +1042,15 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-tech",
-    "frente": "tech",
+    "pasta": "2026-11-chamada-contabilidade",
+    "frente": "contabilidade",
     "serie": "Chamada 15s",
     "capa": "capa-9x16.png",
-    "titulo": "Quantas planilhas ainda seguram o seu processo?",
-    "data": "2027-03-01",
-    "descricao": "Conte o seu processo.",
+    "titulo": "Imposto em dia. E a gestão?",
+    "data": "2027-03-03",
+    "descricao": "Agende um diagnóstico.",
     "orientacoes": [
-      "Postar em 01/03 no @cerradofinancas (chamada de 15 s: reel + story); 01/03 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 03/03 no @cerradofinancas (chamada de 15 s: reel + story); 03/03 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo mudo: o texto na tela é a mensagem.",
       "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
@@ -1097,24 +1059,24 @@
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 400
+        "kb": 433
       },
       {
         "nome": "video-9x16.mp4",
         "tipo": "video",
-        "kb": 1282
+        "kb": 1456
       }
     ],
     "legendas": [
       {
         "rede": "Instagram",
         "arquivo": "legenda-instagram.txt",
-        "texto": "Quantas planilhas ainda seguram o seu processo?\n\nERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa.\nO código é seu: sem amarras de fornecedor.\n\nConte o seu processo no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/fabrica\n\n#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso\n"
+        "texto": "Imposto em dia. E a gestão?\n\nAbertura de CNPJ, tributos, folha e eSocial no mesmo lugar, 100% digital — do MEI à média empresa.\nBPO financeiro, controladoria e dashboards para os números virarem decisão.\n\nAgende um diagnóstico no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/contabilidade\n\n#Contabilidade #ContabilidadeDigital #MEI #SimplesNacional #BPOFinanceiro #Controladoria #Cuiaba #MatoGrosso\n"
       }
     ],
     "pacote": {
-      "nome": "2026-11-chamada-tech.zip",
-      "kb": 396
+      "nome": "2026-11-chamada-contabilidade.zip",
+      "kb": 433
     }
   },
   {
@@ -1187,6 +1149,44 @@
     }
   },
   {
+    "pasta": "2026-11-chamada-tech",
+    "frente": "tech",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Quantas planilhas ainda seguram o seu processo?",
+    "data": "2027-03-01",
+    "descricao": "Conte o seu processo.",
+    "orientacoes": [
+      "Postar em 01/03 no @cerradofinancas (chamada de 15 s: reel + story); 01/03 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 400
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1282
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Quantas planilhas ainda seguram o seu processo?\n\nERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa.\nO código é seu: sem amarras de fornecedor.\n\nConte o seu processo no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/fabrica\n\n#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-tech.zip",
+      "kb": 396
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tech-t6-compliance-2d",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -1197,7 +1197,7 @@
     "data": "2027-02-26",
     "descricao": "Comercial T6 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 26/02 no @cerradofinancas (comercial: reel + story); 26/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 26/02 no @cerradofinancas (comercial: reel + story); 26/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1311,7 +1311,7 @@
     "data": "2027-02-24",
     "descricao": "Comercial C7 em vídeo vertical 9:16 (40,2 s), refeito em 3D realista no Blender, numa mesa de controladoria com DRE de placas giratórias e manômetros, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 24/02 no @cerradofinancas (comercial: reel + story); 24/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 24/02 no @cerradofinancas (comercial: reel + story); 24/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1457,7 +1457,7 @@
     "data": "2027-02-22",
     "descricao": "Comercial T3 em cartoon 2D, vertical 9:16 (27 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 22/02 no @cerradofinancas (comercial: reel + story); 22/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 22/02 no @cerradofinancas (comercial: reel + story); 22/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1563,44 +1563,6 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-institucional",
-    "frente": "institucional",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Tudo no seu negócio conversa?",
-    "data": "2027-02-19",
-    "descricao": "Um só parceiro para o seu negócio crescer.",
-    "orientacoes": [
-      "Postar em 19/02 no @cerradofinancas (chamada de 15 s: reel + story); 19/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 359
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1458
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Tudo no seu negócio conversa?\n\nO software organiza a operação. O contador enxerga os números. O crédito parte deles. E a sua equipe aprende a operar.\nSoftware, contabilidade, crédito, cursos e consultorias — com um só parceiro.\n\nFale com a gente no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br\n\n#CerradoFinancas #CerradoTech #Contabilidade #Credito #Cursos #Consultoria #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-institucional.zip",
-      "kb": 355
-    }
-  },
-  {
     "pasta": "2026-11-tech-ecommerce",
     "frente": "tech",
     "serie": "O que a Cerrado Tech constrói",
@@ -1670,6 +1632,44 @@
     }
   },
   {
+    "pasta": "2026-11-chamada-institucional",
+    "frente": "institucional",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Tudo no seu negócio conversa?",
+    "data": "2027-02-19",
+    "descricao": "Um só parceiro para o seu negócio crescer.",
+    "orientacoes": [
+      "Postar em 19/02 no @cerradofinancas (chamada de 15 s: reel + story); 19/02 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 359
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1458
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Tudo no seu negócio conversa?\n\nO software organiza a operação. O contador enxerga os números. O crédito parte deles. E a sua equipe aprende a operar.\nSoftware, contabilidade, crédito, cursos e consultorias — com um só parceiro.\n\nFale com a gente no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br\n\n#CerradoFinancas #CerradoTech #Contabilidade #Credito #Cursos #Consultoria #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-institucional.zip",
+      "kb": 355
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-c6-troca-de-contador",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -1679,7 +1679,7 @@
     "data": "2027-02-17",
     "descricao": "Comercial C6 em vídeo vertical 9:16 (38,5 s), refeito em 3D realista no Blender, numa sala de arquivo com gavetas, dossiês e ábaco de meses, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 17/02 no @cerradofinancas (comercial: reel + story); 17/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 17/02 no @cerradofinancas (comercial: reel + story); 17/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1824,7 +1824,7 @@
     "data": "2027-02-15",
     "descricao": "Comercial C7 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 15/02 no @cerradofinancas (comercial: reel + story); 15/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 15/02 no @cerradofinancas (comercial: reel + story); 15/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -1929,44 +1929,6 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-cerrafood",
-    "frente": "cerrafood",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "Quanto custa cada prato?",
-    "data": "2027-02-12",
-    "descricao": "Demonstração com o seu cardápio.",
-    "orientacoes": [
-      "Postar em 12/02 no @cerradofinancas (chamada de 15 s: reel + story); 12/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 514
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 1400
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Quanto custa cada prato?\n\nNo CerraFood, a ficha técnica calcula o custo por ingrediente: mudou o preço, o prato é recalculado.\nDo pedido à porta: totem, caixa, cozinha, estoque, entrega e fidelidade — com a sua marca.\n\nDemonstração gratuita com o seu cardápio no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/cerrafood\n\n#CerraFood #Restaurante #Delivery #FichaTecnica #GestaoDeRestaurantes #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-cerrafood.zip",
-      "kb": 513
-    }
-  },
-  {
     "pasta": "2027-01-credito-entenda-consorcio-ou-financiamento",
     "frente": "credito",
     "serie": "Antes de assinar, entenda",
@@ -2038,6 +2000,44 @@
     }
   },
   {
+    "pasta": "2026-11-chamada-cerrafood",
+    "frente": "cerrafood",
+    "serie": "Chamada 15s",
+    "capa": "capa-9x16.png",
+    "titulo": "Quanto custa cada prato?",
+    "data": "2027-02-12",
+    "descricao": "Demonstração com o seu cardápio.",
+    "orientacoes": [
+      "Postar em 12/02 no @cerradofinancas (chamada de 15 s: reel + story); 12/02 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 514
+      },
+      {
+        "nome": "video-9x16.mp4",
+        "tipo": "video",
+        "kb": 1400
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Quanto custa cada prato?\n\nNo CerraFood, a ficha técnica calcula o custo por ingrediente: mudou o preço, o prato é recalculado.\nDo pedido à porta: totem, caixa, cozinha, estoque, entrega e fidelidade — com a sua marca.\n\nDemonstração gratuita com o seu cardápio no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/cerrafood\n\n#CerraFood #Restaurante #Delivery #FichaTecnica #GestaoDeRestaurantes #Cuiaba #MatoGrosso\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-chamada-cerrafood.zip",
+      "kb": 513
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-c9-split-payment",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -2047,7 +2047,7 @@
     "data": "2027-02-10",
     "descricao": "Comercial C9 em vídeo vertical 9:16 (37,7 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 10/02 no @cerradofinancas (comercial: reel + story); 10/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 10/02 no @cerradofinancas (comercial: reel + story); 10/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -2187,7 +2187,7 @@
     "data": "2027-02-08",
     "descricao": "Comercial T5 em cartoon 2D, vertical 9:16 (40 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 08/02 no @cerradofinancas (comercial: reel + story); 08/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 08/02 no @cerradofinancas (comercial: reel + story); 08/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -2293,44 +2293,6 @@
     }
   },
   {
-    "pasta": "2026-11-chamada-consultoria",
-    "frente": "consultorias",
-    "serie": "Chamada 15s",
-    "capa": "capa-9x16.png",
-    "titulo": "A empresa cresceu. A estrutura acompanhou?",
-    "data": "2027-02-05",
-    "descricao": "Comece pelo diagnóstico gratuito.",
-    "orientacoes": [
-      "Postar em 05/02 no @cerradofinancas (chamada de 15 s: reel + story); 05/02 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Vídeo mudo: o texto na tela é a mensagem.",
-      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 444
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 3073
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "A empresa cresceu. A estrutura acompanhou?\n\nSete consultorias, um diagnóstico: CSC, BPO financeiro, controladoria, planejamento tributário, governança e compliance, GovTech e Web3.\nEstrutura desenhada, não improvisada — com indicadores para medir o resultado.\n\nComece pelo diagnóstico gratuito no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/consultorias\n\n#Consultoria #CSC #BPOFinanceiro #Controladoria #Governanca #GovTech #Web3 #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-chamada-consultoria.zip",
-      "kb": 444
-    }
-  },
-  {
     "pasta": "2026-11-contabil-contabil",
     "frente": "contabilidade",
     "serie": "Para quem atendemos e o que fazemos",
@@ -2400,49 +2362,41 @@
     }
   },
   {
-    "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
-    "frente": "contabilidade",
-    "serie": "Comerciais em vídeo",
+    "pasta": "2026-11-chamada-consultoria",
+    "frente": "consultorias",
+    "serie": "Chamada 15s",
     "capa": "capa-9x16.png",
-    "id": "C6-2D",
-    "formato": "2D",
-    "titulo": "Trocar de contador sem virar mudança de casa",
-    "data": "2027-02-03",
-    "descricao": "Comercial C6 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "titulo": "A empresa cresceu. A estrutura acompanhou?",
+    "data": "2027-02-05",
+    "descricao": "Comece pelo diagnóstico gratuito.",
     "orientacoes": [
-      "Postar em 03/02 no @cerradofinancas (comercial: reel + story); 03/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
-      "Use a capa-9x16.png como capa do Reel e do TikTok.",
-      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+      "Postar em 05/02 no @cerradofinancas (chamada de 15 s: reel + story); 05/02 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Vídeo mudo: o texto na tela é a mensagem.",
+      "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
     "conta": "@cerradofinancas",
     "arquivos": [
       {
         "nome": "capa-9x16.png",
         "tipo": "imagem",
-        "kb": 508
+        "kb": 444
       },
       {
-        "nome": "video-vertical.mp4",
+        "nome": "video-9x16.mp4",
         "tipo": "video",
-        "kb": 6177
+        "kb": 3073
       }
     ],
     "legendas": [
       {
-        "rede": "Reel e story (Instagram)",
-        "arquivo": "legenda-reel.txt",
-        "texto": "Trocar de contador parece mudança de casa: empresa encaixotada, folha na cabeça e o imposto correndo atrás. 📦\n\nNa Cerrado Contabilidade, a migração é digital e tem um responsável acompanhando cada etapa. Primeiro marcamos os prazos críticos (folha, guias e obrigações). Depois conferimos o que você já tem e montamos a lista do que pedir ao escritório anterior. A operação continua rodando.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
-      },
-      {
-        "rede": "TikTok",
-        "arquivo": "legenda-tiktok.txt",
-        "texto": "Trocar de contador não precisa virar mudança de casa. 📦\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo\n"
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "A empresa cresceu. A estrutura acompanhou?\n\nSete consultorias, um diagnóstico: CSC, BPO financeiro, controladoria, planejamento tributário, governança e compliance, GovTech e Web3.\nEstrutura desenhada, não improvisada — com indicadores para medir o resultado.\n\nComece pelo diagnóstico gratuito no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/consultorias\n\n#Consultoria #CSC #BPOFinanceiro #Controladoria #Governanca #GovTech #Web3 #Cuiaba #MatoGrosso\n"
       }
     ],
     "pacote": {
-      "nome": "2026-12-comercial-contabil-c6-troca-de-contador-2d.zip",
-      "kb": 504
+      "nome": "2026-11-chamada-consultoria.zip",
+      "kb": 444
     }
   },
   {
@@ -2514,6 +2468,52 @@
     "pacote": {
       "nome": "2027-01-credito-entenda-portabilidade.zip",
       "kb": 276
+    }
+  },
+  {
+    "pasta": "2026-12-comercial-contabil-c6-troca-de-contador-2d",
+    "frente": "contabilidade",
+    "serie": "Comerciais em vídeo",
+    "capa": "capa-9x16.png",
+    "id": "C6-2D",
+    "formato": "2D",
+    "titulo": "Trocar de contador sem virar mudança de casa",
+    "data": "2027-02-03",
+    "descricao": "Comercial C6 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
+    "orientacoes": [
+      "Postar em 03/02 no @cerradofinancas (comercial: reel + story); 03/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 508
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 6177
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "Trocar de contador parece mudança de casa: empresa encaixotada, folha na cabeça e o imposto correndo atrás. 📦\n\nNa Cerrado Contabilidade, a migração é digital e tem um responsável acompanhando cada etapa. Primeiro marcamos os prazos críticos (folha, guias e obrigações). Depois conferimos o que você já tem e montamos a lista do que pedir ao escritório anterior. A operação continua rodando.\n\nConverse com a Cerrado Contabilidade no WhatsApp (67) 99351-5206 · cerradofinancas.com.br/contabilidade\nRenato Rosa · CRC-MT 021719/O-5\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo #Cuiaba\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Trocar de contador não precisa virar mudança de casa. 📦\n\nWhatsApp (67) 99351-5206\n\n#CerradoContabilidade #TrocaDeContador #Contabilidade #GestaoFinanceira #Empreendedorismo\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-contabil-c6-troca-de-contador-2d.zip",
+      "kb": 504
     }
   },
   {
@@ -2597,7 +2597,7 @@
     "data": "2027-02-01",
     "descricao": "Comercial C9 em cartoon 2D, vertical 9:16 (40 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 01/02 no @cerradofinancas (comercial: reel + story); 01/02 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 01/02 no @cerradofinancas (comercial: reel + story); 01/02 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -2711,7 +2711,7 @@
     "data": "2027-01-29",
     "descricao": "Antes de assinar, compare.",
     "orientacoes": [
-      "Postar em 29/01 no @cerradofinancas (chamada de 15 s: reel + story); 29/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 29/01 no @cerradofinancas (chamada de 15 s: reel + story); 29/01 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo mudo: o texto na tela é a mensagem.",
       "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
@@ -2811,6 +2811,77 @@
     }
   },
   {
+    "pasta": "2027-01-credito-entenda-cet",
+    "frente": "credito",
+    "serie": "Antes de assinar, entenda",
+    "capa": "carrossel-01.png",
+    "titulo": "Antes de assinar, entenda 1 · A taxa de juros não é o custo do empréstimo.",
+    "data": "2027-01-27",
+    "descricao": "Série educativa do Crédito, \"Antes de assinar, entenda\" (1 de 4).",
+    "orientacoes": [
+      "Postar em 27/01 no @cerradofinancas (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06) no Instagram e no LinkedIn.",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/credito",
+      "O aviso legal precisa aparecer na legenda também (já está nas legendas prontas).",
+      "Conteúdo conferido com as regras em 28/10/2026; se algo mudar antes da data, revisar antes de postar.",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 37
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 48
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 27
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 39
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 45
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 42
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 55
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Antes de assinar, entenda. Cláusula 1\n\nA taxa de juros não é o custo do empréstimo.\nO número que importa se chama CET, o Custo Efetivo Total.\n\nO CET soma tudo o que você paga no contrato: juros, tarifas, impostos como o IOF, seguros e outros encargos. Pelas regras do Banco Central, ele precisa ser informado antes da contratação.\n\nO que entra no CET:\n• Juros: o preço do dinheiro\n• Tarifas: de cadastro e de serviços\n• IOF: o imposto sobre a operação\n• Seguros: quando fazem parte do contrato\n\nTrês perguntas para fazer:\n✍️ Peça o CET por escrito: antes de assinar\n✍️ Compare CET com CET: não taxa com taxa\n✍️ Olhe o valor total: quanto você paga no fim\n\nConteúdo informativo, com base nas regras vigentes em outubro de 2026.\nCompare o custo total. Simulação gratuita: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/credito\n\nCerrado Finanças, em parceria com a LS Intermediação Financeira, atua como correspondente bancário e não é instituição financeira. Crédito sujeito a análise e aprovação. Taxas e condições variam conforme o perfil e a instituição.\n\n#AntesDeAssinar #CET #EducacaoFinanceira #Emprestimo #CerradoFinancas #Credito #CorrespondenteBancario #LSIntermediacao\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "Antes de assinar, entenda: A taxa de juros não é o custo do empréstimo.\n\nO número que importa se chama CET, o Custo Efetivo Total. O CET soma tudo o que você paga no contrato: juros, tarifas, impostos como o IOF, seguros e outros encargos. Pelas regras do Banco Central, ele precisa ser informado antes da contratação.\n\nTrês perguntas para fazer:\n✍️ Peça o CET por escrito: antes de assinar\n✍️ Compare CET com CET: não taxa com taxa\n✍️ Olhe o valor total: quanto você paga no fim\n\nCompare o custo total. cerradofinancas.com.br/credito\n\nCerrado Finanças, em parceria com a LS Intermediação Financeira, atua como correspondente bancário e não é instituição financeira. Crédito sujeito a análise e aprovação. Taxas e condições variam conforme o perfil e a instituição.\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2027-01-credito-entenda-cet.zip",
+      "kb": 280
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tech-t7-dashboards-2d",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -2821,7 +2892,7 @@
     "data": "2027-01-27",
     "descricao": "Comercial T7 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 27/01 no @cerradofinancas (comercial: reel + story); 27/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 27/01 no @cerradofinancas (comercial: reel + story); 27/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -2995,77 +3066,6 @@
     }
   },
   {
-    "pasta": "2027-01-credito-entenda-cet",
-    "frente": "credito",
-    "serie": "Antes de assinar, entenda",
-    "capa": "carrossel-01.png",
-    "titulo": "Antes de assinar, entenda 1 · A taxa de juros não é o custo do empréstimo.",
-    "data": "2027-01-27",
-    "descricao": "Série educativa do Crédito, \"Antes de assinar, entenda\" (1 de 4).",
-    "orientacoes": [
-      "Postar em 27/01 no @cerradofinancas (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06) no Instagram e no LinkedIn.",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/credito",
-      "O aviso legal precisa aparecer na legenda também (já está nas legendas prontas).",
-      "Conteúdo conferido com as regras em 28/10/2026; se algo mudar antes da data, revisar antes de postar.",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 37
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 48
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 27
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 39
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 45
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 42
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 55
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Antes de assinar, entenda. Cláusula 1\n\nA taxa de juros não é o custo do empréstimo.\nO número que importa se chama CET, o Custo Efetivo Total.\n\nO CET soma tudo o que você paga no contrato: juros, tarifas, impostos como o IOF, seguros e outros encargos. Pelas regras do Banco Central, ele precisa ser informado antes da contratação.\n\nO que entra no CET:\n• Juros: o preço do dinheiro\n• Tarifas: de cadastro e de serviços\n• IOF: o imposto sobre a operação\n• Seguros: quando fazem parte do contrato\n\nTrês perguntas para fazer:\n✍️ Peça o CET por escrito: antes de assinar\n✍️ Compare CET com CET: não taxa com taxa\n✍️ Olhe o valor total: quanto você paga no fim\n\nConteúdo informativo, com base nas regras vigentes em outubro de 2026.\nCompare o custo total. Simulação gratuita: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/credito\n\nCerrado Finanças, em parceria com a LS Intermediação Financeira, atua como correspondente bancário e não é instituição financeira. Crédito sujeito a análise e aprovação. Taxas e condições variam conforme o perfil e a instituição.\n\n#AntesDeAssinar #CET #EducacaoFinanceira #Emprestimo #CerradoFinancas #Credito #CorrespondenteBancario #LSIntermediacao\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "Antes de assinar, entenda: A taxa de juros não é o custo do empréstimo.\n\nO número que importa se chama CET, o Custo Efetivo Total. O CET soma tudo o que você paga no contrato: juros, tarifas, impostos como o IOF, seguros e outros encargos. Pelas regras do Banco Central, ele precisa ser informado antes da contratação.\n\nTrês perguntas para fazer:\n✍️ Peça o CET por escrito: antes de assinar\n✍️ Compare CET com CET: não taxa com taxa\n✍️ Olhe o valor total: quanto você paga no fim\n\nCompare o custo total. cerradofinancas.com.br/credito\n\nCerrado Finanças, em parceria com a LS Intermediação Financeira, atua como correspondente bancário e não é instituição financeira. Crédito sujeito a análise e aprovação. Taxas e condições variam conforme o perfil e a instituição.\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2027-01-credito-entenda-cet.zip",
-      "kb": 280
-    }
-  },
-  {
     "pasta": "2026-12-comercial-contabil-c8-reforma-tributaria",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -3075,7 +3075,7 @@
     "data": "2027-01-25",
     "descricao": "Comercial C8 em vídeo vertical 9:16 (33,0 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 25/01 no @cerradofinancas (comercial: reel + story); 25/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 25/01 no @cerradofinancas (comercial: reel + story); 25/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3149,7 +3149,7 @@
     "data": "2027-01-25",
     "descricao": "Peça uma demonstração.",
     "orientacoes": [
-      "Postar em 25/01 no @cerra.ai (chamada de 15 s: reel + story); 25/01 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 25/01 no @cerra.ai (chamada de 15 s: reel + story); 25/01 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo mudo: o texto na tela é a mensagem.",
       "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
@@ -3257,7 +3257,7 @@
     "data": "2027-01-22",
     "descricao": "Comercial C5 em vídeo vertical 9:16 (33,0 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 22/01 no @cerradofinancas (comercial: reel + story); 22/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 22/01 no @cerradofinancas (comercial: reel + story); 22/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3320,6 +3320,75 @@
     "pacote": {
       "nome": "2026-12-comercial-contabil-c5-folha-esocial.zip",
       "kb": 1961
+    }
+  },
+  {
+    "pasta": "2026-11-tech-ocr",
+    "frente": "tech",
+    "serie": "O que a Cerrado Tech constrói",
+    "capa": "carrossel-01.png",
+    "titulo": "Cerrado Tech · OCR & Documentos Inteligentes",
+    "data": "2027-01-22",
+    "descricao": "Série \"O que a Cerrado Tech constrói\" (9 de 16): OCR & Documentos Inteligentes (Optical Character Recognition). Transforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.",
+    "orientacoes": [
+      "Postar em 22/01 no @cerradofinancas (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06) no Instagram e no LinkedIn.",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/portfolio",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerradofinancas",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 180
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 171
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 171
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 173
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 191
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 176
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 230
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Papel e PDF que ninguém consegue pesquisar? 📄\n\nOCR & Documentos Inteligentes (Optical Character Recognition), na prática: transforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.\n\nSinais de que você precisa:\n• Dados digitados à mão: nomes, valores e datas, um por um\n• Arquivo escaneado vira imagem: não dá para buscar uma palavra\n• Documentos sem ordem: cada tipo numa pasta, quando está\n\nO que entregamos:\n✅ Leitura automática de documentos\n✅ Extração de dados (nomes, valores, datas)\n✅ Indexação e busca por conteúdo\n✅ Classificação automática por tipo\n\nComo trabalhamos: descoberta, protótipo validado antes de qualquer código, entregas semanais e evolução contínua. E se a sua necessidade não estiver no portfólio, a gente constrói.\n\nQuer pesquisar o que hoje está no papel? Conte o seu processo no WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/portfolio\n\n#OCR #GestaoDocumental #Digitalizacao #CerradoTech #FabricaDeSoftware #SoftwareSobMedida #Cuiaba #MatoGrosso\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "OCR & Documentos Inteligentes | Optical Character Recognition\n\nTransforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.\n\nSinais de que a sua operação precisa disso:\n• Dados digitados à mão: nomes, valores e datas, um por um\n• Arquivo escaneado vira imagem: não dá para buscar uma palavra\n• Documentos sem ordem: cada tipo numa pasta, quando está\n\nO que a Cerrado Tech entrega:\n✅ Leitura automática de documentos\n✅ Extração de dados (nomes, valores, datas)\n✅ Indexação e busca por conteúdo\n✅ Classificação automática por tipo\n\nTrabalhamos em quatro etapas: descoberta e imersão nos processos, arquitetura e protótipo validado antes do código, desenvolvimento com entregas semanais e evolução contínua com treinamento da equipe.\n\nQuer pesquisar o que hoje está no papel? Conte o seu processo: cerradofinancas.com.br/portfolio\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-tech-ocr.zip",
+      "kb": 1272
     }
   },
   {
@@ -3462,75 +3531,6 @@
     }
   },
   {
-    "pasta": "2026-11-tech-ocr",
-    "frente": "tech",
-    "serie": "O que a Cerrado Tech constrói",
-    "capa": "carrossel-01.png",
-    "titulo": "Cerrado Tech · OCR & Documentos Inteligentes",
-    "data": "2027-01-22",
-    "descricao": "Série \"O que a Cerrado Tech constrói\" (9 de 16): OCR & Documentos Inteligentes (Optical Character Recognition). Transforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.",
-    "orientacoes": [
-      "Postar em 22/01 no @cerradofinancas (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06) no Instagram e no LinkedIn.",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/portfolio",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerradofinancas",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 180
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 171
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 171
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 173
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 191
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 176
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 230
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Papel e PDF que ninguém consegue pesquisar? 📄\n\nOCR & Documentos Inteligentes (Optical Character Recognition), na prática: transforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.\n\nSinais de que você precisa:\n• Dados digitados à mão: nomes, valores e datas, um por um\n• Arquivo escaneado vira imagem: não dá para buscar uma palavra\n• Documentos sem ordem: cada tipo numa pasta, quando está\n\nO que entregamos:\n✅ Leitura automática de documentos\n✅ Extração de dados (nomes, valores, datas)\n✅ Indexação e busca por conteúdo\n✅ Classificação automática por tipo\n\nComo trabalhamos: descoberta, protótipo validado antes de qualquer código, entregas semanais e evolução contínua. E se a sua necessidade não estiver no portfólio, a gente constrói.\n\nQuer pesquisar o que hoje está no papel? Conte o seu processo no WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/portfolio\n\n#OCR #GestaoDocumental #Digitalizacao #CerradoTech #FabricaDeSoftware #SoftwareSobMedida #Cuiaba #MatoGrosso\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "OCR & Documentos Inteligentes | Optical Character Recognition\n\nTransforma PDFs, fotos e papéis escaneados em texto pesquisável e organizado.\n\nSinais de que a sua operação precisa disso:\n• Dados digitados à mão: nomes, valores e datas, um por um\n• Arquivo escaneado vira imagem: não dá para buscar uma palavra\n• Documentos sem ordem: cada tipo numa pasta, quando está\n\nO que a Cerrado Tech entrega:\n✅ Leitura automática de documentos\n✅ Extração de dados (nomes, valores, datas)\n✅ Indexação e busca por conteúdo\n✅ Classificação automática por tipo\n\nTrabalhamos em quatro etapas: descoberta e imersão nos processos, arquitetura e protótipo validado antes do código, desenvolvimento com entregas semanais e evolução contínua com treinamento da equipe.\n\nQuer pesquisar o que hoje está no papel? Conte o seu processo: cerradofinancas.com.br/portfolio\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-tech-ocr.zip",
-      "kb": 1272
-    }
-  },
-  {
     "pasta": "2026-12-comercial-tabellia-tb1-apresentacao-tabellia-2d",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -3586,7 +3586,7 @@
     "data": "2027-01-20",
     "descricao": "Comercial AC6 em vídeo vertical 9:16 (35,6 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 20/01 no @cerradofinancas (comercial: reel + story); 20/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 20/01 no @cerradofinancas (comercial: reel + story); 20/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3632,7 +3632,7 @@
     "data": "2027-01-20",
     "descricao": "Comercial CA3 em cartoon 2D, vertical 9:16 (39 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 20/01 no @cerra.ai (comercial: reel + story); 20/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 20/01 no @cerra.ai (comercial: reel + story); 20/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3807,7 +3807,7 @@
     "data": "2027-01-18",
     "descricao": "Comercial T6 em vídeo vertical 9:16 (41,2 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 18/01 no @cerradofinancas (comercial: reel + story); 18/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/01 no @cerradofinancas (comercial: reel + story); 18/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3883,7 +3883,7 @@
     "data": "2027-01-18",
     "descricao": "Comercial CC9 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 18/01 no @cerraclass (comercial: reel + story); 18/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/01 no @cerraclass (comercial: reel + story); 18/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -3916,75 +3916,6 @@
     "pacote": {
       "nome": "2026-12-comercial-cerraclass-cc9-ia-na-farma-2d.zip",
       "kb": 806
-    }
-  },
-  {
-    "pasta": "2026-11-cerraai-mito-ti",
-    "frente": "cerraai",
-    "serie": "Mitos da IA local",
-    "capa": "carrossel-01.png",
-    "titulo": "Cerra.AI · Mito: precisa de equipe de TI",
-    "data": "2027-01-18",
-    "descricao": "Série de conteúdo do Cerra.AI, \"Mitos da IA local\". Identidade \"Silício local\".",
-    "orientacoes": [
-      "Postar em 18/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerra.ai",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 160
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 66
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 85
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 63
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 44
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 83
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 94
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Mito: “Para ter IA própria, eu preciso de uma equipe de TI.”\n\nArraste para ver a verdade.\n\nA gente cuida disso.\n▪️ A implantação fica com a equipe da Cerrado Tech\n▪️ A manutenção também\n▪️ Sua TI não fica sobrecarregada\nPasso a passo:\n1. Demonstração: Com o seu caso de uso\n2. Implantação: Na sua máquina, com a nossa equipe\n3. Uso e suporte: A equipe acompanha\nSimples como um chat.\n▪️ Pergunta em linguagem do dia a dia\n▪️ Clipe para anexar arquivos\n▪️ Painel para o administrador\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#TI #Implantacao #Mitos #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "Mito: “Para ter IA própria, eu preciso de uma equipe de TI.”\n\n\n\nA gente cuida disso.\n▪️ A implantação fica com a equipe da Cerrado Tech\n▪️ A manutenção também\n▪️ Sua TI não fica sobrecarregada\nPasso a passo:\n1. Demonstração: Com o seu caso de uso\n2. Implantação: Na sua máquina, com a nossa equipe\n3. Uso e suporte: A equipe acompanha\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-cerraai-mito-ti.zip",
-      "kb": 544
     }
   },
   {
@@ -4058,6 +3989,75 @@
     }
   },
   {
+    "pasta": "2026-11-cerraai-mito-ti",
+    "frente": "cerraai",
+    "serie": "Mitos da IA local",
+    "capa": "carrossel-01.png",
+    "titulo": "Cerra.AI · Mito: precisa de equipe de TI",
+    "data": "2027-01-18",
+    "descricao": "Série de conteúdo do Cerra.AI, \"Mitos da IA local\". Identidade \"Silício local\".",
+    "orientacoes": [
+      "Postar em 18/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerra.ai",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 160
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 66
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 85
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 63
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 44
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 83
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 94
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Mito: “Para ter IA própria, eu preciso de uma equipe de TI.”\n\nArraste para ver a verdade.\n\nA gente cuida disso.\n▪️ A implantação fica com a equipe da Cerrado Tech\n▪️ A manutenção também\n▪️ Sua TI não fica sobrecarregada\nPasso a passo:\n1. Demonstração: Com o seu caso de uso\n2. Implantação: Na sua máquina, com a nossa equipe\n3. Uso e suporte: A equipe acompanha\nSimples como um chat.\n▪️ Pergunta em linguagem do dia a dia\n▪️ Clipe para anexar arquivos\n▪️ Painel para o administrador\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#TI #Implantacao #Mitos #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "Mito: “Para ter IA própria, eu preciso de uma equipe de TI.”\n\n\n\nA gente cuida disso.\n▪️ A implantação fica com a equipe da Cerrado Tech\n▪️ A manutenção também\n▪️ Sua TI não fica sobrecarregada\nPasso a passo:\n1. Demonstração: Com o seu caso de uso\n2. Implantação: Na sua máquina, com a nossa equipe\n3. Uso e suporte: A equipe acompanha\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-cerraai-mito-ti.zip",
+      "kb": 544
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-ac5-reembolsos-e-despesas",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -4067,7 +4067,7 @@
     "data": "2027-01-15",
     "descricao": "Comercial AC5 em vídeo vertical 9:16 (37,3 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 15/01 no @cerradofinancas (comercial: reel + story); 15/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 15/01 no @cerradofinancas (comercial: reel + story); 15/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4113,7 +4113,7 @@
     "data": "2027-01-15",
     "descricao": "Comercial CC11 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 15/01 no @cerraclass (comercial: reel + story); 15/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 15/01 no @cerraclass (comercial: reel + story); 15/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4159,7 +4159,7 @@
     "descricao": "Comercial CA8 em vídeo vertical 9:16 (39,2 s), feito em 3D realista no Blender com notebook e interface em modo escuro, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "data": "2027-01-15",
     "orientacoes": [
-      "Postar em 15/01 no @cerra.ai (comercial: reel + story); 15/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 15/01 no @cerra.ai (comercial: reel + story); 15/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4297,7 +4297,7 @@
     "data": "2027-01-13",
     "descricao": "Comercial T5 em vídeo vertical 9:16 (39,9 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 13/01 no @cerradofinancas (comercial: reel + story); 13/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 13/01 no @cerradofinancas (comercial: reel + story); 13/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4383,7 +4383,7 @@
     "data": "2027-01-13",
     "descricao": "Comercial CC12 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 13/01 no @cerraclass (comercial: reel + story); 13/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 13/01 no @cerraclass (comercial: reel + story); 13/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4489,6 +4489,92 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-guiacademico-ga3-analise-mista",
+    "frente": "guiacademico",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "GA3",
+    "titulo": "Mestrado e doutorado: análise mista",
+    "data": "2027-01-11",
+    "descricao": "Comercial GA3 em vídeo vertical 9:16, em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok; o carrossel 4:5 sai como post.",
+    "orientacoes": [
+      "Postar em 11/01 no @guiacademico (comercial: reel + story); 11/01 no TikTok @guiacademico_mentor (tiktok: comercial); 12/01 no Facebook Guia Acadêmico (comercial: vídeo); 15/01 no @guiacademico (post: carrossel do comercial); 16/01 no Facebook Guia Acadêmico (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok: título e cena ficam dentro da área que os botões e a grade não cortam.",
+      "O carrossel-01 a 07 (1080x1440) é o post do feed, com a legenda-post.txt.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@guiacademico",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 449
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 361
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 357
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 359
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 407
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 330
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 325
+      },
+      {
+        "nome": "carrossel-07.png",
+        "tipo": "imagem",
+        "kb": 115
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 4060
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "Uma pergunta de pesquisa, dois tipos de dado: números e falas.\n\nArraste para o lado e veja cada etapa.\n\nO número mostra a extensão do que acontece. A fala mostra o motivo, nas palavras de quem viveu.\n\nA triangulação cruza os dois sobre a mesma pergunta. Onde eles concordam, o achado ganha força. Onde divergem, a diferença ajuda a explicar o resultado.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #Mestrado #Doutorado #MetodosMistos #Triangulacao #Metodologia\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "Uma pergunta de pesquisa, dois tipos de dado: números e falas.\n\nO número mostra a extensão do que acontece. A fala mostra o motivo, nas palavras de quem viveu.\n\nA triangulação cruza os dois sobre a mesma pergunta. Onde eles concordam, o achado ganha força. Onde divergem, a diferença ajuda a explicar o resultado.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #Mestrado #Doutorado #MetodosMistos #Triangulacao #Metodologia\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Números mostram a extensão, falas mostram o motivo. A análise mista cruza os dois na mesma pergunta.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Mestrado #Doutorado #MetodosMistos #Triangulacao\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-guiacademico-ga3-analise-mista.zip",
+      "kb": 2705
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-ac4-estoque",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -4498,7 +4584,7 @@
     "data": "2027-01-11",
     "descricao": "Comercial AC4 em vídeo vertical 9:16 (35,9 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 11/01 no @cerradofinancas (comercial: reel + story); 11/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 11/01 no @cerradofinancas (comercial: reel + story); 11/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4544,7 +4630,7 @@
     "data": "2027-01-11",
     "descricao": "Comercial CC7 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 11/01 no @cerraclass (comercial: reel + story); 11/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 11/01 no @cerraclass (comercial: reel + story); 11/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4590,7 +4676,7 @@
     "descricao": "Comercial CA7 em vídeo vertical 9:16 (37,5 s), feito em 3D realista no Blender com notebook e interface em modo escuro, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "data": "2027-01-11",
     "orientacoes": [
-      "Postar em 11/01 no @cerra.ai (comercial: reel + story); 11/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 11/01 no @cerra.ai (comercial: reel + story); 11/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4647,75 +4733,6 @@
     "pacote": {
       "nome": "2026-12-comercial-cerraai-ca7-comparacao-de-versoes.zip",
       "kb": 2072
-    }
-  },
-  {
-    "pasta": "2026-11-cerraai-offline",
-    "frente": "cerraai",
-    "serie": "Por que local?",
-    "capa": "carrossel-01.png",
-    "titulo": "Cerra.AI · Funciona sem internet",
-    "data": "2027-01-11",
-    "descricao": "Série de conteúdo do Cerra.AI, \"Por que local?\". Identidade \"Silício local\".",
-    "orientacoes": [
-      "Postar em 11/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerra.ai",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 156
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 68
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 81
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 70
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 63
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 83
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 93
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Caiu a internet. O Cerra.AI continua.\n\nDepois de instalado, ele roda inteiro na máquina, sem depender de conexão.\n\nQuando a IA depende de fora\n▪️ Internet instável para o trabalho\n▪️ Serviço de fora fora do ar, trabalho parado\n▪️ Dado sensível trafegando na rede\nTestado sem internet.\n▪️ Documentos, áudio e interface testados com a internet bloqueada\n▪️ OCR e transcrição também offline\n▪️ Fontes e telas servidas pelo próprio app\nA IA mais disponível é a que mora na sua máquina.\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#Offline #Continuidade #TI #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "Caiu a internet. O Cerra.AI continua.\n\nDepois de instalado, ele roda inteiro na máquina, sem depender de conexão.\n\nQuando a IA depende de fora\n▪️ Internet instável para o trabalho\n▪️ Serviço de fora fora do ar, trabalho parado\n▪️ Dado sensível trafegando na rede\nTestado sem internet.\n▪️ Documentos, áudio e interface testados com a internet bloqueada\n▪️ OCR e transcrição também offline\n▪️ Fontes e telas servidas pelo próprio app\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-cerraai-offline.zip",
-      "kb": 561
     }
   },
   {
@@ -4788,6 +4805,75 @@
     }
   },
   {
+    "pasta": "2026-11-cerraai-offline",
+    "frente": "cerraai",
+    "serie": "Por que local?",
+    "capa": "carrossel-01.png",
+    "titulo": "Cerra.AI · Funciona sem internet",
+    "data": "2027-01-11",
+    "descricao": "Série de conteúdo do Cerra.AI, \"Por que local?\". Identidade \"Silício local\".",
+    "orientacoes": [
+      "Postar em 11/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerra.ai",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 156
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 68
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 81
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 70
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 63
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 83
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 93
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Caiu a internet. O Cerra.AI continua.\n\nDepois de instalado, ele roda inteiro na máquina, sem depender de conexão.\n\nQuando a IA depende de fora\n▪️ Internet instável para o trabalho\n▪️ Serviço de fora fora do ar, trabalho parado\n▪️ Dado sensível trafegando na rede\nTestado sem internet.\n▪️ Documentos, áudio e interface testados com a internet bloqueada\n▪️ OCR e transcrição também offline\n▪️ Fontes e telas servidas pelo próprio app\nA IA mais disponível é a que mora na sua máquina.\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#Offline #Continuidade #TI #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "Caiu a internet. O Cerra.AI continua.\n\nDepois de instalado, ele roda inteiro na máquina, sem depender de conexão.\n\nQuando a IA depende de fora\n▪️ Internet instável para o trabalho\n▪️ Serviço de fora fora do ar, trabalho parado\n▪️ Dado sensível trafegando na rede\nTestado sem internet.\n▪️ Documentos, áudio e interface testados com a internet bloqueada\n▪️ OCR e transcrição também offline\n▪️ Fontes e telas servidas pelo próprio app\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-cerraai-offline.zip",
+      "kb": 561
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tech-t3-crm",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -4797,7 +4883,7 @@
     "data": "2027-01-08",
     "descricao": "Comercial T3 em vídeo vertical 9:16 (40,6 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 08/01 no @cerradofinancas (comercial: reel + story); 08/01 no TikTok Cerrado Tech (tiktok: comercial); 25/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 08/01 no @cerradofinancas (comercial: reel + story); 08/01 no TikTok @cerradotech (tiktok: comercial); 25/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -4884,7 +4970,7 @@
     "data": "2027-01-08",
     "descricao": "Comercial CC10 em cartoon 2D, vertical 9:16 (33 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 08/01 no @cerraclass (comercial: reel + story); 08/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 08/01 no @cerraclass (comercial: reel + story); 08/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -4998,7 +5084,7 @@
     "data": "2027-01-06",
     "descricao": "Comercial AC3 em vídeo vertical 9:16 (35,3 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 06/01 no @cerradofinancas (comercial: reel + story); 06/01 no TikTok Cerrado Tech (tiktok: comercial); 29/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 06/01 no @cerradofinancas (comercial: reel + story); 06/01 no TikTok @cerradotech (tiktok: comercial); 29/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -5085,7 +5171,7 @@
     "data": "2027-01-06",
     "descricao": "Comercial CC6 em cartoon 2D, vertical 9:16 (36 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 06/01 no @cerraclass (comercial: reel + story); 06/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 06/01 no @cerraclass (comercial: reel + story); 06/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -5131,7 +5217,7 @@
     "descricao": "Comercial CA6 em vídeo vertical 9:16 (38,7 s), feito em 3D realista no Blender com notebook e interface em modo escuro, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "data": "2027-01-06",
     "orientacoes": [
-      "Postar em 06/01 no @cerra.ai (comercial: reel + story); 06/01 no TikTok Cerrado Tech (tiktok: comercial); 18/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 06/01 no @cerra.ai (comercial: reel + story); 06/01 no TikTok @cerradotech (tiktok: comercial); 18/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -5277,6 +5363,92 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-guiacademico-ga4-tcc-analise-quantitativa",
+    "frente": "guiacademico",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "GA4",
+    "titulo": "TCC: o questionário voltou, e agora?",
+    "data": "2027-01-04",
+    "descricao": "Comercial GA4 em vídeo vertical 9:16, em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok; o carrossel 4:5 sai como post.",
+    "orientacoes": [
+      "Postar em 04/01 no @guiacademico (comercial: reel + story); 04/01 no TikTok @guiacademico_mentor (tiktok: comercial); 05/01 no Facebook Guia Acadêmico (comercial: vídeo); 08/01 no @guiacademico (post: carrossel do comercial); 09/01 no Facebook Guia Acadêmico (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok: título e cena ficam dentro da área que os botões e a grade não cortam.",
+      "O carrossel-01 a 07 (1080x1440) é o post do feed, com a legenda-post.txt.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@guiacademico",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 448
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 361
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 367
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 396
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 367
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 325
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 343
+      },
+      {
+        "nome": "carrossel-07.png",
+        "tipo": "imagem",
+        "kb": 114
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 4721
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "O questionário do TCC voltou respondido. Falta a análise.\n\nArraste para o lado e veja cada etapa.\n\n1. Cada resposta vira uma linha da sua base de dados.\n2. A estatística descritiva mostra quem respondeu e como as respostas se distribuem.\n3. O teste compara os grupos e responde ao objetivo do trabalho.\n\nNo capítulo de resultados entram três coisas: o número, o teste e o que ele significa. Assim, a banca acompanha cada passo.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #TCC #Graduacao #AnaliseQuantitativa #Estatistica #Metodologia\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "O questionário do TCC voltou respondido. Falta a análise.\n\n1. Cada resposta vira uma linha da sua base de dados.\n2. A estatística descritiva mostra quem respondeu e como as respostas se distribuem.\n3. O teste compara os grupos e responde ao objetivo do trabalho.\n\nNo capítulo de resultados entram três coisas: o número, o teste e o que ele significa. Assim, a banca acompanha cada passo.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #TCC #Graduacao #AnaliseQuantitativa #Estatistica #Metodologia\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Questionário respondido, falta a análise do TCC. Veja o caminho: base, descrição, teste e resultado.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #TCC #Graduacao #AnaliseQuantitativa #Estatistica\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-guiacademico-ga4-tcc-analise-quantitativa.zip",
+      "kb": 2722
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-ac2-pagamentos-a-fornecedores",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -5286,7 +5458,7 @@
     "data": "2027-01-04",
     "descricao": "Comercial AC2 em vídeo vertical 9:16 (38,6 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 04/01 no @cerradofinancas (comercial: reel + story); 04/01 no TikTok Cerrado Tech (tiktok: comercial); 20/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 04/01 no @cerradofinancas (comercial: reel + story); 04/01 no TikTok @cerradotech (tiktok: comercial); 20/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -5373,7 +5545,7 @@
     "data": "2027-01-04",
     "descricao": "Comercial CC2 em cartoon 2D, vertical 9:16 (33 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 04/01 no @cerraclass (comercial: reel + story); 04/01 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 04/01 no @cerraclass (comercial: reel + story); 04/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -5478,58 +5650,15 @@
     }
   },
   {
-    "pasta": "2027-01-data-ano-novo",
-    "frente": "institucional",
-    "serie": "Datas comemorativas",
-    "capa": "post.png",
-    "titulo": "Data comemorativa · Feliz 2027",
-    "data": "2027-01-01",
-    "data_fixa": "2027-01-01",
-    "descricao": "Data comemorativa nacional: só post estático (feed) e story, sem vídeo.",
-    "orientacoes": [
-      "Postar no dia 01/01 no @cerradofinancas e no LinkedIn, além do post normal do dia.",
-      "Feed: post.png (1080×1350). Story: story.png.",
-      "Não entra na repetição de conteúdo da agenda."
-    ],
-    "arquivos": [
-      {
-        "nome": "post.png",
-        "tipo": "imagem",
-        "kb": 215
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 260
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Feliz 2027!\n\nObrigado por estar com a gente em 2026. Que o novo ano venha com saúde, bons projetos e ótimas decisões.\n\n#AnoNovo #Feliz2027 #CerradoFinancas\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "Feliz 2027!\n\nObrigado por estar com a gente em 2026. Que o novo ano venha com saúde, bons projetos e ótimas decisões.\n\n#AnoNovo #Feliz2027 #CerradoFinancas\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2027-01-data-ano-novo.zip",
-      "kb": 471
-    }
-  },
-  {
     "pasta": "2026-12-facebook-guiacademico-orientador",
     "frente": "guiacademico",
     "serie": "Facebook do Guia Acadêmico",
     "capa": "carrossel-01.png",
     "titulo": "Guia Acadêmico · Reunião com o orientador (Facebook)",
-    "data": "2027-01-01",
+    "data": "2027-01-03",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 27), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 01/01 no Facebook Guia Acadêmico (facebook: post único); 08/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 03/01 no Facebook Guia Acadêmico (facebook: post único); 13/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -5585,6 +5714,49 @@
     }
   },
   {
+    "pasta": "2027-01-data-ano-novo",
+    "frente": "institucional",
+    "serie": "Datas comemorativas",
+    "capa": "post.png",
+    "titulo": "Data comemorativa · Feliz 2027",
+    "data": "2027-01-01",
+    "data_fixa": "2027-01-01",
+    "descricao": "Data comemorativa nacional: só post estático (feed) e story, sem vídeo.",
+    "orientacoes": [
+      "Postar no dia 01/01 no @cerradofinancas e no LinkedIn, além do post normal do dia.",
+      "Feed: post.png (1080×1350). Story: story.png.",
+      "Não entra na repetição de conteúdo da agenda."
+    ],
+    "arquivos": [
+      {
+        "nome": "post.png",
+        "tipo": "imagem",
+        "kb": 215
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 260
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Feliz 2027!\n\nObrigado por estar com a gente em 2026. Que o novo ano venha com saúde, bons projetos e ótimas decisões.\n\n#AnoNovo #Feliz2027 #CerradoFinancas\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "Feliz 2027!\n\nObrigado por estar com a gente em 2026. Que o novo ano venha com saúde, bons projetos e ótimas decisões.\n\n#AnoNovo #Feliz2027 #CerradoFinancas\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2027-01-data-ano-novo.zip",
+      "kb": 471
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tech-t2-erp-sob-medida",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -5594,7 +5766,7 @@
     "data": "2027-01-01",
     "descricao": "Comercial T2 em vídeo vertical 9:16 (42,4 s), refeito em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 01/01 no @cerradofinancas (comercial: reel + story); 01/01 no TikTok Cerrado Tech (tiktok: comercial); 15/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 01/01 no @cerradofinancas (comercial: reel + story); 01/01 no TikTok @cerradotech (tiktok: comercial); 15/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -5749,7 +5921,7 @@
     "data": "2027-01-01",
     "descricao": "Comercial CA5 em vídeo vertical 9:16 (39,9 s), feito em 3D realista no Blender com notebook e interface em modo escuro, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 01/01 no @cerra.ai (comercial: reel + story); 01/01 no TikTok Cerrado Tech (tiktok: comercial); 13/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 01/01 no @cerra.ai (comercial: reel + story); 01/01 no TikTok @cerradotech (tiktok: comercial); 13/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -5886,75 +6058,6 @@
     }
   },
   {
-    "pasta": "2026-11-cerraai-mito-inventa",
-    "frente": "cerraai",
-    "serie": "Mitos da IA local",
-    "capa": "carrossel-01.png",
-    "titulo": "Cerra.AI · Mito: IA sempre inventa",
-    "data": "2027-01-01",
-    "descricao": "Série de conteúdo do Cerra.AI, \"Mitos da IA local\". Identidade \"Silício local\".",
-    "orientacoes": [
-      "Postar em 01/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerra.ai",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 149
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 66
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 101
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 63
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 43
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 83
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 90
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Mito: “Toda IA inventa resposta.”\n\nArraste para ver a verdade.\n\nEle mostra a fonte.\n▪️ Norma e dado da empresa só pelos documentos\n▪️ Toda resposta traz arquivo e página\n▪️ Se não consta, ele diz que não consta\nExemplo: “Qual é o salário do diretor financeiro?”\n→ Essa informação não consta nos documentos deste workspace.\n(Trechos consultados: nenhum trecho encontrado)\nNenhuma IA é infalível.\n▪️ Revisar continua sendo papel da pessoa\n▪️ A diferença é conferir em segundos\n▪️ Sem promessa de \"sempre certo\"\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#IA #Confianca #Mitos #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "Mito: “Toda IA inventa resposta.”\n\n\n\nEle mostra a fonte.\n▪️ Norma e dado da empresa só pelos documentos\n▪️ Toda resposta traz arquivo e página\n▪️ Se não consta, ele diz que não consta\nExemplo: “Qual é o salário do diretor financeiro?”\n→ Essa informação não consta nos documentos deste workspace.\n(Trechos consultados: nenhum trecho encontrado)\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-cerraai-mito-inventa.zip",
-      "kb": 544
-    }
-  },
-  {
     "pasta": "2026-11-consultoria-grc",
     "frente": "consultorias",
     "serie": "Pranchas das consultorias",
@@ -6024,15 +6127,84 @@
     }
   },
   {
+    "pasta": "2026-11-cerraai-mito-inventa",
+    "frente": "cerraai",
+    "serie": "Mitos da IA local",
+    "capa": "carrossel-01.png",
+    "titulo": "Cerra.AI · Mito: IA sempre inventa",
+    "data": "2027-01-01",
+    "descricao": "Série de conteúdo do Cerra.AI, \"Mitos da IA local\". Identidade \"Silício local\".",
+    "orientacoes": [
+      "Postar em 01/01 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerra.ai",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 149
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 66
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 101
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 63
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 43
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 83
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 90
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "Mito: “Toda IA inventa resposta.”\n\nArraste para ver a verdade.\n\nEle mostra a fonte.\n▪️ Norma e dado da empresa só pelos documentos\n▪️ Toda resposta traz arquivo e página\n▪️ Se não consta, ele diz que não consta\nExemplo: “Qual é o salário do diretor financeiro?”\n→ Essa informação não consta nos documentos deste workspace.\n(Trechos consultados: nenhum trecho encontrado)\nNenhuma IA é infalível.\n▪️ Revisar continua sendo papel da pessoa\n▪️ A diferença é conferir em segundos\n▪️ Sem promessa de \"sempre certo\"\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#IA #Confianca #Mitos #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "Mito: “Toda IA inventa resposta.”\n\n\n\nEle mostra a fonte.\n▪️ Norma e dado da empresa só pelos documentos\n▪️ Toda resposta traz arquivo e página\n▪️ Se não consta, ele diz que não consta\nExemplo: “Qual é o salário do diretor financeiro?”\n→ Essa informação não consta nos documentos deste workspace.\n(Trechos consultados: nenhum trecho encontrado)\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-cerraai-mito-inventa.zip",
+      "kb": 544
+    }
+  },
+  {
     "pasta": "2026-12-facebook-guiacademico-conclusao",
     "frente": "guiacademico",
     "serie": "Facebook do Guia Acadêmico",
     "capa": "carrossel-01.png",
     "titulo": "Guia Acadêmico · Conclusão (Facebook)",
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 26), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 30/12 no Facebook Guia Acadêmico (facebook: post único); 07/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 31/12 no Facebook Guia Acadêmico (facebook: post único); 11/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -6097,7 +6269,7 @@
     "data": "2026-12-30",
     "descricao": "Comercial C1 em vídeo vertical 9:16 (26,0 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 30/12 no @cerradofinancas (comercial: reel + story); 30/12 no TikTok Cerrado Tech (tiktok: comercial); 13/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 30/12 no @cerradofinancas (comercial: reel + story); 30/12 no TikTok @cerradotech (tiktok: comercial); 13/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -6184,7 +6356,7 @@
     "data": "2026-12-30",
     "descricao": "Comercial CC1 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 30/12 no @cerraclass (comercial: reel + story); 30/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 30/12 no @cerraclass (comercial: reel + story); 30/12 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -6367,7 +6539,7 @@
     "data": "2026-12-28",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 25), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 28/12 no Facebook Guia Acadêmico (facebook: post único); 06/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 28/12 no Facebook Guia Acadêmico (facebook: post único); 10/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -6469,6 +6641,92 @@
     }
   },
   {
+    "pasta": "2026-12-comercial-guiacademico-ga2-analise-qualitativa",
+    "frente": "guiacademico",
+    "serie": "Comerciais em vídeo",
+    "capa": "carrossel-01.png",
+    "id": "GA2",
+    "titulo": "Mestrado e doutorado: análise qualitativa",
+    "data": "2026-12-28",
+    "descricao": "Comercial GA2 em vídeo vertical 9:16, em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok; o carrossel 4:5 sai como post.",
+    "orientacoes": [
+      "Postar em 28/12 no @guiacademico (comercial: reel + story); 28/12 no TikTok @guiacademico_mentor (tiktok: comercial); 29/12 no Facebook Guia Acadêmico (comercial: vídeo); 01/01 no @guiacademico (post: carrossel do comercial); 02/01 no Facebook Guia Acadêmico (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
+      "Use a capa-9x16.png como capa do Reel e do TikTok: título e cena ficam dentro da área que os botões e a grade não cortam.",
+      "O carrossel-01 a 07 (1080x1440) é o post do feed, com a legenda-post.txt.",
+      "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
+    ],
+    "conta": "@guiacademico",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 373
+      },
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 349
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 301
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 342
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 299
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 364
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 316
+      },
+      {
+        "nome": "carrossel-07.png",
+        "tipo": "imagem",
+        "kb": 117
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 5233
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Post do carrossel (Instagram e Facebook)",
+        "arquivo": "legenda-post.txt",
+        "texto": "A entrevista acabou. A análise começa na transcrição.\n\nArraste para o lado e veja cada etapa.\n\nCada fala vai para o papel como foi dita. O que o participante disse fica separado do que você interpretou.\n\nDepois, cada trecho importante recebe um código ligado ao problema da pesquisa. Códigos parecidos formam uma categoria, sustentada por falas reais. E a fala que contraria o padrão também entra, porque a exceção faz parte do resultado.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #Mestrado #Doutorado #PesquisaQualitativa #AnaliseQualitativa #Metodologia\n"
+      },
+      {
+        "rede": "Reel e story (Instagram)",
+        "arquivo": "legenda-reel.txt",
+        "texto": "A entrevista acabou. A análise começa na transcrição.\n\nCada fala vai para o papel como foi dita. O que o participante disse fica separado do que você interpretou.\n\nDepois, cada trecho importante recebe um código ligado ao problema da pesquisa. Códigos parecidos formam uma categoria, sustentada por falas reais. E a fala que contraria o padrão também entra, porque a exceção faz parte do resultado.\n\nO Guia Acadêmico orienta o seu método, e o autor é você.\n\nFale com o Guia Acadêmico no WhatsApp (67) 99351-5206 · guiacademico.com.br\n\n#GuiaAcademico #Mestrado #Doutorado #PesquisaQualitativa #AnaliseQualitativa #Metodologia\n"
+      },
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "A entrevista acabou e a análise começa na transcrição. Do trecho ao código, do código à categoria.\n\nWhatsApp (67) 99351-5206\n\n#GuiaAcademico #Mestrado #Doutorado #PesquisaQualitativa #AnaliseQualitativa\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-comercial-guiacademico-ga2-analise-qualitativa.zip",
+      "kb": 2462
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-c3-gestao-tributaria",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -6478,7 +6736,7 @@
     "data": "2026-12-28",
     "descricao": "Comercial C3 em vídeo vertical 9:16 (27,1 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 28/12 no @cerradofinancas (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial); 08/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 28/12 no @cerradofinancas (comercial: reel + story); 28/12 no TikTok @cerradotech (tiktok: comercial); 08/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -6565,7 +6823,7 @@
     "data": "2026-12-28",
     "descricao": "Comercial CC4 em cartoon 2D, vertical 9:16 (37 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 28/12 no @cerraclass (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 28/12 no @cerraclass (comercial: reel + story); 28/12 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -6610,7 +6868,7 @@
     "data": "2026-12-28",
     "descricao": "Comercial CA3 em vídeo vertical 9:16 (44,0 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 28/12 no @cerra.ai (comercial: reel + story); 28/12 no TikTok Cerrado Tech (tiktok: comercial); 08/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 28/12 no @cerra.ai (comercial: reel + story); 28/12 no TikTok @cerradotech (tiktok: comercial); 08/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -6695,7 +6953,7 @@
     "data": "2026-12-26",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 24), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 26/12 no Facebook Guia Acadêmico (facebook: post único); 05/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 26/12 no Facebook Guia Acadêmico (facebook: post único); 08/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -6803,7 +7061,7 @@
     "data": "2026-12-25",
     "descricao": "Comercial AC1 em vídeo vertical 9:16 (39,3 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 25/12 no @cerradofinancas (comercial: reel + story); 25/12 no TikTok Cerrado Tech (tiktok: comercial); 06/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 25/12 no @cerradofinancas (comercial: reel + story); 06/01 no @cerradofinancas (post: carrossel do comercial); 28/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -6890,7 +7148,7 @@
     "data": "2026-12-25",
     "descricao": "Comercial CC3 em cartoon 2D, vertical 9:16 (35 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 25/12 no @cerraclass (comercial: reel + story); 25/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 25/12 no @cerraclass (comercial: reel + story); 30/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -6996,75 +7254,6 @@
     }
   },
   {
-    "pasta": "2026-11-cerraai-ia-escondida",
-    "frente": "cerraai",
-    "serie": "Por que local?",
-    "capa": "carrossel-01.png",
-    "titulo": "Cerra.AI · A IA que a equipe já usa",
-    "data": "2026-12-25",
-    "descricao": "Série de conteúdo do Cerra.AI, \"Por que local?\". Identidade \"Silício local\".",
-    "orientacoes": [
-      "Postar em 25/12 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
-      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
-      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
-      "Legendas prontas abaixo, uma para cada rede."
-    ],
-    "conta": "@cerra.ai",
-    "arquivos": [
-      {
-        "nome": "carrossel-01.png",
-        "tipo": "imagem",
-        "kb": 171
-      },
-      {
-        "nome": "carrossel-02.png",
-        "tipo": "imagem",
-        "kb": 61
-      },
-      {
-        "nome": "carrossel-03.png",
-        "tipo": "imagem",
-        "kb": 81
-      },
-      {
-        "nome": "carrossel-04.png",
-        "tipo": "imagem",
-        "kb": 66
-      },
-      {
-        "nome": "carrossel-05.png",
-        "tipo": "imagem",
-        "kb": 64
-      },
-      {
-        "nome": "carrossel-06.png",
-        "tipo": "imagem",
-        "kb": 83
-      },
-      {
-        "nome": "story.png",
-        "tipo": "imagem",
-        "kb": 104
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "A sua equipe já usa IA. Qual, e com quais dados?\n\nProibir não resolve. Dar uma IA segura, dentro de casa, resolve.\n\nA IA que ninguém vê\n▪️ Contrato colado num chat qualquer\n▪️ Planilha de cliente enviada para resumir\n▪️ Sem registro de quem usou o quê\nUma IA com regras.\n▪️ Recusa pergunta fora do tema da área\n▪️ Limites éticos por cenário\n▪️ Registro de uso com os dados mascarados\nDê à equipe a IA certa antes que ela escolha a errada.\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#ShadowAI #GestaoDeTI #Compliance #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "A sua equipe já usa IA. Qual, e com quais dados?\n\nProibir não resolve. Dar uma IA segura, dentro de casa, resolve.\n\nA IA que ninguém vê\n▪️ Contrato colado num chat qualquer\n▪️ Planilha de cliente enviada para resumir\n▪️ Sem registro de quem usou o quê\nUma IA com regras.\n▪️ Recusa pergunta fora do tema da área\n▪️ Limites éticos por cenário\n▪️ Registro de uso com os dados mascarados\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-cerraai-ia-escondida.zip",
-      "kb": 578
-    }
-  },
-  {
     "pasta": "2026-11-cerraai-oncologia",
     "frente": "cerraai",
     "serie": "Na sua área",
@@ -7135,6 +7324,75 @@
     }
   },
   {
+    "pasta": "2026-11-cerraai-ia-escondida",
+    "frente": "cerraai",
+    "serie": "Por que local?",
+    "capa": "carrossel-01.png",
+    "titulo": "Cerra.AI · A IA que a equipe já usa",
+    "data": "2026-12-25",
+    "descricao": "Série de conteúdo do Cerra.AI, \"Por que local?\". Identidade \"Silício local\".",
+    "orientacoes": [
+      "Postar em 25/12 no @cerra.ai (carrossel + story). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Carrossel: postar os 6 PNGs na ordem (carrossel-01 a 06).",
+      "Story: adicionar o sticker de link para https://www.cerradofinancas.com.br/cerraai",
+      "Legendas prontas abaixo, uma para cada rede."
+    ],
+    "conta": "@cerra.ai",
+    "arquivos": [
+      {
+        "nome": "carrossel-01.png",
+        "tipo": "imagem",
+        "kb": 171
+      },
+      {
+        "nome": "carrossel-02.png",
+        "tipo": "imagem",
+        "kb": 61
+      },
+      {
+        "nome": "carrossel-03.png",
+        "tipo": "imagem",
+        "kb": 81
+      },
+      {
+        "nome": "carrossel-04.png",
+        "tipo": "imagem",
+        "kb": 66
+      },
+      {
+        "nome": "carrossel-05.png",
+        "tipo": "imagem",
+        "kb": 64
+      },
+      {
+        "nome": "carrossel-06.png",
+        "tipo": "imagem",
+        "kb": 83
+      },
+      {
+        "nome": "story.png",
+        "tipo": "imagem",
+        "kb": 104
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "Instagram",
+        "arquivo": "legenda-instagram.txt",
+        "texto": "A sua equipe já usa IA. Qual, e com quais dados?\n\nProibir não resolve. Dar uma IA segura, dentro de casa, resolve.\n\nA IA que ninguém vê\n▪️ Contrato colado num chat qualquer\n▪️ Planilha de cliente enviada para resumir\n▪️ Sem registro de quem usou o quê\nUma IA com regras.\n▪️ Recusa pergunta fora do tema da área\n▪️ Limites éticos por cenário\n▪️ Registro de uso com os dados mascarados\nDê à equipe a IA certa antes que ela escolha a errada.\n\nO Cerra.AI é a IA da Cerrado Tech que roda 100% no seu computador: sem enviar documentos para fora, com a fonte de cada resposta e anonimização antes do modelo.\n\nPeça uma demonstração com o seu caso: WhatsApp (67) 99351-5206\n🔗 cerradofinancas.com.br/cerraai\n\n#ShadowAI #GestaoDeTI #Compliance #CerraAI #IALocal #IAOffline #LGPD #CerradoTech\n"
+      },
+      {
+        "rede": "LinkedIn",
+        "arquivo": "legenda-linkedin.txt",
+        "texto": "A sua equipe já usa IA. Qual, e com quais dados?\n\nProibir não resolve. Dar uma IA segura, dentro de casa, resolve.\n\nA IA que ninguém vê\n▪️ Contrato colado num chat qualquer\n▪️ Planilha de cliente enviada para resumir\n▪️ Sem registro de quem usou o quê\nUma IA com regras.\n▪️ Recusa pergunta fora do tema da área\n▪️ Limites éticos por cenário\n▪️ Registro de uso com os dados mascarados\n\nCerra.AI, da Cerrado Tech: IA corporativa 100% local, com RAG nos documentos da empresa, citação de arquivo e página, OCR e transcrição offline, anonimização e auditoria LGPD.\n\nDemonstração com o seu caso de uso: cerradofinancas.com.br/cerraai\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-11-cerraai-ia-escondida.zip",
+      "kb": 578
+    }
+  },
+  {
     "pasta": "2026-12-facebook-guiacademico-tabelas-e-graficos",
     "frente": "guiacademico",
     "serie": "Facebook do Guia Acadêmico",
@@ -7143,7 +7401,7 @@
     "data": "2026-12-24",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 23), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 24/12 no Facebook Guia Acadêmico (facebook: post único); 04/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 24/12 no Facebook Guia Acadêmico (facebook: post único); 07/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -7208,7 +7466,7 @@
     "data": "2026-12-23",
     "descricao": "Comercial C4 em vídeo vertical 9:16 (24,2 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 23/12 no @cerradofinancas (comercial: reel + story); 23/12 no TikTok Cerrado Tech (tiktok: comercial); 04/01 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 23/12 no @cerradofinancas (comercial: reel + story); 04/01 no @cerradofinancas (post: carrossel do comercial); 21/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -7294,7 +7552,7 @@
     "data": "2026-12-23",
     "descricao": "Comercial CA2 em vídeo vertical 9:16 (27,4 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 23/12 no @cerra.ai (comercial: reel + story); 23/12 no TikTok Cerrado Tech (tiktok: comercial); 04/01 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 23/12 no @cerra.ai (comercial: reel + story); 04/01 no @cerra.ai (post: carrossel do comercial); 23/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -7448,7 +7706,7 @@
     "data": "2026-12-23",
     "descricao": "Veja as turmas.",
     "orientacoes": [
-      "Postar em 23/12 no @cerraclass (chamada de 15 s: reel + story); 23/12 no TikTok Cerrado Tech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 23/12 no @cerraclass (chamada de 15 s: reel + story); 26/01 no TikTok @cerradotech (tiktok: chamada de 15 s). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo mudo: o texto na tela é a mensagem.",
       "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
@@ -7486,7 +7744,7 @@
     "data": "2026-12-22",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 22), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 22/12 no Facebook Guia Acadêmico (facebook: post único); 03/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 22/12 no Facebook Guia Acadêmico (facebook: post único); 06/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -7550,7 +7808,7 @@
     "data": "2026-12-21",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 21), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 21/12 no Facebook Guia Acadêmico (facebook: post único); 02/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 21/12 no Facebook Guia Acadêmico (facebook: post único); 04/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -7615,7 +7873,7 @@
     "data": "2026-12-21",
     "descricao": "Comercial T8 em vídeo vertical 9:16 (23,9 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 21/12 no @cerradofinancas (comercial: reel + story); 21/12 no TikTok Cerrado Tech (tiktok: comercial); 30/12 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 21/12 no @cerradofinancas (comercial: reel + story); 30/12 no @cerradofinancas (post: carrossel do comercial); 16/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -7702,7 +7960,7 @@
     "data": "2026-12-21",
     "descricao": "Comercial CC5 em cartoon 2D, vertical 9:16 (34 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 21/12 no @cerraclass (comercial: reel + story); 21/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 21/12 no @cerraclass (comercial: reel + story); 19/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -7815,7 +8073,7 @@
     "data": "2026-12-21",
     "descricao": "Agende o diagnóstico da pesquisa.",
     "orientacoes": [
-      "Postar em 21/12 no @guiacademico (chamada de 15 s: reel + story); 21/12 no TikTok Guia Acadêmico (tiktok: chamada de 15 s); 09/01 no Facebook Guia Acadêmico (chamada de 15 s: vídeo). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 21/12 no @guiacademico (chamada de 15 s: reel + story); 31/12 no TikTok @guiacademico_mentor (tiktok: chamada de 15 s); 14/01 no Facebook Guia Acadêmico (chamada de 15 s: vídeo). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo mudo: o texto na tela é a mensagem.",
       "9:16 para Reels, Stories e TikTok; exporte o 16:9 do mesmo projeto quando for para o site."
     ],
@@ -7991,7 +8249,7 @@
     "data": "2026-12-20",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 20), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 20/12 no Facebook Guia Acadêmico (facebook: post único); 31/12 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 20/12 no Facebook Guia Acadêmico (facebook: post único); 01/01 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -8055,7 +8313,7 @@
     "data": "2026-12-19",
     "descricao": "Série de Facebook do Guia Acadêmico (caderno 19), na identidade \"Artigo\": a mesma ideia em post único e em carrossel, em dias diferentes.",
     "orientacoes": [
-      "Postar em 19/12 no Facebook Guia Acadêmico (facebook: post único); 29/12 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 19/12 no Facebook Guia Acadêmico (facebook: post único); 30/12 no Facebook Guia Acadêmico (facebook: carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Só no Facebook do Guia Acadêmico. Post único: facebook.png. Carrossel: carrossel-01 a 06, na ordem, como álbum de fotos.",
       "A arte já traz o WhatsApp (67) 99351-5206 e o Instagram @guiacademico; a legenda leva o link do WhatsApp, que vira clique no Facebook.",
       "Use a mesma legenda nas duas versões. Nada de preço nem dos números do site nas respostas aos comentários."
@@ -8184,7 +8442,7 @@
     "data": "2026-12-18",
     "descricao": "Comercial C2 em vídeo vertical 9:16 (24,4 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 18/12 no @cerradofinancas (comercial: reel + story); 18/12 no TikTok Cerrado Tech (tiktok: comercial); 28/12 no @cerradofinancas (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/12 no @cerradofinancas (comercial: reel + story); 28/12 no @cerradofinancas (post: carrossel do comercial); 09/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -8270,7 +8528,7 @@
     "data": "2026-12-18",
     "descricao": "Comercial CC2 em vídeo vertical 9:16 (33,7 s), refeito em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 18/12 no @cerraclass (comercial: reel + story); 18/12 no TikTok Cerrado Tech (tiktok: comercial); 23/12 no @cerraclass (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/12 no @cerraclass (comercial: reel + story); 23/12 no @cerraclass (post: carrossel do comercial); 14/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -8355,7 +8613,7 @@
     "data": "2026-12-18",
     "descricao": "Comercial CA4 em vídeo vertical 9:16 (37,5 s), em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 18/12 no @cerra.ai (comercial: reel + story); 18/12 no TikTok Cerrado Tech (tiktok: comercial); 28/12 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/12 no @cerra.ai (comercial: reel + story); 28/12 no @cerra.ai (post: carrossel do comercial); 12/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
@@ -8714,7 +8972,7 @@
     "data": "2026-12-16",
     "descricao": "Comercial T7 em vídeo vertical 9:16 (36,6 s), refeito em 3D realista, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 16/12 no @cerradofinancas (comercial: reel + story); 16/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 16/12 no @cerradofinancas (comercial: reel + story); 05/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -8760,7 +9018,7 @@
     "data": "2026-12-16",
     "descricao": "Comercial CC8 em cartoon 2D, vertical 9:16 (34 s), com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 16/12 no @cerraclass (comercial: reel + story); 16/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 16/12 no @cerraclass (comercial: reel + story); 07/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, no mesmo dia, no TikTok.",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -9013,7 +9271,7 @@
     "data": "2026-12-14",
     "descricao": "Comercial GA1 do Guia Acadêmico: Reel de 63 s (video-vertical.mp4) e versão curta de 30 s para o story (story-vertical.mp4), com voz e legenda no vídeo.",
     "orientacoes": [
-      "Postar em 14/12 no Facebook Guia Acadêmico (comercial: vídeo); 14/12 no @guiacademico (comercial: reel + story); 14/12 no TikTok Guia Acadêmico (tiktok: comercial); 15/12 no Facebook Guia Acadêmico (post: carrossel do comercial); 18/12 no @guiacademico (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/12 no Facebook Guia Acadêmico (comercial: vídeo); 14/12 no @guiacademico (comercial: reel + story); 15/12 no Facebook Guia Acadêmico (post: carrossel do comercial); 18/12 no @guiacademico (post: carrossel do comercial); 29/12 no TikTok @guiacademico_mentor (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "No Instagram, poste o video-vertical.mp4 como Reel e o story-vertical.mp4 como story no mesmo dia. No TikTok, poste o video-vertical.mp4 (a data está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok."
     ],
@@ -9092,7 +9350,7 @@
     "data": "2026-12-14",
     "descricao": "Comercial C10 em vídeo vertical 9:16 (30,0 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 14/12 no @cerradofinancas (comercial: reel + story); 14/12 no TikTok Cerrado Tech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/12 no @cerradofinancas (comercial: reel + story); 29/12 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -9167,7 +9425,7 @@
     "data": "2026-12-14",
     "descricao": "Comercial CC4 em vídeo vertical 9:16 (33,9 s), refeito em 3D realista no Blender, com locução e legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 14/12 no @cerraclass (comercial: reel + story); 14/12 no TikTok Cerrado Tech (tiktok: comercial); 18/12 no @cerraclass (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/12 no @cerraclass (comercial: reel + story); 18/12 no @cerraclass (post: carrossel do comercial); 02/01 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
       "Use a capa-9x16.png como capa do Reel e do TikTok.",
       "O arquivo legenda-video.srt é opcional (o texto já aparece no vídeo)."
@@ -9252,7 +9510,7 @@
     "data": "2026-12-14",
     "descricao": "Comercial CA1 em vídeo vertical 9:16 (28,8 s), refeito em 3D realista no Blender, com legenda no vídeo. Sai como Reel, story e TikTok.",
     "orientacoes": [
-      "Postar em 14/12 no @cerra.ai (comercial: reel + story); 14/12 no TikTok Cerrado Tech (tiktok: comercial); 23/12 no @cerra.ai (post: carrossel do comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/12 no @cerra.ai (comercial: reel + story); 23/12 no @cerra.ai (post: carrossel do comercial); 31/12 no TikTok @cerradotech (tiktok: comercial). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Vídeo: use a capa-9x16.png como capa do Reel e do TikTok. Para sair no feed do Instagram, use a capa-post-4x5.png (1080x1350).",
       "Carrossel: é um post separado do vídeo, em outro dia. Poste os 6 cartões na ordem (carrossel-01 a 06, 1080x1350) com a legenda do post.",
       "O mesmo vídeo sai como Reel e como story no Instagram da marca e, em outro dia, no TikTok (a data de cada um está na Agenda).",
@@ -10409,59 +10667,6 @@
     }
   },
   {
-    "pasta": "2026-11-comercial-cerrado-tech",
-    "frente": "tech",
-    "serie": "Comercial",
-    "capa": "capa-16x9.png",
-    "titulo": "A empresa que não para",
-    "data": "2026-11-27",
-    "descricao": "Comercial da Cerrado Tech com voz do Renato: das 23h às 8h, a tecnologia trabalha pela empresa — bot de atendimento, digitalização, IA offline, automação, ERP/CRM sob medida, BI automático e segurança. Objetos 3D do site + motion 2D. 70 s, 16:9 e 9:16, voz a -14 LUFS com efeitos CC0.",
-    "orientacoes": [
-      "16:9 para YouTube, LinkedIn, site e apresentações; 9:16 (com legenda karaokê) para Reels, Stories e TikTok.",
-      "Legenda completa em legenda.srt (para subir junto no YouTube/LinkedIn).",
-      "Todas as afirmações vêm do site (/fabrica, CerraZap, Cerrado Docs, Cerra.AI, /dashboards). Sem cidade, número ou cliente.",
-      "Fonte: marketing/conteudo/2026-11-comercial-cerrado-tech/ e marketing/filmes/comercial-tech-v2/."
-    ],
-    "arquivos": [
-      {
-        "nome": "capa-16x9.png",
-        "tipo": "imagem",
-        "kb": 493
-      },
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 416
-      },
-      {
-        "nome": "video-16x9.mp4",
-        "tipo": "video",
-        "kb": 11046
-      },
-      {
-        "nome": "video-vertical.mp4",
-        "tipo": "video",
-        "kb": 10780
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "São 23h. Quem está atendendo o seu cliente agora? 🌙\n\nEnquanto a equipe descansa, a tecnologia certa continua trabalhando:\n\n🤖 Bot com IA que atende no WhatsApp e registra no CRM\n📄 Papel que vira informação, encontrada em segundos\n🔒 IA offline: responde mostrando a fonte, e os dados não saem da empresa\n⚙️ Automação para tudo o que é repetitivo\n📊 Painéis que se atualizam sozinhos (DRE, EBITDA e metas)\n\nÀs 8h, está tudo pronto. ☀️\n\nCerrado Tech: o software que o seu negócio realmente precisa.\n👉 Fale com a gente no WhatsApp (67) 99351-5206 ou pelo link da bio.\n\n#CerradoTech #SoftwareSobMedida #InteligenciaArtificial #IAOffline #Automacao #ChatbotWhatsApp #ERP #CRM #Dashboards #TransformacaoDigital\n"
-      },
-      {
-        "rede": "LinkedIn",
-        "arquivo": "legenda-linkedin.txt",
-        "texto": "São onze da noite. Quem está atendendo o seu cliente agora?\n\nA maioria das empresas ainda depende de alguém acordado, digitando e conferindo planilha para as coisas andarem. A gente acredita em outro jeito: a tecnologia trabalhando pela empresa, inclusive quando a equipe já foi para casa.\n\nNo vídeo, uma noite inteira de trabalho, das 23h às 8h:\n\n→ Um bot com inteligência artificial atende no WhatsApp, entende o pedido e registra tudo no CRM.\n→ A pilha de papel vira informação: o sistema lê cada documento e você encontra o que precisa em segundos.\n→ A IA offline responde mostrando a página de onde tirou a resposta. Sem internet. Os dados nunca saem da empresa.\n→ O que é repetitivo vira automação: follow-up, triagem de documentos, relatório.\n→ ERP e CRM sob medida, do jeito que a sua empresa trabalha. Não o contrário.\n→ Os números chegam sozinhos no painel: DRE, EBITDA e metas, sem ninguém mexer em planilha.\n→ E tudo revisado e protegido, porque segurança vem de fábrica.\n\nCerrado Tech. Fábrica de software e inteligência artificial.\nO software que o seu negócio realmente precisa.\n\nQuer ver como isso ficaria na sua operação? Conte o seu processo:\ncerradofinancas.com.br/fabrica · WhatsApp (67) 99351-5206\n\n#CerradoTech #SoftwareSobMedida #InteligenciaArtificial #IAOffline #Automacao #TransformacaoDigital #ERP #CRM #BI\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-comercial-cerrado-tech.zip",
-      "kb": 897
-    }
-  },
-  {
     "pasta": "2026-11-cerrafood-estoque",
     "frente": "cerrafood",
     "serie": "Série CerraFood",
@@ -10699,7 +10904,7 @@
     "data": "2026-11-26",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 15 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 26/11 no @guiacademico (carrossel + story); 01/12 no @guiacademico (reel: carrossel animado); 25/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 26/11 no @guiacademico (carrossel + story); 01/12 no @guiacademico (reel: carrossel animado); 31/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -10864,7 +11069,7 @@
     "data": "2026-11-24",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 14 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 24/11 no @guiacademico (carrossel + story); 30/11 no @guiacademico (reel: carrossel animado); 24/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 24/11 no @guiacademico (carrossel + story); 30/11 no @guiacademico (reel: carrossel animado); 30/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -11002,52 +11207,6 @@
     "pacote": {
       "nome": "2026-11-contabil-lucro-presumido.zip",
       "kb": 225
-    }
-  },
-  {
-    "pasta": "2026-11-filme-tech-v2",
-    "frente": "tech",
-    "serie": "Filme da frente · v2",
-    "capa": "capa-16x9.png",
-    "titulo": "Seu processo ainda mora em planilhas?",
-    "data": "2026-11-23",
-    "descricao": "Filme da frente Cerrado Tech · v2: a bancada de montagem e o motor de engrenagens. 32 s, 16:9 e 9:16.",
-    "orientacoes": [
-      "Vídeo mudo. 16:9 para site e YouTube; 9:16 para Reels, Stories e TikTok.",
-      "O filme usa a timeline.json (fonte/timeline.json) como storyboard em números."
-    ],
-    "arquivos": [
-      {
-        "nome": "capa-16x9.png",
-        "tipo": "imagem",
-        "kb": 419
-      },
-      {
-        "nome": "capa-9x16.png",
-        "tipo": "imagem",
-        "kb": 441
-      },
-      {
-        "nome": "video-16x9.mp4",
-        "tipo": "video",
-        "kb": 5868
-      },
-      {
-        "nome": "video-9x16.mp4",
-        "tipo": "video",
-        "kb": 5814
-      }
-    ],
-    "legendas": [
-      {
-        "rede": "Instagram",
-        "arquivo": "legenda-instagram.txt",
-        "texto": "Seu processo ainda mora em planilhas?\n\nERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa (SAP®, TOTVS, Power BI, bancos e notas fiscais).\nO código é seu: 100% customizado, sem amarras de fornecedor.\n\nConte o seu processo no WhatsApp (67) 99351-5206.\ncerradofinancas.com.br/fabrica\n\n#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso\n"
-      }
-    ],
-    "pacote": {
-      "nome": "2026-11-filme-tech-v2.zip",
-      "kb": 851
     }
   },
   {
@@ -11282,7 +11441,7 @@
     "data": "2026-11-22",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 13 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 22/11 no @guiacademico (carrossel + story); 29/11 no @guiacademico (reel: carrossel animado); 23/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 22/11 no @guiacademico (carrossel + story); 29/11 no @guiacademico (reel: carrossel animado); 29/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -11579,7 +11738,7 @@
     "data": "2026-11-20",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 12 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 20/11 no @guiacademico (carrossel + story); 28/11 no @guiacademico (reel: carrossel animado); 22/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 20/11 no @guiacademico (carrossel + story); 28/11 no @guiacademico (reel: carrossel animado); 28/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -12107,7 +12266,7 @@
     "data": "2026-11-18",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 11 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 18/11 no @guiacademico (carrossel + story); 27/11 no @guiacademico (reel: carrossel animado); 21/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 18/11 no @guiacademico (carrossel + story); 27/11 no @guiacademico (reel: carrossel animado); 27/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -12410,7 +12569,7 @@
     "data": "2026-11-16",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 10 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 16/11 no @guiacademico (carrossel + story); 25/11 no @guiacademico (reel: carrossel animado); 20/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 16/11 no @guiacademico (carrossel + story); 25/11 no @guiacademico (reel: carrossel animado); 26/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -12842,7 +13001,7 @@
     "data": "2026-11-14",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 9 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 14/11 no @guiacademico (carrossel + story); 23/11 no @guiacademico (reel: carrossel animado); 19/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 14/11 no @guiacademico (carrossel + story); 23/11 no @guiacademico (reel: carrossel animado); 25/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -13293,7 +13452,7 @@
     "data": "2026-11-12",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 8 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 12/11 no @guiacademico (carrossel + story); 21/11 no @guiacademico (reel: carrossel animado); 18/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 12/11 no @guiacademico (carrossel + story); 21/11 no @guiacademico (reel: carrossel animado); 24/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -13701,7 +13860,7 @@
     "data": "2026-11-10",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 7 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 10/11 no @guiacademico (carrossel + story); 19/11 no @guiacademico (reel: carrossel animado); 17/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 10/11 no @guiacademico (carrossel + story); 19/11 no @guiacademico (reel: carrossel animado); 23/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -14169,7 +14328,7 @@
     "data": "2026-11-08",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 6 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 08/11 no @guiacademico (carrossel + story); 17/11 no @guiacademico (reel: carrossel animado); 16/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 08/11 no @guiacademico (carrossel + story); 17/11 no @guiacademico (reel: carrossel animado); 22/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -14678,7 +14837,7 @@
     "data": "2026-11-05",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 5 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 05/11 no @guiacademico (carrossel + story); 15/11 no @guiacademico (reel: carrossel animado); 15/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 05/11 no @guiacademico (carrossel + story); 15/11 no @guiacademico (reel: carrossel animado); 21/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -14821,7 +14980,7 @@
     "data": "2026-11-04",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 4 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 04/11 no @guiacademico (carrossel + story); 13/11 no @guiacademico (reel: carrossel animado); 14/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 04/11 no @guiacademico (carrossel + story); 13/11 no @guiacademico (reel: carrossel animado); 20/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -15139,7 +15298,7 @@
     "data": "2026-11-03",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 3 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 03/11 no @guiacademico (carrossel + story); 11/11 no @guiacademico (reel: carrossel animado); 13/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 03/11 no @guiacademico (carrossel + story); 11/11 no @guiacademico (reel: carrossel animado); 19/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -15386,7 +15545,7 @@
     "data": "2026-11-02",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 2 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 02/11 no @guiacademico (carrossel + story); 09/11 no @guiacademico (reel: carrossel animado); 12/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 02/11 no @guiacademico (carrossel + story); 09/11 no @guiacademico (reel: carrossel animado); 18/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -15584,7 +15743,7 @@
     "data": "2026-11-01",
     "descricao": "Série do Guia Acadêmico, consultoria acadêmica (caderno 1 de 15), na identidade própria \"Artigo\".",
     "orientacoes": [
-      "Postar em 01/11 no @guiacademico (carrossel + story); 06/11 no @guiacademico (reel: carrossel animado); 11/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 01/11 no @guiacademico (carrossel + story); 06/11 no @guiacademico (reel: carrossel animado); 17/01 no Facebook Guia Acadêmico (carrossel). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: no Instagram, na ordem (carrossel-01 a 06); no LinkedIn, subir os 6 PNGs como documento.",
       "Story: adicionar o sticker de link para https://guiacademico.com.br",
@@ -15923,7 +16082,7 @@
     "data": "2026-10-31",
     "descricao": "Post de apresentação do Guia Acadêmico (\"Prazer, Guia Acadêmico\"), para fixar no topo do perfil @guiacademico.",
     "orientacoes": [
-      "Postar em 31/10 no @guiacademico (apresentação: carrossel + story (fixar no perfil)); 07/11 no @guiacademico (reel: apresentação animada); 10/01 no Facebook Guia Acadêmico (apresentação: carrossel (fixar no perfil)). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
+      "Postar em 31/10 no @guiacademico (apresentação: carrossel + story (fixar no perfil)); 07/11 no @guiacademico (reel: apresentação animada); 15/01 no Facebook Guia Acadêmico (apresentação: carrossel (fixar no perfil)). Agenda de 12/12: a partir de 14/12 cada Instagram posta seg, qua e sex um carrossel e, ao lado, um vídeo; o TikTok repete no mesmo dia o vídeo do Reel; o Facebook do Guia Acadêmico posta todo dia; domingo no Instagram só data comemorativa.",
       "É o primeiro post do @guiacademico: fixar no topo do perfil.",
       "Facebook: postar a arte única (facebook.png) no feed, no lugar do carrossel. A legenda do Facebook já traz o link do WhatsApp clicável.",
       "Carrossel: carrossel-01 a 06, na ordem. No LinkedIn, os PNGs como documento.",

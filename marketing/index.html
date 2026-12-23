@@ -412,7 +412,7 @@
     <section class="vista" id="v-como-usar" hidden>
       <h2 class="h-sec">Passo a passo para postar</h2>
       <div class="passos">
-        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico: na segunda, quarta e sexta, um carrossel e um vídeo por conta; domingo só data comemorativa), <strong>TikTok</strong> (Cerrado Tech e Guia Acadêmico, o mesmo vídeo do Reel no mesmo dia) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Cada post já mostra a capa, o começo do texto e o botão de copiar a legenda. Os vídeos saem como Reel e story e alternam comerciais gravados ou 3D com cartoons 2D; se não houver vídeo novo no dia, saem dois carrosséis. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
+        <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico: na segunda, quarta e sexta, um carrossel e um vídeo por conta; domingo só data comemorativa), <strong>TikTok</strong> (@cerradotech e @guiacademico_mentor, a partir de 28/12: o mesmo vídeo do Reel no mesmo dia e, na terça, quinta e sábado, um dos vídeos da estreia, até acabarem) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Cada post já mostra a capa, o começo do texto e o botão de copiar a legenda. Os vídeos saem como Reel e story e alternam comerciais gravados ou 3D com cartoons 2D; se não houver vídeo novo no dia, saem dois carrosséis. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
         <div class="passo"><b>2</b><h3>Abra o post</h3><p>Clique no post. No topo, o quadro <strong>O que postar</strong> traz só as peças e a legenda daquele dia e daquela rede. As <strong>orientações</strong> (ordem dos slides, link do story) e o resto da campanha vêm logo abaixo.</p></div>
         <div class="passo"><b>3</b><h3>Baixe as peças</h3><p><strong>Baixar pacote (.zip)</strong> traz todas as imagens e legendas. Os vídeos (.mp4) baixam um a um, no botão de cada vídeo.</p></div>
         <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Toque em <strong>Copiar legenda</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
@@ -634,7 +634,7 @@
       }
       const contas = agenda.contas.filter(ct => !redes.length || (ct.rede || 'instagram') === redeAgenda);
       // a partir de ritmo.desde cada conta só posta nos seus dias da semana (0 = segunda); nos outros, folga.
-      // Os TikToks começam em ritmo.desde: antes disso a coluna fica vazia.
+      // Os TikToks começam em 28/12: antes disso a coluna fica vazia.
       const folga = (ct, d, iso) => !!ritmo.desde && (iso >= ritmo.desde
         ? !((ritmo.dias || {})[ct.id] || []).includes((d.getDay() + 6) % 7)
         : ct.id.startsWith('tiktok'));
@@ -662,7 +662,7 @@
 
       const INTRO = {
         instagram: 'Na <b>segunda, quarta e sexta</b>, cada Instagram posta <b>um carrossel e um vídeo</b> (Reel e story); sem vídeo novo, saem dois carrosséis. Domingo só tem data comemorativa. Quando o conteúdo novo de uma conta acaba, os posts se repetem (marcados como <b>repetição</b>).',
-        tiktok: 'O TikTok posta <b>no mesmo dia o mesmo vídeo do Reel</b>: suba o mesmo arquivo nas duas redes, com a capa indicada. A legenda daqui já é a do TikTok.',
+        tiktok: 'O TikTok posta <b>no mesmo dia o mesmo vídeo do Reel</b>: suba o mesmo arquivo nas duas redes, com a capa indicada. Na <b>terça, quinta e sábado</b> entra <b>um vídeo da estreia</b>, dos que já saíram no Instagram, até acabarem. A legenda daqui já é a do TikTok.',
         facebook: 'O Facebook é só do <b>Guia Acadêmico</b>, com <b>1 post por dia</b>: quase sempre um carrossel ou post único; os dois vídeos da marca entram uma vez por ciclo.',
       };
       document.getElementById('intro-agenda').innerHTML =

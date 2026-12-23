@@ -90,12 +90,16 @@ PECA_IG = "Comercial: Reel + story"
 PECA_POST = "Post: carrossel do comercial"
 PECA_TT = "TikTok: comercial"
 TIKTOKS = [
-    dict(id="tiktok-cerradotech", nome="TikTok Cerrado Tech", arroba="Cerrado Tech", cor="#111111", rede="tiktok",
+    dict(id="tiktok-cerradotech", nome="TikTok @cerradotech", arroba="@cerradotech", cor="#111111", rede="tiktok",
          frentes=["tech", "contabilidade", "cerraai", "cerraclass"], contas=["cerradofinancas", "cerraai", "cerraclass"]),
-    dict(id="tiktok-guiacademico", nome="TikTok Guia Acadêmico", arroba="Guia Acadêmico", cor="#4b5563", rede="tiktok",
+    dict(id="tiktok-guiacademico", nome="TikTok @guiacademico_mentor", arroba="@guiacademico_mentor", cor="#4b5563", rede="tiktok",
          frentes=["guiacademico"], contas=["guiacademico"]),
 ]
 TIKTOK_IDS = {t["id"] for t in TIKTOKS}
+# Estreia dos dois perfis (23/12: estavam vazios). Daqui em diante, seg, qua e sex o TikTok posta o vídeo do Reel do dia;
+# os vídeos que já tinham saído só no Instagram entram um por dia na ter, qui e sáb, até acabarem.
+TIKTOK_DESDE = date(2026, 12, 28)
+DIAS_ESTREIA = {1, 3, 5}
 FACEBOOK = dict(id="facebook-guiacademico", nome="Facebook Guia Acadêmico", arroba="Guia Acadêmico", cor="#1877f2",
                 rede="facebook", frentes=["guiacademico"])
 EXTRAS = {t["id"] for t in TIKTOKS} | {FACEBOOK["id"]}
@@ -108,12 +112,12 @@ ORDEM_VIDEOS = {
     "cerradofinancas": ["C10", "T7", "C2", "T8", "C4", "AC1", "C3", "C1", "T2", "AC2", "AC3", "T3", "AC4", "T5", "AC5", "T6", "AC6", "C5", "C8", "T7-2D",
                         "chamada-credito", "C9-2D", "C6-2D", "chamada-consultoria", "T5-2D", "C9",
                         "chamada-cerrafood", "C7-2D", "C6", "chamada-institucional", "T3-2D", "C7", "T6-2D",
-                        "chamada-tech", "chamada-contabilidade"],
+                        "chamada-tech", "chamada-contabilidade", "T1", "C11", "T4", "C12"],
     "cerraai": ["CA1", "CA4", "CA2", "CA3", "CA5", "CA6", "CA7", "CA8", "CA3-2D", "chamada-cerraai"],
     # CC9 (IA na Farma) por último: o vídeo fala com propagandistas e a página do curso ainda precisa ser publicada assim
     "cerraclass": ["CC4", "CC8-2D", "CC2", "CC5-2D", "chamada-cerraclass", "CC3-2D", "CC4-2D", "CC1-2D",
                    "filme-videocomia", "CC2-2D", "CC6-2D", "CC10-2D", "CC7-2D", "CC12-2D", "CC11-2D", "CC9-2D"],
-    "guiacademico": ["GA1", "chamada-guiacademico"],
+    "guiacademico": ["GA1", "chamada-guiacademico", "GA2", "GA4", "GA3"],
 }
 # contas com poucos vídeos: distância mínima, em dias, entre um vídeo e outro (nos outros dias saem dois carrosséis)
 ESPACO_VIDEO = {"cerraai": 4, "guiacademico": 7}
@@ -125,6 +129,10 @@ CARROSSEL_DIA = {"CA1": date(2026, 12, 23), "CA4": date(2026, 12, 28), "CA2": da
                  "C3": date(2027, 1, 8), "C1": date(2027, 1, 13),
                  "AC1": date(2027, 1, 6), "CA3": date(2027, 1, 8), "CA5": date(2027, 1, 13), "T2": date(2027, 1, 15),
                  "CA6": date(2027, 1, 18), "AC2": date(2027, 1, 20), "T3": date(2027, 1, 25), "AC3": date(2027, 1, 29)}
+# Facebook: comerciais que chegaram com a agenda andando entram num dia certo, sem mudar o que já saiu.
+# id: (dia do vídeo, dia do carrossel), em geral um dia e cinco dias depois do Instagram
+FACEBOOK_NOVOS = {"GA2": (date(2026, 12, 29), date(2027, 1, 2)), "GA4": (date(2027, 1, 5), date(2027, 1, 9)),
+                  "GA3": (date(2027, 1, 12), date(2027, 1, 16))}
 # não repetir: o carrossel antigo do IA na Farma fala com donos de farmácia, e o curso é para propagandistas (12/12)
 # nem o C10, que fala da virada de dezembro para janeiro
 NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-proposta-na-virada"}
@@ -432,12 +440,19 @@ def main():
     fim = max([d for d in novos_ate.values() if d] + [data_fixa(c["pasta"]) for c in fixas] + [anterior.get("fim", corte)])
 
     # Facebook do Guia Acadêmico: todo dia, os comerciais e depois a fila inteira da conta, em ciclo
-    fb_fila = [post(c, PECA_IG.replace("Reel + story", "vídeo"), "video-vertical.mp4") for c in com_ig["guiacademico"]] + \
-        [post(c, PECA_POST) for c in com_ig["guiacademico"] if "carrossel-01.png" in c["arquivos"]] + \
+    fb_video = lambda c: post(c, PECA_IG.replace("Reel + story", "vídeo"), "video-vertical.mp4")
+    fb_antigos = [c for c in com_ig["guiacademico"] if c["id"] not in FACEBOOK_NOVOS]
+    fb_fila = [fb_video(c) for c in fb_antigos] + \
+        [post(c, PECA_POST) for c in fb_antigos if "carrossel-01.png" in c["arquivos"]] + \
         fila_so_facebook(so_facebook) + \
         [post(c, "Chamada de 15 s: vídeo", "video-9x16.mp4") for c in chamadas if c["frente"] == "guiacademico"] + \
         [{**p, "peca": p["peca"].replace(" + story", "")} for p in filas["guiacademico"]
          if p["arquivo"] != ANIMADO and p["pasta"] not in so_video]
+    novos_fb = {c["id"]: c for c in com_ig["guiacademico"] if c["id"] in FACEBOOK_NOVOS}
+    encaixes = sorted([(FACEBOOK_NOVOS[k][0], fb_video(c)) for k, c in novos_fb.items()] +
+                      [(FACEBOOK_NOVOS[k][1], post(c, PECA_POST)) for k, c in novos_fb.items()], key=lambda x: x[0])
+    for d, p in encaixes:  # um post por dia: a posição na fila é o número de dias desde o começo
+        fb_fila.insert((d - RITMO_DESDE).days, p)
     facebook = []
     for i, d in enumerate(vagas(FACEBOOK["id"], RITMO_DESDE)):
         if d.isoformat() > fim or not fb_fila:
@@ -451,12 +466,21 @@ def main():
 
     posts = list(congelados) + facebook
     tt_de = {c: t["id"] for t in TIKTOKS for c in t["contas"]}
+    atrasados = {t["id"]: [] for t in TIKTOKS}
     for conta in filas:
         for p in montar(conta, date.fromisoformat(fim))[0]:
             posts.append(p)
             # o TikTok posta no mesmo dia o mesmo vídeo do Reel
             if p["peca"] in (PECA_IG, PECA_CHAMADA):
-                posts.append({**p, "peca": PECA_TT if p["peca"] == PECA_IG else "TikTok: chamada de 15 s", "conta": tt_de[conta]})
+                tt = {**p, "peca": PECA_TT if p["peca"] == PECA_IG else "TikTok: chamada de 15 s", "conta": tt_de[conta]}
+                (posts if p["data"] >= TIKTOK_DESDE.isoformat() else atrasados[tt_de[conta]]).append(tt)
+    for fila in atrasados.values():
+        d = TIKTOK_DESDE
+        for p in sorted(fila, key=lambda p: p["data"]):
+            while d.weekday() not in DIAS_ESTREIA:
+                d += timedelta(days=1)
+            posts.append({**p, "data": d.isoformat()})
+            d += timedelta(days=1)
     for t in TIKTOKS:
         novos_ate[t["id"]] = max((p["data"] for p in posts if p["conta"] == t["id"]), default=None)
     # datas comemorativas: no dia fixo (domingo inclusive), além dos posts normais da conta
@@ -496,14 +520,15 @@ def main():
         "por_dia": {**POR_DIA, **{c["id"]: 1 for c in TIKTOKS + [FACEBOOK]}},
         "ritmo": {
             "desde": corte,
-            "dias": {c["id"]: sorted(TODOS_OS_DIAS if c["id"] == FACEBOOK["id"] else DIAS_INSTAGRAM) for c in contas},
+            "dias": {c["id"]: sorted(TODOS_OS_DIAS if c["id"] == FACEBOOK["id"] else
+                                     DIAS_INSTAGRAM | DIAS_ESTREIA if c["id"] in TIKTOK_IDS else DIAS_INSTAGRAM) for c in contas},
             "texto": {c["id"]: ("1 post por dia" if c["id"] == FACEBOOK["id"] else
-                                "o vídeo do Reel, no mesmo dia" if c["id"] in TIKTOK_IDS else
+                                "o vídeo do Reel, no mesmo dia, e um da estreia na ter, qui e sáb" if c["id"] in TIKTOK_IDS else
                                 "vídeo + carrossel seg, qua e sex") for c in contas},
         },
         "redes": [
             dict(id="instagram", nome="Instagram", texto="Um carrossel e um vídeo por conta na segunda, quarta e sexta"),
-            dict(id="tiktok", nome="TikTok", texto="O vídeo do Reel, no mesmo dia"),
+            dict(id="tiktok", nome="TikTok", texto="O vídeo do Reel, no mesmo dia, em @cerradotech e @guiacademico_mentor"),
             dict(id="facebook", nome="Facebook", texto="Guia Acadêmico, 1 post por dia"),
         ],
         "contas": [{k: c[k] for k in ("id", "nome", "arroba", "cor", "frentes", "rede")} for c in contas],
