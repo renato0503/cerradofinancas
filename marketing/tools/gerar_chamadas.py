@@ -37,7 +37,7 @@ DADOS = {
         gancho="Quantas planilhas ainda seguram o seu processo?",
         c2_tit="ERP, CRM e IA offline.", c2_sub="E-commerce, dashboards e integrações, sob medida.",
         c3_tit="Conversa com o que você já usa.", c3_sub="SAP®, TOTVS, Power BI, bancos e notas fiscais.",
-        c4_tit="O código é seu.", c4_sub="100% customizado, sem amarras de fornecedor.",
+        c4_tit="Feito sob medida.", c4_sub="Cada função nasce de uma necessidade real.",
         fecho="Conte o seu processo.",
         botao="WhatsApp (67) 99351-5206",
         site="cerradofinancas.com.br/fabrica",
