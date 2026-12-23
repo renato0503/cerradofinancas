@@ -63,7 +63,7 @@ PECAS = {
            "#CerradoTech #Dashboards #BI #SoftwareSobMedida #GestaoEmpresarial"),
     "TB1": ("tabellia", "O balcão volta a respirar",
             "Balcão cheio, telefone tocando, e o escrevente digitando pela terceira vez o mesmo nome. A certidão do livro antigo? Sumiu igual meia na máquina de lavar. 🧦",
-            "A Tabellia nasceu dentro da Cerrado Tech para unir software e consultoria na rotina dos cartórios: formulário digital, dúvidas de prazo respondidas com as regras da serventia e busca no acervo, com implantação, treinamento e suporte.",
+            "A Tabellia nasceu dentro da Cerrado Tech para unir software e consultoria na rotina dos cartórios: formulário digital, dúvidas de prazo respondidas com as regras da serventia e busca no acervo.",
             "A certidão sumiu igual meia na máquina de lavar. 🧦",
             "#Tabellia #Cartorios #Serventias #CartorioDigital #Digitalizacao"),
     "TB2": ("tabellia", "CartorioForms: chega de digitar de novo",

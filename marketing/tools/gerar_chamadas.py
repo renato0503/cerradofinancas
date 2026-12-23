@@ -44,7 +44,7 @@ DADOS = {
         legenda_ig=(
             "Quantas planilhas ainda seguram o seu processo?\n\n"
             "ERP, CRM, IA offline, e-commerce e dashboards sob medida — integrados ao que a empresa já usa.\n"
-            "O código é seu: sem amarras de fornecedor.\n\n"
+            "\n"
             "Conte o seu processo no WhatsApp (67) 99351-5206.\n"
             "cerradofinancas.com.br/fabrica\n\n"
             "#CerradoTech #SoftwareSobMedida #ERP #CRM #IAoffline #Dashboards #Cuiaba #MatoGrosso"

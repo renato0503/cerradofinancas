@@ -212,9 +212,9 @@ CAPACIDADES = [
          pratica="Sistemas prontos que você revende com a própria marca: contabilidade, consultoria, educação e outros.",
          sinais=[("Seu cliente pede tecnologia", "E você não tem uma fábrica de software"),
                  ("Construir do zero não compensa", "Para oferecer o que já existe pronto"),
-                 ("Quem dá o suporte?", "Quando o cliente liga, alguém precisa resolver")],
+                 ("Sua marca fica de fora", "O cliente usa o sistema com o nome de outro")],
          entregas=["Identidade visual do cliente no produto", "Plano de revenda e margens",
-                   "Suporte técnico da Cerrado por trás"],
+                   "Sistemas de contabilidade, consultoria e educação"],
          cta="Quer ter *o seu próprio produto*?",
          tags="#WhiteLabel #Revenda #SaaS #Parceria"),
     dict(slug="web3", nome="Web3 & Blockchain", sigla="Web3", tecnico="Smart Contracts · Tokens",
@@ -300,7 +300,7 @@ def carrossel(c, entrega):
     n = len(c["sigla"])
     tam = 230 if n <= 4 else 150 if n <= 8 else 118
     s.append(slide(f"""    <span class="kicker"><i class="ph-bold ph-book-open-text"></i> {escape(c['nome'])}, na prática</span>
-    <p style="font-size: {tam}px; font-weight: 900; line-height: .9; letter-spacing: -0.04em; color: var(--acento); margin: 10px 0 26px">{escape(c['sigla'])}</p>
+    <p style="font-size: {tam}px; font-weight: 900; line-height: .9; letter-spacing: -0.04em; color: var(--acento); margin: 40px 0 26px">{escape(c['sigla'])}</p>
     <h2 class="titulo">{escape(c['tecnico'])}</h2>
     <p class="sub" style="font-size: 44px; line-height: 1.32; color: #fff">{escape(c['pratica'])}</p>{extra}""", ""))
 

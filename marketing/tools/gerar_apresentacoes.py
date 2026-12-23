@@ -256,7 +256,6 @@ def cerradotech():
 Somos a fábrica de software da Cerrado Finanças & Tech. Construímos ERPs, CRMs, IA (inclusive offline), e-commerce, compliance e dashboards, para empresas e para a gestão pública.
 
 ▪️ 100% customizado: cada função nasce de uma necessidade real
-▪️ O código é seu, sem amarras de fornecedor
 ▪️ Integra com SAP®, TOTVS, Power BI, bancos e notas fiscais
 
 Daqui nasceram o Cerra.AI, as soluções GovTech, a CerraClass e as startups do nosso venture builder.
@@ -268,7 +267,7 @@ Conte o seu processo: WhatsApp {WHATS}
 """
     li = f"""Prazer, Cerrado Tech.
 
-Somos a fábrica de software da Cerrado Finanças & Tech: ERPs, CRMs, Inteligência Artificial (inclusive offline), e-commerce, compliance e dashboards, construídos em torno do processo de cada cliente, no mercado privado e na gestão pública. O código é do cliente, sem amarras de fornecedor.
+Somos a fábrica de software da Cerrado Finanças & Tech: ERPs, CRMs, Inteligência Artificial (inclusive offline), e-commerce, compliance e dashboards, construídos em torno do processo de cada cliente, no mercado privado e na gestão pública.
 
 Do ecossistema nasceram o Cerra.AI, as soluções GovTech (GovDash, Edu, GovRH e Docs), a CerraClass e as startups do nosso venture builder.
 
