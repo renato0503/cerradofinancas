@@ -107,10 +107,10 @@
     .post-abrir { display: grid; grid-template-columns: 62px 1fr; gap: 10px; align-items: start; text-align: left; border: 0; background: none; cursor: pointer; padding: 0; font: inherit; color: var(--texto); }
     .post-abrir:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; border-radius: 6px; }
     .post .thumb { position: relative; display: block; width: 62px; }
-    .post .thumb img { width: 62px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 7px; background: #0b1324; display: block; }
+    .post .thumb img { width: 62px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 7px; background: #0b1324; display: block; }
     .post .thumb.video img { aspect-ratio: 9 / 16; }
     .post .thumb i { position: absolute; right: 4px; bottom: 4px; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 0, 0, .68); color: #fff; font-size: 9px; font-style: normal; display: flex; align-items: center; justify-content: center; }
-    .post .ico { width: 62px; aspect-ratio: 4 / 5; border-radius: 7px; background: #0b1324; display: flex; align-items: center; justify-content: center; color: #fff; }
+    .post .ico { width: 62px; aspect-ratio: 3 / 4; border-radius: 7px; background: #0b1324; display: flex; align-items: center; justify-content: center; color: #fff; }
     .tipo { display: inline-block; font-size: .64rem; font-weight: 900; letter-spacing: .5px; text-transform: uppercase; border-radius: 5px; padding: 3px 6px; margin-bottom: 5px; background: #e0e7ff; color: #1e3a8a; }
     .tipo.video { background: #dcfce7; color: #14532d; }
     .tipo.cartoon { background: #fef3c7; color: #78350f; }
@@ -160,7 +160,7 @@
     .link-kit { font-size: .87rem; font-weight: 800; color: var(--azul); background: none; border: 0; cursor: pointer; }
     .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 16px; }
     .card { text-align: left; background: #fff; border: 1px solid var(--borda); border-radius: 14px; overflow: hidden; cursor: pointer; padding: 0; display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
-    .card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #0b1324; display: block; }
+    .card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #0b1324; display: block; }
     .card div { padding: 10px 12px 12px; }
     .card small { font-size: .74rem; font-weight: 700; color: var(--verde); text-transform: uppercase; letter-spacing: .6px; }
     .card strong { display: block; font-size: .9rem; line-height: 1.35; margin-top: 4px; color: var(--texto); }
@@ -227,7 +227,10 @@
     .previa { background: #0b1324; display: flex; align-items: center; justify-content: center; }
     .previa img, .previa video { width: 100%; height: auto; display: block; }
     .previa .lottie { width: 80%; aspect-ratio: 1; margin: 10% 0; }
-    .previa a.pdf { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 100%; aspect-ratio: 4 / 5; color: #fff; text-decoration: none; }
+    .passos-feed { background: #fff6df; color: #2b2205; border: 1px solid #e3bf5c; border-radius: 12px; padding: 14px 18px; margin: 0 0 16px; }
+    .passos-feed .pf-titulo { font-weight: 700; margin: 0 0 6px; }
+    .passos-feed ol { margin: 0; padding-left: 22px; line-height: 1.55; }
+    .previa a.pdf { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 100%; aspect-ratio: 3 / 4; color: #fff; text-decoration: none; }
     .previa a.pdf b { font-size: 1.6rem; font-weight: 900; border: 3px solid #fff; border-radius: 8px; padding: 10px 14px; }
     .previa a.pdf span { font-size: .8rem; opacity: .8; }
     .previa a { display: contents; }
@@ -415,14 +418,15 @@
         <div class="passo"><b>1</b><h3>Veja a agenda</h3><p>Na aba <strong>Agenda</strong>, escolha a rede: <strong>Instagram</strong> (@cerradofinancas, @cerra.ai, @cerraclass e @guiacademico: na segunda, quarta e sexta, um carrossel e um vídeo por conta; domingo só data comemorativa), <strong>TikTok</strong> (@cerradotech e @guiacademico_mentor, a partir de 28/12: o mesmo vídeo do Reel no mesmo dia e, na terça, quinta e sábado, um dos vídeos da estreia, até acabarem) ou <strong>Facebook</strong> (só o Guia Acadêmico, 1 post por dia). Só aparecem os dias com post. Cada post já mostra a capa, o começo do texto e o botão de copiar a legenda. Os vídeos saem como Reel e story e alternam comerciais gravados ou 3D com cartoons 2D; se não houver vídeo novo no dia, saem dois carrosséis. Quando acaba o conteúdo novo de uma conta, os posts dela se repetem desde o mais antigo (aparecem como "repetição"). Nas datas comemorativas nacionais sai um post a mais no dia.</p></div>
         <div class="passo"><b>2</b><h3>Abra o post</h3><p>Clique no post. No topo, o quadro <strong>O que postar</strong> traz só as peças e a legenda daquele dia e daquela rede. As <strong>orientações</strong> (ordem dos slides, link do story) e o resto da campanha vêm logo abaixo.</p></div>
         <div class="passo"><b>3</b><h3>Baixe as peças</h3><p><strong>Baixar pacote (.zip)</strong> traz todas as imagens e legendas. Os vídeos (.mp4) baixam um a um, no botão de cada vídeo.</p></div>
-        <div class="passo"><b>4</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Toque em <strong>Copiar legenda</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
+        <div class="passo"><b>4</b><h3>Escolha o formato 3:4</h3><p>No Instagram, o post de imagem abre <strong>quadrado</strong> e corta a arte em cima e embaixo. Na tela de escolher as fotos, toque no <strong>ícone de formato</strong>, no canto da prévia, e escolha <strong>3:4</strong>. A escolha feita na primeira imagem vale para o carrossel inteiro.</p></div>
+        <div class="passo"><b>5</b><h3>Copie a legenda</h3><p>Cada rede tem a sua legenda pronta. Toque em <strong>Copiar legenda</strong> e cole na postagem, sem cortar o aviso legal quando houver.</p></div>
       </div>
 
       <h2 class="h-sec">O que é cada arquivo</h2>
       <dl class="glossario">
-        <div><dt>carrossel-01 a 06.png</dt><dd>Os slides do carrossel do feed (1080×1350). Poste na ordem dos números.</dd></div>
+        <div><dt>carrossel-01 a 06.png</dt><dd>Os slides do carrossel do feed (1080×1440, formato 3:4). Poste na ordem dos números.</dd></div>
         <div><dt>story.png</dt><dd>O story (1080×1920). Adicione o sticker de link indicado nas orientações.</dd></div>
-        <div><dt>facebook.png</dt><dd>A arte única do Facebook (1080×1350), no lugar do carrossel. Vai com a legenda do Facebook, que já traz o link do WhatsApp clicável.</dd></div>
+        <div><dt>facebook.png</dt><dd>A arte única do Facebook (1080×1440), no lugar do carrossel. Vai com a legenda do Facebook, que já traz o link do WhatsApp clicável.</dd></div>
         <div><dt>video-vertical.mp4 / video-9x16.mp4</dt><dd>O vídeo do dia (1080×1920): vai para Reels, Stories e TikTok. O selo <b>Cartoon 2D</b> marca a versão em desenho; os outros são gravados ou em 3D. O video-16x9.mp4, quando existe, é para YouTube, LinkedIn e site.</dd></div>
         <div><dt>capa-9x16.png</dt><dd>A capa do vídeo. Escolha essa imagem como capa do Reel e do TikTok na hora de postar.</dd></div>
         <div><dt>reel-*.mp4</dt><dd>Reels das primeiras campanhas (outubro).</dd></div>
@@ -873,6 +877,15 @@
       mostrarDetalhe(h.slice(3));
     }
 
+    // o Instagram abre o post quadrado: sem escolher 3:4, a arte sai cortada em cima e embaixo
+    function passosFeed(n) {
+      const li = (...x) => el('li', {}, ...x), b = t => el('strong', { text: t });
+      return el('div', { class: 'passos-feed' }, el('p', { class: 'pf-titulo', text: 'Para a imagem não sair cortada' }), el('ol', {},
+        li('No aplicativo do Instagram, toque em ', b('+'), ' e em ', b('Post'), '.'),
+        li(n > 1 ? `Selecione as ${n} imagens na ordem dos números.` : 'Selecione a imagem.'),
+        li('Toque no ', b('ícone de formato'), ', no canto da prévia, e escolha ', b('3:4'), '. O Instagram começa no quadrado.'),
+        li('Confira se o rodapé com a marca aparece na prévia. Se aparecer, avance.')));
+    }
     function quadroPostar(c, p) {
       const pecas = pecasDo(c, p), l = legendaDo(c, p);
       const video = p.arquivo && pecas.some(a => a.nome === p.arquivo);
@@ -881,6 +894,7 @@
       const conta = agenda.contas.find(x => x.id === p.conta) || {};
       return el('section', { class: 'postar' },
         el('h3', { text: `O que postar · ${nomeDia(dataLocal(p.data))}, ${{ instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook' }[conta.rede]} ${conta.arroba}` }),
+        !video && conta.rede === 'instagram' && pecas.some(a => a.tipo === 'imagem') ? passosFeed(pecas.filter(a => a.tipo === 'imagem').length) : null,
         grade, l ? cardLegenda(l, 'Texto da postagem') : null);
     }
 
