@@ -38,7 +38,8 @@
     .topo .container { display: flex; align-items: center; gap: 20px; }
     .topo img { width: 64px; height: auto; flex-shrink: 0; }
     .topo h1 { font-size: clamp(1.45rem, 4vw, 2rem); font-weight: 900; letter-spacing: -0.5px; }
-    .topo-inst { margin-left: auto; flex-shrink: 0; white-space: nowrap; min-height: 44px; }
+    .topo-btns { margin-left: auto; flex-shrink: 0; display: flex; flex-direction: column; gap: 8px; }
+    .topo-inst { white-space: nowrap; min-height: 44px; }
     .topo p { color: #cbd5e1; margin-top: 6px; font-size: 0.95rem; line-height: 1.5; max-width: 720px; }
 
     /* ---------- navegação ---------- */
@@ -374,7 +375,7 @@
         <h1>Central de Marketing</h1>
         <p>Tudo o que a equipe precisa para postar: a agenda do que sai em cada dia, as campanhas de cada frente com peças, vídeos e legendas prontas, e o mídia kit de cada marca.</p>
       </div>
-      <a class="btn btn-ouro topo-inst" href="/marketing/institucional/"><span aria-hidden="true">🎬</span><span class="longo">Vídeos institucionais</span><span class="curto">Institucionais</span></a>
+      <div class="topo-btns"><a class="btn btn-ouro topo-inst" href="/marketing/institucional/"><span aria-hidden="true">🎬</span><span class="longo">Vídeos institucionais</span><span class="curto">Institucionais</span></a><a class="btn btn-ouro topo-inst" href="/marketing/voos-cuiaba/"><span aria-hidden="true">🚁</span><span class="longo">Voos por Cuiabá</span><span class="curto">Voos</span></a></div>
     </div>
   </header>
 
