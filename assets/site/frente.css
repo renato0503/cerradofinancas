@@ -38,3 +38,5 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}small{display:block;font-size:16px
 @media(max-aspect-ratio:1/1) and (max-height:760px){.vivo .foto{height:36%}.vivo .q,.vivo .ab{inset:36% 0 0;padding:16px var(--m)}.vivo .q p{margin:.5em 0 .7em;line-height:1.4}}
 @media(max-width:350px){.marca{font-size:16px}.marca img{width:36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}}
+/* celular em pé: poucas fotos paradas, com troca suave */
+.leve .palco{height:480svh}.leve .foto canvas,html:not(.leve) .lv{display:none}.foto .lv{opacity:0;transition:opacity 0s .4s}.foto .lv.on{opacity:1;z-index:1;transition:opacity .35s}

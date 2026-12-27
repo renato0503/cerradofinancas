@@ -53,6 +53,12 @@ area.onchange=doc.onchange=escreve;escreve();$("#pedido").onsubmit=e=>{e.prevent
 const palco=$(".palco"),cena=$(".cena"),tela=$("#filme"),cx=tela.getContext("2d"),luz=$("#luz"),pega=$("#pega"),poster=$("#poster");
 let Im=[],lado="",atual=-1,solto=false;
 const url=(k,l=lado)=>`${A}cabo-${l}/${String(k).padStart(2,"0")}.webp`;
+/* celular em pé: sete fotos do cabo no lugar das 45; só a primeira antes do primeiro gesto */
+const LV=[0,8,16,24,32,38,44],leves=[poster],eLeve=()=>R.classList.contains("leve");let pediu=false;
+const gesto=new Promise(r=>{if(scrollY>10)r();["scroll","pointerdown","wheel","touchstart","keydown"].forEach(e=>addEventListener(e,r,{once:true,passive:true}))});
+function busca(){if(pediu)return;pediu=true;[6,1,2,3,4,5].forEach(i=>{const m=new Image;m.alt="";m.className="lv";m.decoding="async";m.onload=()=>{leves[i]=m;tela.before(m);m.offsetWidth;leve()};m.src=url(LV[i],"m")})}
+function leve(){const k=alvo();let i=0;LV.forEach((q,j)=>{if(Math.abs(q-k)<Math.abs(LV[i]-k))i=j});while(i>0&&!leves[i])i--;leves.forEach((m,j)=>j&&m.classList.toggle("on",j==i))}
+gesto.then(()=>eLeve()&&busca());
 function carrega(){
   const l=emPe.matches?"m":"w";if(l==lado)return;lado=l;const I=Im=[];atual=-1;
   /* primeiro o último quadro e os espaçados, depois o resto: já dá para puxar antes de tudo chegar */
@@ -65,11 +71,11 @@ function pinta(forca){
   let k=alvo(),m=Im[k];if(!m)for(let d=1;d<N&&!m;d++)m=Im[k-d]||Im[k+d];if(!m||(m===atual&&!forca))return;atual=m;
   const w=tela.width,h=tela.height,e=Math.max(w/m.width,h/m.height),px=emPe.matches?.5:1;cx.drawImage(m,(w-m.width*e)*px,(h-m.height*e)/2,m.width*e,m.height*e);
 }
-function mede(){const d=Math.min(devicePixelRatio||1,emPe.matches?2:1.5);tela.width=cena.clientWidth*d;tela.height=cena.clientHeight*d;topoP=palco.offsetTop;curso=Math.max(1,palco.offsetHeight-innerHeight);carrega();pinta(true)}
+function mede(){if(eLeve()){tela.width=0;topoP=palco.offsetTop;curso=Math.max(1,palco.offsetHeight-innerHeight);return}const d=Math.min(devicePixelRatio||1,emPe.matches?2:1.5);tela.width=cena.clientWidth*d;tela.height=cena.clientHeight*d;topoP=palco.offsetTop;curso=Math.max(1,palco.offsetHeight-innerHeight);carrega();pinta(true)}
 function estado(){const off=p1>.15;cena.classList.toggle("fora",off);luz.classList.toggle("off",off);luz.lastElementChild.textContent=off?"internet: desligada":"internet: ligada";const s=p1>.93;if(s!=solto){solto=s;cena.classList.toggle("solto",s);if(s)pergunta(+cita.dataset.i);else clearInterval(digita)}}
 const FIM=.62; /* parte da rolagem presa em que o cabo sai; o resto é para ler a conversa */
 let ult=0,rod=0;
-function quadro(t){const dt=Math.min(64,Math.max(0,t-ult));ult=t;p=Math.min(1,Math.max(0,(scrollY-topoP)/curso/FIM));p1+=(p-p1)*(1-Math.exp(-dt/90));if(Math.abs(p-p1)<.0008)p1=p;pinta();estado();rod=p1!=p?requestAnimationFrame(quadro):0}
+function quadro(t){const dt=Math.min(64,Math.max(0,t-ult));ult=t;p=Math.min(1,Math.max(0,(scrollY-topoP)/curso/FIM));p1+=(p-p1)*(1-Math.exp(-dt/90));if(Math.abs(p-p1)<.0008)p1=p;eLeve()?leve():pinta();estado();rod=p1!=p?requestAnimationFrame(quadro):0}
 const acorda=()=>{if(!rod){ult=performance.now();rod=requestAnimationFrame(quadro)}};
 let viagem=0;
 function vai(y,ms){cancelAnimationFrame(viagem);const a=scrollY,i=performance.now();const f=t=>{const u=Math.min(1,Math.max(0,(t-i)/ms)),e=u<.5?2*u*u:1-(2-2*u)**2/2;scrollTo({top:a+(y-a)*e,behavior:"instant"});if(u<1)viagem=requestAnimationFrame(f)};viagem=requestAnimationFrame(f)}
@@ -82,8 +88,8 @@ pega.onpointerdown=e=>{cancelAnimationFrame(viagem);mao={x:e.clientX,y:e.clientY
 pega.onpointermove=e=>{if(!mao)return;const d=Math.hypot(e.clientX-mao.x,e.clientY-mao.y)/(Math.min(innerWidth,innerHeight)*.5);scrollTo({top:Math.min(ate(),mao.s+d*curso*FIM),behavior:"instant"})};
 pega.onpointerup=pega.onpointercancel=()=>{if(!mao)return;const f=(scrollY-topoP)/curso/FIM;mao=null;pega.classList.remove("na-mao");cena.classList.remove("puxando");vai(f>.22?ate():topoP,f>.22?900*(1.15-Math.min(1,f)):420)};
 const baixa=matchMedia("(max-height:520px)"); /* celular deitado: sem cena presa */
-function liga(){const v=!calmo.matches&&!baixa.matches;R.classList.toggle("vivo",v);if(v){mede();p1=p=Math.min(1,Math.max(0,(scrollY-topoP)/curso/FIM));estado();pinta(true);acorda()}else tela.width=0}
+function liga(){const v=!calmo.matches&&!baixa.matches;R.classList.toggle("vivo",v);R.classList.toggle("leve",v&&emPe.matches);if(eLeve()&&scrollY>10)busca();if(v){mede();p1=p=Math.min(1,Math.max(0,(scrollY-topoP)/curso/FIM));estado();pinta(true);acorda()}else tela.width=0}
 addEventListener("scroll",()=>R.classList.contains("vivo")&&acorda(),{passive:true});
 let larg=innerWidth;addEventListener("resize",()=>{if(R.classList.contains("vivo")&&(innerWidth!=larg||innerWidth>1000||emPe.matches)){larg=innerWidth;mede();acorda()}});
-calmo.addEventListener("change",liga);baixa.addEventListener("change",liga);liga();addEventListener("load",()=>R.classList.contains("vivo")&&mede());
+calmo.addEventListener("change",liga);emPe.addEventListener("change",liga);baixa.addEventListener("change",liga);liga();addEventListener("load",()=>R.classList.contains("vivo")&&mede());
 })();
