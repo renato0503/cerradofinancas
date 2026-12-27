@@ -575,7 +575,7 @@
     }
 
     // endereço com versão (tamanho do arquivo): peça trocada aparece na hora, sem a cópia antiga do navegador
-    const urlPeca = (c, a) => base + c.pasta + '/' + a.nome + '?v=' + a.kb;
+    const urlPeca = (c, a) => a.url || base + c.pasta + '/' + a.nome + '?v=' + a.kb;
 
     // só os arquivos que vão ao ar neste post
     function pecasDo(c, p) {
@@ -603,7 +603,8 @@
       const l = c && legendaDo(c, p);
       const acoes = el('div', { class: 'post-acoes' });
       if (l) acoes.append(el('button', { class: 'mini copiar', type: 'button', text: 'Copiar legenda', onclick: e => copiar(l.texto.trim(), 'Legenda copiada', e.currentTarget) }));
-      if (p.arquivo && c) acoes.append(el('a', { class: 'mini', href: base + c.pasta + '/' + p.arquivo, download: `${c.pasta}.mp4`, text: 'Baixar vídeo' }));
+      const fora = p.arquivo && c && c.arquivos.find(a => a.nome === p.arquivo && a.url);
+      if (p.arquivo && c) acoes.append(el('a', { class: 'mini', href: fora ? fora.url : base + c.pasta + '/' + p.arquivo, download: `${c.pasta}.mp4`, text: 'Baixar vídeo' }));
       else if (c) acoes.append(el('button', { class: 'mini', type: 'button', text: 'Ver peças', onclick: () => abrir(p.pasta, p) }));
       return el('div', { class: 'post' },
         el('button', { class: 'post-abrir', type: 'button', onclick: () => abrir(p.pasta, p) },
@@ -842,6 +843,26 @@
       });
     }
 
+    // vídeo que mora em outro site (repositório voos-cuiaba): baixa por aqui, para salvar em vez de só abrir
+    document.addEventListener('click', async e => {
+      const a = e.target.closest('a[download]');
+      if (!a || a.origin === location.origin || a.protocol === 'blob:') return;
+      e.preventDefault();
+      if (a.dataset.baixando) return;
+      const rotulo = a.textContent;
+      a.dataset.baixando = '1';
+      a.textContent = 'Baixando...';
+      try {
+        const r = await fetch(a.href);
+        if (!r.ok) throw new Error(r.status);
+        const l = el('a', { href: URL.createObjectURL(await r.blob()), download: a.download });
+        l.click();
+        setTimeout(() => URL.revokeObjectURL(l.href), 60000);
+      } catch { window.open(a.href, '_blank'); }
+      a.textContent = rotulo;
+      delete a.dataset.baixando;
+    });
+
     /* ---------- detalhe ---------- */
     function previa(c, a) {
       const url = urlPeca(c, a);
@@ -862,7 +883,7 @@
     function cardArquivo(c, a, rotulo) {
       const url = urlPeca(c, a);
       return el('div', { class: 'arquivo' }, el('div', { class: 'previa' }, previa(c, a)),
-        el('div', { class: 'meta' }, el('span', { text: `${rotulo || a.nome} · ${tamanho(a.kb)}`, title: a.nome }), el('a', { href: url, download: a.nome, text: 'Baixar' })));
+        el('div', { class: 'meta' }, el('span', { text: `${rotulo || a.nome} · ${tamanho(a.kb)}`, title: a.nome }), el('a', { href: url, download: a.url ? c.pasta + '.mp4' : a.nome, text: 'Baixar' })));
     }
 
     function cardLegenda(l, rotulo) {

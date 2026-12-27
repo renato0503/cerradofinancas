@@ -4970,6 +4970,46 @@
     }
   },
   {
+    "pasta": "2026-12-voo-tcha-com-bolo",
+    "frente": "tech",
+    "serie": "Vídeos institucionais",
+    "capa": "capa-9x16.png",
+    "titulo": "Tchá com bolo: a rota do café da manhã cuiabano",
+    "data": "2027-01-09",
+    "descricao": "Voo em 3D por seis casas do tchá com bolo. Vertical, 1 min 37 s.",
+    "orientacoes": [
+      "Postar em 09/01 no TikTok @cerradotech.",
+      "Baixe o vídeo vertical e use a capa-9x16.png como capa.",
+      "A legenda da fala já está na tela. Os créditos no fim do texto são obrigatórios: não corte.",
+      "Ative no TikTok o aviso de conteúdo gerado por IA: a cidade é ilustração em 3D e a voz é sintética."
+    ],
+    "conta": "TikTok @cerradotech",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 440
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 20052,
+        "url": "https://renato0503.github.io/voos-cuiaba/cha-com-bolo-vertical.mp4"
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Em Cuiabá, café da manhã se chama tchá com bolo ☕ Seis paradas para você salvar. Dieta? Palavra desconhecida. Quem vai pagar o seu?\n\nIlustração em 3D, voz sintética. As fachadas são inspiradas nos lugares reais e parte da cidade é estimada. Mapa: © OpenStreetMap contributors, Overture Maps. Carros: Daniel Zhabotinsky e soujagah (Sketchfab), CC BY. Música: \"Carefree\", Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#cuiaba #tchacombolo #bolodearroz #ondecomer #cerradotech\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-voo-tcha-com-bolo.zip",
+      "kb": 441
+    }
+  },
+  {
     "pasta": "2026-12-comercial-tech-t3-crm",
     "frente": "tech",
     "serie": "Comerciais em vídeo",
@@ -5173,6 +5213,46 @@
     "pacote": {
       "nome": "2026-11-cerraai-anonimizar.zip",
       "kb": 578
+    }
+  },
+  {
+    "pasta": "2026-12-voo-cuiaba-shopping",
+    "frente": "tech",
+    "serie": "Vídeos institucionais",
+    "capa": "capa-9x16.png",
+    "titulo": "A escada rolante que virou passeio em Cuiabá",
+    "data": "2027-01-07",
+    "descricao": "O Cuiabá Shopping, dos anos 80 até hoje. Vertical, 1 min 09 s.",
+    "orientacoes": [
+      "Postar em 07/01 no TikTok @cerradotech.",
+      "Baixe o vídeo vertical e use a capa-9x16.png como capa.",
+      "A legenda da fala já está na tela. Os créditos no fim do texto são obrigatórios: não corte.",
+      "Ative no TikTok o aviso de conteúdo gerado por IA: a cidade é ilustração em 3D e a voz é sintética."
+    ],
+    "conta": "TikTok @cerradotech",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 422
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 13720,
+        "url": "https://renato0503.github.io/voos-cuiaba/cuiaba-shopping-vertical.mp4"
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Nos anos 80, tinha família em Cuiabá que ia ao centro só para andar de escada rolante 🛗 Você andou nessa? Marque quem ia junto.\n\nIlustração em 3D, voz sintética. O interior da galeria é uma recriação, e a nova fachada é uma prévia do projeto. Mapa: © OpenStreetMap contributors, Overture Maps. Carros: Daniel Zhabotinsky e soujagah (Sketchfab), CC BY. Música: \"Inspired\", Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#cuiaba #cuiabaantiga #anos80 #matogrosso #cerradotech\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-voo-cuiaba-shopping.zip",
+      "kb": 421
     }
   },
   {
@@ -5471,6 +5551,46 @@
     "pacote": {
       "nome": "2026-11-cerraai-gestao-publica.zip",
       "kb": 689
+    }
+  },
+  {
+    "pasta": "2026-12-institucional-tem-um-minutinho",
+    "frente": "institucional",
+    "serie": "Vídeos institucionais",
+    "capa": "capa-9x16.png",
+    "titulo": "Chefe, tem um minutinho?",
+    "data": "2027-01-05",
+    "descricao": "O institucional da Cerrado: um café, um elevador e uma solução por andar. Vertical, 2 min 39 s.",
+    "orientacoes": [
+      "Postar em 05/01 no TikTok @cerradotech.",
+      "Baixe o vídeo vertical e use a capa-9x16.png como capa.",
+      "A legenda da fala já está na tela. Os créditos no fim do texto são obrigatórios: não corte.",
+      "Ative no TikTok o aviso de conteúdo gerado por IA: a voz é sintética."
+    ],
+    "conta": "TikTok @cerradotech",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 267
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 79648,
+        "url": "institucional/video-vertical.mp4"
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "POV: você só queria tomar o café quente, mas \"chefe, tem um minutinho?\" ☕ Assista até o fim para saber se ele conseguiu.\n\nVoz sintética. A Cerrado atua como correspondente bancário em parceria com a LS Intermediação Financeira e não é instituição financeira. Operações sujeitas à análise de crédito. MiroFish é um projeto de código aberto (AGPL-3.0). Música: \"Tech Live\", \"The Complex\" e \"Inspired\", Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#empreendedorismo #gestao #automacao #inteligenciaartificial #cerradofinancas\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-institucional-tem-um-minutinho.zip",
+      "kb": 265
     }
   },
   {
@@ -6392,6 +6512,46 @@
     }
   },
   {
+    "pasta": "2026-12-voo-igrejas",
+    "frente": "tech",
+    "serie": "Vídeos institucionais",
+    "capa": "capa-9x16.png",
+    "titulo": "Seis igrejas de Cuiabá e uma confissão",
+    "data": "2026-12-31",
+    "descricao": "Voo em 3D por seis igrejas da cidade. Vertical, 2 min 04 s.",
+    "orientacoes": [
+      "Postar em 31/12 no TikTok @cerradotech.",
+      "Baixe o vídeo vertical e use a capa-9x16.png como capa.",
+      "A legenda da fala já está na tela. Os créditos no fim do texto são obrigatórios: não corte.",
+      "Ative no TikTok o aviso de conteúdo gerado por IA: a cidade é ilustração em 3D e a voz é sintética."
+    ],
+    "conta": "TikTok @cerradotech",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 675
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 26174,
+        "url": "https://renato0503.github.io/voos-cuiaba/igrejas-de-cuiaba-vertical.mp4"
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "A Catedral antiga de Cuiabá era de barro e só caiu com dinamite 💥 Seis igrejas, um temporal e, no fim, uma confissão. Faltou a sua? Conte aqui.\n\nIlustração em 3D, voz sintética. As fachadas são inspiradas nos lugares reais e parte da cidade é estimada. Mapa: © OpenStreetMap contributors, Overture Maps. Carros: Daniel Zhabotinsky e soujagah (Sketchfab), CC BY. Música: \"Tech Live\", Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#cuiaba #matogrosso #historia #igrejas #cerradotech\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-voo-igrejas.zip",
+      "kb": 675
+    }
+  },
+  {
     "pasta": "2026-12-comercial-contabil-c1-consultiva",
     "frente": "contabilidade",
     "serie": "Comerciais em vídeo",
@@ -6665,6 +6825,46 @@
     "pacote": {
       "nome": "2026-11-cerraai-pdf-escaneado.zip",
       "kb": 638
+    }
+  },
+  {
+    "pasta": "2026-12-voo-cuiaba-3d",
+    "frente": "tech",
+    "serie": "Vídeos institucionais",
+    "capa": "capa-9x16.png",
+    "titulo": "Cuiabá em 3D: só faltou o calor",
+    "data": "2026-12-29",
+    "descricao": "Voo em 3D da Catedral até a sala da Cerrado Tech. Vertical, 46 s.",
+    "orientacoes": [
+      "Postar em 29/12 no TikTok @cerradotech.",
+      "Baixe o vídeo vertical e use a capa-9x16.png como capa.",
+      "A legenda da fala já está na tela. Os créditos no fim do texto são obrigatórios: não corte.",
+      "Ative no TikTok o aviso de conteúdo gerado por IA: a cidade é ilustração em 3D e a voz é sintética."
+    ],
+    "conta": "TikTok @cerradotech",
+    "arquivos": [
+      {
+        "nome": "capa-9x16.png",
+        "tipo": "imagem",
+        "kb": 657
+      },
+      {
+        "nome": "video-vertical.mp4",
+        "tipo": "video",
+        "kb": 29433,
+        "url": "institucional/cuiaba-vertical.mp4"
+      }
+    ],
+    "legendas": [
+      {
+        "rede": "TikTok",
+        "arquivo": "legenda-tiktok.txt",
+        "texto": "Cuiabá em 3D: só faltou o calor ☀️ Siga a folhinha da Catedral até a Cerrado Tech. Qual lugar você reconheceu primeiro?\n\nIlustração 3D, voz sintética. Mapa: © OpenStreetMap contributors, Overture Maps, Google Open Buildings, Microsoft. Árvores: Meta/WRI. Relevo: Terrain Tiles, SRTM.\nMúsica: \"Tech Live\", Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#cuiaba #matogrosso #3d #tecnologia #cerradotech\n"
+      }
+    ],
+    "pacote": {
+      "nome": "2026-12-voo-cuiaba-3d.zip",
+      "kb": 657
     }
   },
   {

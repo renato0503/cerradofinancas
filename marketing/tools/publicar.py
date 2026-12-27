@@ -30,6 +30,8 @@ TIPOS = {
 # Frente e série de cada campanha, pelo nome da pasta (sem a data): a primeira regra que casar vale.
 # A página agrupa e filtra por elas; ao criar um prefixo novo, acrescente aqui.
 REGRAS = [
+    ("voo-", "tech", "Vídeos institucionais"),
+    ("institucional-", "institucional", "Vídeos institucionais"),
     ("comercial-contabil-", "contabilidade", "Comerciais em vídeo"),
     ("comercial-tech-", "tech", "Comerciais em vídeo"),
     ("comercial-tabellia-", "tech", "Comerciais em vídeo"),
@@ -122,6 +124,11 @@ def publicar_pasta(pasta: Path):
                 "tipo": TIPOS[f.suffix.lower()],
                 "kb": round(f.stat().st_size / 1024),
             })
+
+    # vídeo que já mora em outro endereço (página institucional ou repositório voos-cuiaba): não duplica o arquivo aqui
+    url, kb = info.pop("video_url", None), info.pop("video_kb", 0)
+    if url:
+        arquivos.append({"nome": "video-vertical.mp4", "tipo": "video", "kb": kb, "url": url})
 
     pacote = pasta / f"{pasta.name}.zip"
     with zipfile.ZipFile(pacote, "w", zipfile.ZIP_DEFLATED) as z:

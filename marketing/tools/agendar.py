@@ -147,6 +147,15 @@ NAO_REPETIR = {"2026-10-curso-ia-na-farma", "2026-12-comercial-contabil-c10-prop
 
 # Frentes que estrearam com a agenda já em andamento (10/11: CerraFood). Entram na fila da conta a partir da data,
 # um dia sim e outro não, sem mudar nada do que já foi postado antes dela.
+# Voos por Cuiabá e institucionais na vertical (pedido do Renato em 27/12): só no TikTok da Cerrado, na ter, qui e sáb, ao
+# lado do vídeo da estreia. O vídeo não fica na pasta: o info.json aponta para onde ele já está (video_url).
+SERIE_INSTITUCIONAL = "Vídeos institucionais"
+PECA_TT_INSTITUCIONAL = "TikTok: vídeo institucional"
+TIKTOK_INSTITUCIONAIS = {
+    "2026-12-voo-cuiaba-3d": date(2026, 12, 29), "2026-12-voo-igrejas": date(2026, 12, 31),
+    "2026-12-voo-culinaria": date(2027, 1, 2), "2026-12-institucional-tem-um-minutinho": date(2027, 1, 5),
+    "2026-12-voo-cuiaba-shopping": date(2027, 1, 7), "2026-12-voo-tcha-com-bolo": date(2027, 1, 9),
+}
 ESTREIAS = {"cerrafood": date(2026, 11, 11)}
 
 
@@ -343,7 +352,8 @@ def main():
     todas = [c for c in todas if c["frente"] not in ESTREIAS]
     comerciais = [c for c in todas if c["serie"] == SERIE_COMERCIAL]
     so_facebook = [c for c in todas if c["serie"] == SERIE_FACEBOOK]
-    todas = [c for c in todas if c["serie"] not in (SERIE_COMERCIAL, SERIE_FACEBOOK)]
+    so_tiktok = [c for c in todas if c["serie"] == SERIE_INSTITUCIONAL]
+    todas = [c for c in todas if c["serie"] not in (SERIE_COMERCIAL, SERIE_FACEBOOK, SERIE_INSTITUCIONAL)]
     fixas = [c for c in todas if data_fixa(c["pasta"])]
     apresentacoes = [c for c in todas if "-apresentacao-" in c["pasta"] and not data_fixa(c["pasta"])]
     cs = [c for c in todas if not data_fixa(c["pasta"]) and c not in apresentacoes]
@@ -496,6 +506,12 @@ def main():
             d += timedelta(days=1)
         posts.append({**post(c, "TikTok: carrossel animado com trilha", TIKTOK_ANIMADO), "data": d.isoformat(), "conta": tt_de[conta_de(c["frente"])]})
         d += timedelta(days=1)
+    for c in so_tiktok:
+        if c["pasta"] not in TIKTOK_INSTITUCIONAIS:
+            print(f"aviso: {c['pasta']} sem data em TIKTOK_INSTITUCIONAIS; ficou fora da agenda")
+            continue
+        posts.append({**post(c, PECA_TT_INSTITUCIONAL, "video-vertical.mp4"), "data": TIKTOK_INSTITUCIONAIS[c["pasta"]].isoformat(),
+                      "conta": tt_de["cerradofinancas"]})
     for t in TIKTOKS:
         novos_ate[t["id"]] = max((p["data"] for p in posts if p["conta"] == t["id"]), default=None)
     # datas comemorativas: no dia fixo (domingo inclusive), além dos posts normais da conta
