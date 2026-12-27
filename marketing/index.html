@@ -38,6 +38,7 @@
     .topo .container { display: flex; align-items: center; gap: 20px; }
     .topo img { width: 64px; height: auto; flex-shrink: 0; }
     .topo h1 { font-size: clamp(1.45rem, 4vw, 2rem); font-weight: 900; letter-spacing: -0.5px; }
+    .topo-inst { margin-left: auto; flex-shrink: 0; white-space: nowrap; min-height: 44px; }
     .topo p { color: #cbd5e1; margin-top: 6px; font-size: 0.95rem; line-height: 1.5; max-width: 720px; }
 
     /* ---------- navegação ---------- */
@@ -45,7 +46,7 @@
     .nav .container { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
     .abas { display: flex; gap: 6px; flex-wrap: wrap; }
     .aba .ico { font-size: 1em; }
-    .aba .curto { display: none; }
+    .aba .curto, .topo-inst .curto { display: none; }
     .aba { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; padding: 10px 14px; border-radius: 10px; font-weight: 700; font-size: .93rem; color: var(--muted); cursor: pointer; transition: background .15s ease, color .15s ease; }
     .aba[aria-current="true"] { background: var(--azul); color: #fff; }
     .busca { margin-left: auto; flex: 1 1 220px; max-width: 320px; border: 1px solid var(--borda); border-radius: 10px; padding: 10px 14px; font: inherit; font-size: .92rem; }
@@ -291,8 +292,8 @@
       .aba .ico { display: flex; align-items: center; justify-content: center; width: 54px; height: 30px; border-radius: 15px; font-size: 1.15rem; }
       .aba[aria-current="true"] .ico { background: #fff1b8; }
       .aba:active .ico { transform: scale(.92); }
-      .aba .longo { display: none; }
-      .aba .curto { display: inline; }
+      .aba .longo, .topo-inst .longo { display: none; }
+      .aba .curto, .topo-inst .curto { display: inline; }
       main.container { padding-top: 18px; padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
       .intro { font-size: .92rem; margin-bottom: 16px; }
       .aviso-copia { bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
@@ -373,6 +374,7 @@
         <h1>Central de Marketing</h1>
         <p>Tudo o que a equipe precisa para postar: a agenda do que sai em cada dia, as campanhas de cada frente com peças, vídeos e legendas prontas, e o mídia kit de cada marca.</p>
       </div>
+      <a class="btn btn-ouro topo-inst" href="/marketing/institucional/"><span aria-hidden="true">🎬</span><span class="longo">Vídeos institucionais</span><span class="curto">Institucionais</span></a>
     </div>
   </header>
 
